@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 05:21:05",
+  "generated_at": "2026-11-30 05:56:02",
   "songs": [
     {
       "music_id": 1,
@@ -17238,6 +17238,24 @@
           "start_bar": 0.0,
           "end_bar": 85.0,
           "duration_sec": 118.6
+        }
+      ]
+    },
+    {
+      "music_id": 797,
+      "title": "ラプラスショコラ",
+      "source": "jp",
+      "bpm": 130.0,
+      "bpms": [
+        130.0
+      ],
+      "bpm_count": 1,
+      "bpm_segments": [
+        {
+          "bpm": 130.0,
+          "start_bar": 0.0,
+          "end_bar": 58.0,
+          "duration_sec": 107.08
         }
       ]
     },
