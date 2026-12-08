@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:57:29Z",
+  "generated_at": "2026-12-08T09:39:00Z",
   "source": {
     "musics": "https://raw.githubusercontent.com/Team-Haruki/haruki-sekai-master/refs/heads/main/master/musics.json",
     "alias_api": "https://neo-api.haruki.seiunx.com/api/bot/v2/pjsk/alias/music/{music_id}"
@@ -17339,6 +17339,11 @@
     {
       "music_id": 767,
       "title": "デーモンロード",
+      "aliases": []
+    },
+    {
+      "music_id": 769,
+      "title": "PERFECT GREEN。",
       "aliases": []
     },
     {
