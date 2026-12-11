@@ -1614,27 +1614,58 @@ Made to Order,オーダーメイド,21.2,21,480,Expert,196,
 ,,,,,,,
 ,,,,,,,RERATES
 ,,,,,,,
-,,,,,,,changing constants to match what was suggested 
 ,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,mas 26/25 rerates to match expert constants
 Hitorinbo Envy,独りんぼエンヴィー,26.9,26+,589,Master,74,
-Kimi no Yoru wo Kure,君の夜をくれ,,,662,Master,237,now a 27
-Twilight Light,トワイライトライト,,,619,Master,384,now a 27
-,,,,,Master,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
 ,,,,,,,
 ,,,,,,,
 ,,,,,,,Experts for temp
@@ -1654,23 +1685,23 @@ saikai,再会,23.3,23,850,Expert,830,
 ,,,,,,,temp is lazy
 ,,,,,,,
 ,,,,,,,
-Heredity,ヘレディティ,30.6,30+,1043,Master,811,
+Heredity,ヘレディティ,30.6,30,1043,Master,811,
 Haisou, 敗走 ,27.1,27,568,Master,809,
 Kowarechatta!!,こわれちゃった！！,37.1,APD 37,1644,Append,814,
 Kowarechatta!!,こわれちゃった！！,34.4,34,1506,Master,814,
 Kowarechatta!!,こわれちゃった！！,31.5,31,1258,Expert,814,
 kinosei,きのせい,27.3,27,646,Master,805,
 Emerald,エメラルド　,31.3,APD 30,1191,Append,730,
-Emerald,エメラルド　,29.3,29,930,Master,730,downrate to 28+
+Emerald,エメラルド　,29.3,28+,930,Master,730,downrate to 28+
 Obsolete Meat,オブソミート,30.3,30,1177,Master,784,
 Abnormality Dancin' Girl,アブノーマリティ･ダンシンガール,32.4,32,1431,Master,766,
 Abnormality Dancin' Girl,アブノーマリティ･ダンシンガール,29.1,29,1179,Expert,766,
 Rabbit Hole,ラビットホール,31.3,31,1206,Master,774,
 LEMON MELON COOKIE,LEMON MELON COOKIE,29.3,29,1109,Master,729,
-Doomer,ドゥーマー,28.2,28,935,Master,775,downrate to 27+
-Demon Lord,デーモンロード,29.3,29,1079,Master,767,downrate to 28+
+Doomer,ドゥーマー,28.2,27+,935,Master,775,downrate to 27+
+Demon Lord,デーモンロード,29.3,28+,1079,Master,767,downrate to 28+
 Suitei Love Song,推定ラブソング,30.5,30,1012,Master,776,
-Ultimate Senpai,アルティメットセンパイ,29.3,29,1136,Master,731,given + rating so rerate to minimum 29.6
+Ultimate Senpai,アルティメットセンパイ,29.3,29+,1136,Master,731,given + rating so rerate to minimum 29.6
 Darling,ダーリン,30.2,30,1231,Master,773,
 Hydrangea ,ハイドレンジア,28.1,28,1020,Master,763,
 at,at,36.0,APD 36,2095,Append,813,
@@ -1679,32 +1710,32 @@ at,at,29.2,29,1256,Expert,813,
 "Hoshi, TOKODOKI Hikari",星、ときどき光,29.3,29,1078,Master,812,
 Palette,Palette,30.4,30,1029,Master,824,
 Baka Tsuushin,バカ通信,31.5,31,1324,Master,793,
-DO RE MI FA Rondo,ドレミファロンド ,26.7,APD 25,950,Append,603,uprated to 26
-Discotheque Blue,ディスコティックブルー,28.3,28,928,Master,825,given + rating so rerate to minimum 28.6
+DO RE MI FA Rondo,ドレミファロンド ,26.7,APD 26,950,Append,603,uprated to 26
+Discotheque Blue,ディスコティックブルー,28.3,28+,928,Master,825,given + rating so rerate to minimum 28.6
 ULTIM@TE☆BE∀M!!,ULTIM@TE☆BE∀M!!,38.1,APD 38,2333,Append,783,
 ULTIM@TE☆BE∀M!!,ULTIM@TE☆BE∀M!!,35.4,35,1830,Master,783,
 ULTIM@TE☆BE∀M!!,ULTIM@TE☆BE∀M!!,32.0,32,1579,Expert,783,
 Predator,プレデター,30.3,30,1029,Master,828,
-Psi,プシ,34.6,APD 34,1714,Append,782,uprated to 35
+Psi,プシ,34.6,APD 35,1714,Append,782,uprated to 35
 Psi,プシ,31.4,31,1442,Master,782,
 Hoshi o Sagashite♭♭ ,星を探して♭♭ ,27.1,27,748,Master,761,
 Hated by Life,命に嫌われている,32.0, APD 31,1516,Append,22,
 No More Fiction,ノーモアフィクション,30.3,30,1104,Master,810,
-Slowlight,スロウライト,29.5,29,1075,Master,826,given + rating so rerate to 29.6 minimum 
-Regulus (REMIX),レグルス（REMIX）,35.4,APD 35,1950,Append,777,Given +
+Slowlight,スロウライト,29.5,29+,1075,Master,826,given + rating so rerate to 29.6 minimum 
+Regulus (REMIX),レグルス（REMIX）,35.4,APD 35+,1950,Append,777,Given +
 Regulus (REMIX),レグルス（REMIX）,32.3,32,1438,Master,777,
 Jigsaw Puzzle,ジグソーパズル,29.4,29,1011,Master,796,
-saikai,再会,27.4,27,806,Master,830,given + rating so rerate to minimum 27.6
+saikai,再会,27.4,27+,806,Master,830,given + rating so rerate to minimum 27.6
 Laplace's Chocolat,ラプラスショコラ,30.4,30,998,Master,797,
-PERFECT GREEN。,PERFECT GREEN。,,29+,822,Master,769,
-Rui7,,,,,Master,,Dec 11
-Mutation,ミューテーション,,,,Master,,Dec 14
+PERFECT GREEN。,PERFECT GREEN。,29.6,29+,822,Master,769,
+alive,alive,,APD 27,967,Append,82,
+Dancer in the Bunny,ダンサーインザバニー,,30,891,Master,837,Dec 11
+Mutation,ミューテーション,,28+,693,Master,841,Dec 14
 KILLER (REMIX),キラー（REMIX）,,APD 35,,Append,,Dec 21
 KILLER (REMIX),キラー（REMIX）,,32,,Master,,
 Marude Nijuu Furiko no Sekai!,まるで二重振り子のセカイ！,,APD 37,,Append,,Dec 26
 Marude Nijuu Furiko no Sekai!,まるで二重振り子のセカイ！,,34,,Master,,
 Marude Nijuu Furiko no Sekai!,まるで二重振り子のセカイ！,,31,,Expert,,
-alive,alive,,,,Append,82,
 ,,,,,Master,,
 RAD DOGS (REMIX),RAD DOGS（REMIX）,,APD 35,,Append,,
 RAD DOGS (REMIX),RAD DOGS（REMIX）,,32,,Master,,
@@ -2237,6 +2268,7 @@ Stardust Rain,スターダストレイン,24.0,24,671,Expert,728,
 Kimi ni Okuru Mirai,君に贈る未来,24.0,24,974,Expert,802,
 Discotheque Blue,ディスコティックブルー,24.0,24,765,Expert,825,
 No More Fiction,ノーモアフィクション,24.0,24,857,Expert,810,
+Dancer in the Bunny,ダンサーインザバニー,24.0,24,,Expert,837,
 ,,,,,,,
 Nekuratune Circus,ネクラチューンサーカス,24.0,24,1032,Hard,668,
 Joou,嬢王,24.0,24,994,Hard,465,
@@ -2344,6 +2376,8 @@ Goodbye,Goodbye,23.0,23,734,Expert,228,
 Fighter,ファイター,23.0,23,641,Expert,684,
 kinosei,きのせい,23.0,23,499,Expert,805,
 City,街,23.0,23,668,Expert,217,
+Mutation,ミューテーション,23.0,23,545,Expert,841,
+,,,,,,,
 ,,,,,,,
 Don't Fight The Music,Don't Fight The Music,23.0,23,1175,Hard,164,
 the EmpErroR,the EmpErroR,23.0,23,894,Hard,163,

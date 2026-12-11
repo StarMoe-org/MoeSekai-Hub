@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 12:45:26",
+  "generated_at": "2026-12-11 13:27:20",
   "songs": [
     {
       "music_id": 1,
@@ -17729,6 +17729,42 @@
           "start_bar": 0.0,
           "end_bar": 81.0,
           "duration_sec": 119.26
+        }
+      ]
+    },
+    {
+      "music_id": 837,
+      "title": "ミューテーション",
+      "source": "jp",
+      "bpm": 141.0,
+      "bpms": [
+        141.0
+      ],
+      "bpm_count": 1,
+      "bpm_segments": [
+        {
+          "bpm": 141.0,
+          "start_bar": 0.0,
+          "end_bar": 59.0,
+          "duration_sec": 100.43
+        }
+      ]
+    },
+    {
+      "music_id": 841,
+      "title": "ダンサーインザバニー",
+      "source": "jp",
+      "bpm": 126.0,
+      "bpms": [
+        126.0
+      ],
+      "bpm_count": 1,
+      "bpm_segments": [
+        {
+          "bpm": 126.0,
+          "start_bar": 0.0,
+          "end_bar": 58.0,
+          "duration_sec": 110.48
         }
       ]
     },

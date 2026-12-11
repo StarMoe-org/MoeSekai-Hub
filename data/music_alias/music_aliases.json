@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:45:17Z",
+  "generated_at": "2026-12-11T13:27:11Z",
   "source": {
     "musics": "https://raw.githubusercontent.com/Team-Haruki/haruki-sekai-master/refs/heads/main/master/musics.json",
     "alias_api": "https://neo-api.haruki.seiunx.com/api/bot/v2/pjsk/alias/music/{music_id}"
@@ -17568,6 +17568,16 @@
     {
       "music_id": 830,
       "title": "再会",
+      "aliases": []
+    },
+    {
+      "music_id": 837,
+      "title": "ミューテーション",
+      "aliases": []
+    },
+    {
+      "music_id": 841,
+      "title": "ダンサーインザバニー",
       "aliases": []
     }
   ]
