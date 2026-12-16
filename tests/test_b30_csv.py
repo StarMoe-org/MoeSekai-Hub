@@ -2,7 +2,14 @@ from __future__ import annotations
 
 import pytest
 
-from src.tasks.b30_csv import merge_b30_csv_texts, parse_csv_rows
+from src.tasks.b30_csv import (
+    JpMusicIndex,
+    SongIdFix,
+    build_jp_music_index,
+    fix_song_ids,
+    merge_b30_csv_texts,
+    parse_csv_rows,
+)
 
 
 def test_parse_csv_rows_strips_bom() -> None:
@@ -80,3 +87,94 @@ def test_merge_b30_csv_texts_rejects_too_few_rows() -> None:
     cn_text = header + "B,Beta,29.8,29,900,Master,2,n2\n"
     with pytest.raises(ValueError, match="row count too small"):
         merge_b30_csv_texts(jp_text, cn_text)
+
+
+def _sheet_texts(cn_song_rows: list[str]) -> tuple[str, str]:
+    header = "Song,,Constant,Level,Note Count,Difficulty,Song ID,Notes\n"
+    jp_rows = [f"JP-{idx},JP-{idx},30.1,30,1000,Master,{9000 + idx},\n" for idx in range(1, 101)]
+    filler = [f"CN-{idx},,29.8,29,900,Master,{1000 + idx},\n" for idx in range(1, 6)]
+    return header + "".join(jp_rows), header + "".join(filler + cn_song_rows)
+
+
+def _index() -> JpMusicIndex:
+    musics = [
+        {"id": 131, "title": "初音ミクの激唱"},
+        {"id": 388, "title": "初音ミクの激唱"},
+        {"id": 532, "title": "レイヤーノート"},
+        {"id": 700, "title": "絶景"},
+        {"id": 837, "title": "ミューテーション"},
+        {"id": 841, "title": "ダンサーインザバニー"},
+    ]
+    difficulties = [
+        {"musicId": 837, "musicDifficulty": "master", "totalNoteCount": 693},
+        {"musicId": 837, "musicDifficulty": "expert", "totalNoteCount": 545},
+        {"musicId": 841, "musicDifficulty": "master", "totalNoteCount": 891},
+        {"musicId": 841, "musicDifficulty": "expert", "totalNoteCount": 657},
+    ]
+    return build_jp_music_index(musics, difficulties)
+
+
+def _merged_ids(merged_text: str) -> dict[tuple[str, str], str]:
+    _, rows = parse_csv_rows(merged_text)
+    return {(row[""], row["Difficulty"]): row["Song ID"] for row in rows[105:]}
+
+
+def test_merge_fixes_swapped_song_ids() -> None:
+    jp_text, cn_text = _sheet_texts(
+        [
+            "Dancer in the Bunny,ダンサーインザバニー,30.3,30,891,Master,837,Dec 11\n",
+            "Mutation,ミューテーション,28.4,28+,693,Master,841,Dec 14\n",
+            "Dancer in the Bunny,ダンサーインザバニー,24.0,24,,Expert,837,\n",
+            "Mutation,ミューテーション,23.0,23,545,Expert,841,\n",
+        ]
+    )
+    fixes: list[SongIdFix] = []
+    merged_text, _, _ = merge_b30_csv_texts(jp_text, cn_text, _index(), fixes)
+
+    assert _merged_ids(merged_text) == {
+        ("ダンサーインザバニー", "Master"): "841",
+        ("ミューテーション", "Master"): "837",
+        ("ダンサーインザバニー", "Expert"): "841",
+        ("ミューテーション", "Expert"): "837",
+    }
+    assert [(fix.row, fix.old_id, fix.new_id) for fix in fixes] == [
+        (106, 837, 841),
+        (107, 841, 837),
+        (108, 837, 841),
+        (109, 841, 837),
+    ]
+
+
+def test_merge_leaves_uncertain_rows_alone() -> None:
+    rows = [
+        # misspelled name: matches no title
+        "Layer Note,レイヤーノートー,21.8,21,500,Expert,532,\n",
+        # blank name
+        "Mutation,,28.4,28+,693,Master,841,\n",
+        # CN-only id whose name equals a JP title
+        "Zekkei,絶景,30.4,30,900,Master,11018,\n",
+        # title shared by two JP songs
+        "Gekishou,初音ミクの激唱,30.0,30,900,Master,532,\n",
+        # the note count matches the current id: the name is the wrong part
+        "Mutation,ダンサーインザバニー,28.4,28+,693,Master,837,\n",
+    ]
+    jp_text, cn_text = _sheet_texts(rows)
+    fixes: list[SongIdFix] = []
+    merged_text, _, _ = merge_b30_csv_texts(jp_text, cn_text, _index(), fixes)
+
+    assert fixes == []
+    assert merged_text == merge_b30_csv_texts(jp_text, cn_text)[0]
+
+
+def test_merge_without_index_keeps_song_ids() -> None:
+    jp_text, cn_text = _sheet_texts(["Mutation,ミューテーション,28.4,28+,693,Master,841,\n"])
+    merged_text, _, _ = merge_b30_csv_texts(jp_text, cn_text)
+    assert _merged_ids(merged_text) == {("ミューテーション", "Master"): "841"}
+
+
+def test_normalized_title_ignores_width_and_spaces() -> None:
+    index = build_jp_music_index([{"id": 1, "title": "Tell Your World"}, {"id": 2, "title": "ロキ"}])
+    rows = [{"": "ｔｅｌｌ ｙｏｕｒｗｏｒｌｄ", "Song ID": "2", "Difficulty": "Master", "Note Count": ""}]
+    fixes = fix_song_ids(rows, index)
+    assert rows[0]["Song ID"] == "1"
+    assert [(fix.old_id, fix.new_id) for fix in fixes] == [(2, 1)]

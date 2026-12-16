@@ -106,6 +106,7 @@ uv run python scripts/convert_mangas_to_webp.py --keep-png # 仅生成 WebP，�
 - 列结构与源表一致：`Song,,Constant,Level,Note Count,Difficulty,Song ID,Notes`
 - 合并规则：按顺序拼接 JP 行 + CN 行，不新增任何额外字段
 - 校验规则：表头必须匹配；行数过小会报错并阻止落盘
+- Song ID 纠正：对照日服 `musics.json` / `musicDifficulties.json`，日文歌名唯一对应另一首日服歌曲、当前 ID 的歌名不符、且音符数不能证明原 ID 正确时，改为歌名对应的 ID，并在日志中逐行列出；歌名留空或有错字、非日服 ID、同名歌曲一律不动。只改合并表，`jp_chart.csv` / `cn_chart.csv` 保留原表内容；日服数据取不到时跳过纠正，照常落盘
 
 ### `data/bgm_duration/bgm_durations.json`
 
