@@ -58,11 +58,25 @@ def test_merge_b30_csv_texts_ignores_empty_trailing_column() -> None:
     assert rows[100]["Notes"] == "n1001"
 
 
-def test_merge_b30_csv_texts_rejects_non_empty_trailing_column() -> None:
+def test_merge_b30_csv_texts_drops_unnamed_trailing_columns_with_data() -> None:
+    # The CN sheet keeps a side table of statistics in columns without a header
+    # (since 1a61649 those columns are dropped whatever they hold).
     header = "Song,,Constant,Level,Note Count,Difficulty,Song ID,Notes\n"
-    cn_header = "Song,,Constant,Level,Note Count,Difficulty,Song ID,Notes,\n"
+    cn_header = "Song,,Constant,Level,Note Count,Difficulty,Song ID,Notes,,\n"
     jp_rows = [f"JP-{idx},JP-{idx},30.1,30,1000,Master,{idx},n{idx}\n" for idx in range(1, 101)]
-    cn_rows = [f"CN-{idx},CN-{idx},29.8,29,900,Master,{1000 + idx},n{1000 + idx},extra\n" for idx in range(1, 6)]
+    cn_rows = [f"CN-{idx},CN-{idx},29.8,29,900,Master,{1000 + idx},n{1000 + idx},28,0.707\n" for idx in range(1, 6)]
+    merged_text, _, cn_count = merge_b30_csv_texts(header + "".join(jp_rows), cn_header + "".join(cn_rows))
+
+    assert cn_count == 5
+    assert merged_text.splitlines()[101] == "CN-1,CN-1,29.8,29,900,Master,1001,n1001"
+    assert "0.707" not in merged_text
+
+
+def test_merge_b30_csv_texts_rejects_named_trailing_column() -> None:
+    header = "Song,,Constant,Level,Note Count,Difficulty,Song ID,Notes\n"
+    cn_header = "Song,,Constant,Level,Note Count,Difficulty,Song ID,Notes,Server\n"
+    jp_rows = [f"JP-{idx},JP-{idx},30.1,30,1000,Master,{idx},n{idx}\n" for idx in range(1, 101)]
+    cn_rows = [f"CN-{idx},CN-{idx},29.8,29,900,Master,{1000 + idx},n{1000 + idx},cn\n" for idx in range(1, 6)]
 
     with pytest.raises(ValueError, match="header mismatch"):
         merge_b30_csv_texts(header + "".join(jp_rows), cn_header + "".join(cn_rows))
