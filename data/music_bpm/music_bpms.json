@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 03:28:37",
+  "generated_at": "2026-12-21 03:47:51",
   "songs": [
     {
       "music_id": 1,
@@ -16440,6 +16440,24 @@
           "start_bar": 0.0,
           "end_bar": 92.0,
           "duration_sec": 147.2
+        }
+      ]
+    },
+    {
+      "music_id": 778,
+      "title": "キラー（REMIX）",
+      "source": "jp",
+      "bpm": 300.0,
+      "bpms": [
+        300.0
+      ],
+      "bpm_count": 1,
+      "bpm_segments": [
+        {
+          "bpm": 300.0,
+          "start_bar": 0.0,
+          "end_bar": 152.0,
+          "duration_sec": 121.6
         }
       ]
     },
