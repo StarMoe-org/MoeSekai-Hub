@@ -1,0 +1,256 @@
+{
+  "server": "cn",
+  "sha": "d031cd79a729ca1b090e104f4e2142fb1088375d",
+  "data_version": "6.4.1.11",
+  "committed_at": "2026-11-25T09:33:23Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:41:47Z",
+      "headline": "本次更新开放新年与周年主题扭蛋，并新增歌曲与3D服装。",
+      "highlights": [
+        "「[2027新春]免费招募」于12月31日至2027年2月28日开放。",
+        "「[2027元旦]福袋招募」于12月31日至2027年1月11日开放。",
+        "「[镜音铃]HAPPY ANNIVERSARY 2026招募」与「[镜音连]HAPPY ANNIVERSARY 2026招募」于12月23日至12月29日开放。",
+        "「周年記念高難易度書き下ろし楽曲メドレー」于10月10日登场。",
+        "3D服装新增。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增24个扭蛋，另有2个扭蛋有修改，6个扭蛋从列表中移除。",
+            "「[2027新春]免费招募」于12月31日至2027年2月28日开放。",
+            "「[2027元旦]福袋招募」于12月31日至2027年1月11日开放，「[2027元旦]绚烂节日招募」于12月31日至2027年1月4日开放。",
+            "「[镜音铃]HAPPY ANNIVERSARY 2026招募」与「[镜音连]HAPPY ANNIVERSARY 2026招募」于12月23日至12月29日开放。",
+            "「[朝比奈真冬]HAPPY BIRTHDAY 2027招募」于2027年1月23日至2027年1月29日开放，「[日野森雫]HAPPY BIRTHDAY 2026招募」于12月2日至12月8日开放。",
+            "「[2026圣诞]服装特惠招募」于12月23日至2027年1月1日开放，「[COLORFUL LIVE 5th 举办纪念]高级礼物招募」于2027年1月23日至2027年2月1日开放，「Gathering place招募」于2027年1月21日至2027年1月31日开放。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "新增3首歌曲，另有3首歌曲有修改。",
+            "「周年記念高難易度書き下ろし楽曲メドレー」于10月10日登场。",
+            "「プロセカULTIMATE楽曲メドレー」于9月27日登场。",
+            "「MASTER高難易度楽曲メドレー」于10月4日登场。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "4项贴纸有修改。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增624件3D服装。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:42:10Z",
+      "headline": "本次更新新增了多項轉蛋與樂曲，其中「[2027新春]免费招募」於12月31日開放，「周年記念高難易度書き下ろし楽曲メドレー」於10月10日登場。",
+      "highlights": [
+        "「[2027新春]免费招募」於12月31日開放，至2027年2月28日。",
+        "「[朝比奈真冬]HAPPY BIRTHDAY 2027招募」與「[朝比奈真冬]HAPPY BIRTHDAY Memories招募」於2027年1月23日開放，至2027年1月29日。",
+        "「[镜音铃]HAPPY ANNIVERSARY 2026招募」與「[镜音连]HAPPY ANNIVERSARY 2026招募」於12月23日開放，至12月29日。",
+        "「[2027元旦]福袋招募」與「[2027元旦]绚烂节日招募」於12月31日開放。",
+        "「周年記念高難易度書き下ろし楽曲メドレー」於10月10日登場。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "轉蛋新增了24項、調整2項，並有6項從列表中移除。",
+            "新增的轉蛋包含「[2027新春]免费招募」，於12月31日開放，至2027年2月28日。",
+            "「[朝比奈真冬]HAPPY BIRTHDAY 2027招募」與「[朝比奈真冬]HAPPY BIRTHDAY Memories招募」於2027年1月23日開放，至2027年1月29日。",
+            "「[镜音铃]HAPPY ANNIVERSARY 2026招募」與「[镜音连]HAPPY ANNIVERSARY 2026招募」於12月23日開放，至12月29日。",
+            "「[2027元旦]福袋招募」與「[2027元旦]绚烂节日招募」於12月31日開放，分別至2027年1月11日與2027年1月4日。",
+            "從列表中移除的轉蛋包括「[Trick or treat]★4成员必出招募」、「[复刻]交错「世界」的梦幻祭招募」、「Get my bright wings招募」與「[1.5周年纪念]免费招募」。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲新增了3首、調整3首。",
+            "「周年記念高難易度書き下ろし楽曲メドレー」於10月10日登場。",
+            "「プロセカULTIMATE楽曲メドレー」於9月27日登場。",
+            "「MASTER高難易度楽曲メドレー」於10月4日登場。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "貼圖有4項調整。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "3D服裝新增了624項。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:41:36Z",
+      "headline": "The update added 24 gachas, 3 songs and 624 3D costumes.",
+      "highlights": [
+        "24 gachas were added, including \"[2027元旦]福袋招募\" and \"[朝比奈真冬]HAPPY BIRTHDAY 2027招募\".",
+        "3 songs were added, including \"周年記念高難易度書き下ろし楽曲メドレー\" and \"MASTER高難易度楽曲メドレー\".",
+        "624 3D costumes were added.",
+        "Six gachas were taken out of the listings.",
+        "Two gachas, 3 songs and 4 stamps were modified."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "The update added 24 gachas.",
+            "Two gachas were modified.",
+            "Six gachas were taken out of the listings.",
+            "New gachas include \"[Winter Sports]服装特惠招募\" from December 26 to January 9, 2027, and \"[夹克]服装特惠招募\" from December 12 to December 26.",
+            "Other additions include \"[2026圣诞]服装特惠招募\" from December 23 to January 1, 2027, and \"[2027元旦]福袋招募\" from December 31 to January 11, 2027.",
+            "Birthday and anniversary additions include \"[朝比奈真冬]HAPPY BIRTHDAY 2027招募\" from January 23, 2027 to January 29, 2027, and \"[镜音连]HAPPY ANNIVERSARY 2026招募\" from December 23 to December 29."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "The update added 3 songs.",
+            "Three songs were modified.",
+            "New songs include \"周年記念高難易度書き下ろし楽曲メドレー\" from October 10, \"プロセカULTIMATE楽曲メドレー\" from September 27, and \"MASTER高難易度楽曲メドレー\" from October 4."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "Four stamps were modified."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "The update added 624 3D costumes."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:42:18Z",
+      "headline": "「[2027新春]免费招募」を含むガチャや楽曲、3D衣装の追加が行われました。",
+      "highlights": [
+        "「[2027新春]免费招募」が追加され、12月31日から2027年2月28日まで開催されます。",
+        "「[朝比奈真冬]HAPPY BIRTHDAY 2027招募」が追加され、2027年1月23日から2027年1月29日まで開催されます。",
+        "「周年記念高難易度書き下ろし楽曲メドレー」「プロセカULTIMATE楽曲メドレー」「MASTER高難易度楽曲メドレー」が追加されました。",
+        "3D衣装が追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャは24件追加されました。2件が変更され、6件が削除されました。削除されたものには「[Trick or treat]★4成员必出招募」「[复刻]交错「世界」的梦幻祭招募」「Get my bright wings招募」「[1.5周年纪念]免费招募」があります。",
+            "「[日野森雫]HAPPY BIRTHDAY Memories招募」と「[日野森雫]HAPPY BIRTHDAY 2026招募」は12月2日から12月8日まで、「[复刻]妖物横行的京都招募」は12月5日から12月19日まで、「Human×Tech招募」は12月10日から12月21日まで、「[夹克]服装特惠招募」は12月12日から12月26日まで開催されます。",
+            "「[复刻]彷徨的隐士之路招募」は12月19日から2027年1月2日まで、「The Light We Found招募」は12月21日から12月31日まで、「[镜音连]HAPPY ANNIVERSARY Memories招募」「[镜音连]HAPPY ANNIVERSARY 2026招募」「[镜音铃]HAPPY ANNIVERSARY Memories招募」「[镜音铃]HAPPY ANNIVERSARY 2026招募」は12月23日から12月29日まで、「[2026圣诞]服装特惠招募」は12月23日から2027年1月1日まで開催されます。",
+            "「[Winter Sports]服装特惠招募」は12月26日から2027年1月9日まで、「福财神签招募（极）」「福财神签招募（特）」「福财神签招募（大）」は12月31日から2027年1月31日まで、「[2027元旦]运势挑战1/2自选清单招募」と「[2027元旦]福袋招募」は12月31日から2027年1月11日まで、「[2027元旦]绚烂节日招募」は12月31日から2027年1月4日まで、「[2027新春]免费招募」は12月31日から2027年2月28日まで開催されます。",
+            "「Gathering place招募」は2027年1月21日から2027年1月31日まで、「[朝比奈真冬]HAPPY BIRTHDAY Memories招募」と「[朝比奈真冬]HAPPY BIRTHDAY 2027招募」は2027年1月23日から2027年1月29日まで、「[COLORFUL LIVE 5th 举办纪念]高级礼物招募」は2027年1月23日から2027年2月1日まで開催されます。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲は3件追加されました。3件が変更されました。",
+            "「周年記念高難易度書き下ろし楽曲メドレー」が10月10日に追加されました。",
+            "「プロセカULTIMATE楽曲メドレー」が9月27日に追加されました。",
+            "「MASTER高難易度楽曲メドレー」が10月4日に追加されました。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "スタンプは4件変更されました。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が624点追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:42:06Z",
+      "headline": "중국 서버에 새 가챠와 악곡, 3D 의상이 추가됐다.",
+      "highlights": [
+        "새 가챠 \"[2026圣诞]服装特惠招募\"가 12월 23일부터 2027년 1월 1일까지 열린다.",
+        "\"[镜音铃]HAPPY ANNIVERSARY 2026招募\"와 \"[镜音连]HAPPY ANNIVERSARY 2026招募\"가 12월 23일부터 12월 29일까지 열린다.",
+        "악곡 \"周年記念高難易度書き下ろし楽曲メドレー\"가 추가됐다.",
+        "3D 의상이 새로 추가됐다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 24종이 추가됐다. \"[Winter Sports]服装特惠招募\"은 12월 26일부터 2027년 1월 9일까지, \"[夹克]服装特惠招募\"은 12월 12일부터 12월 26일까지, \"[2026圣诞]服装特惠招募\"은 12월 23일부터 2027년 1월 1일까지 열린다.",
+            "추가된 가챠로 \"[镜音铃]HAPPY ANNIVERSARY 2026招募\"와 \"[镜音连]HAPPY ANNIVERSARY 2026招募\"가 12월 23일부터 12월 29일까지, \"[朝比奈真冬]HAPPY BIRTHDAY 2027招募\"가 2027년 1월 23일부터 2027년 1월 29일까지 열린다.",
+            "추가된 \"[2027元旦]福袋招募\"는 12월 31일부터 2027년 1월 11일까지, \"[2027新春]免费招募\"는 12월 31일부터 2027년 2월 28일까지 열린다.",
+            "가챠 2종이 변경됐다.",
+            "가챠 6종이 게임 내 목록에서 제거됐다. 그중 \"[Trick or treat]★4成员必出招募\"와 \"Get my bright wings招募\"가 있다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 3곡이 추가됐다. \"周年記念高難易度書き下ろし楽曲メドレー\"의 시작일은 10월 10일, \"プロセカULTIMATE楽曲メドレー\"의 시작일은 9월 27일, \"MASTER高難易度楽曲メドレー\"의 시작일은 10월 4일이다.",
+            "악곡 3곡이 변경됐다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "스탬프 4종이 변경됐다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 624종이 추가됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

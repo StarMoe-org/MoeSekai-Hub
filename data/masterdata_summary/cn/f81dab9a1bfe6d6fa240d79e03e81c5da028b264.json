@@ -1,0 +1,125 @@
+{
+  "server": "cn",
+  "sha": "f81dab9a1bfe6d6fa240d79e03e81c5da028b264",
+  "data_version": "6.4.1.15",
+  "committed_at": "2026-12-11T15:11:18Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:41:11Z",
+      "headline": "新增两个宵崎奏生日扭蛋，于2027年2月6日至2027年2月12日开放。",
+      "highlights": [
+        "新增「[宵崎奏]HAPPY BIRTHDAY Memories招募」，于2027年2月6日至2027年2月12日开放。",
+        "新增「[宵崎奏]HAPPY BIRTHDAY 2027招募」，于2027年2月6日至2027年2月12日开放。",
+        "扭蛋列表中共新增2个招募，另有3个招募已从列表中移除。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增「[宵崎奏]HAPPY BIRTHDAY Memories招募」，于2027年2月6日至2027年2月12日开放。",
+            "新增「[宵崎奏]HAPPY BIRTHDAY 2027招募」，于2027年2月6日至2027年2月12日开放。",
+            "扭蛋共新增2个招募。",
+            "有3个招募已从扭蛋列表中移除：「[日野森雫]HAPPY BIRTHDAY Memories招募」、「[日野森雫]HAPPY BIRTHDAY 2026招募」和「想望的逐星之人 招募」。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:47:46Z",
+      "headline": "宵崎奏的兩檔生日轉蛋於2027年2月6日開放，同時有三檔轉蛋從列表中移除。",
+      "highlights": [
+        "「[宵崎奏]HAPPY BIRTHDAY Memories招募」於2027年2月6日開放，至2027年2月12日。",
+        "「[宵崎奏]HAPPY BIRTHDAY 2027招募」於2027年2月6日開放，至2027年2月12日。",
+        "「[日野森雫]HAPPY BIRTHDAY Memories招募」、「[日野森雫]HAPPY BIRTHDAY 2026招募」與「想望的逐星之人 招募」已從轉蛋列表中移除。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "本次新增2檔轉蛋。",
+            "「[宵崎奏]HAPPY BIRTHDAY Memories招募」於2027年2月6日開放，至2027年2月12日。",
+            "「[宵崎奏]HAPPY BIRTHDAY 2027招募」於2027年2月6日開放，至2027年2月12日。",
+            "共3檔轉蛋從列表中移除：「[日野森雫]HAPPY BIRTHDAY Memories招募」、「[日野森雫]HAPPY BIRTHDAY 2026招募」與「想望的逐星之人 招募」。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:47:45Z",
+      "headline": "Two new 宵崎奏 birthday gachas were added, both running from February 6 to February 12, 2027.",
+      "highlights": [
+        "\"[宵崎奏]HAPPY BIRTHDAY Memories招募\" was added, running from February 6 to February 12, 2027.",
+        "\"[宵崎奏]HAPPY BIRTHDAY 2027招募\" was added, running from February 6 to February 12, 2027.",
+        "Three gachas were removed: \"[日野森雫]HAPPY BIRTHDAY Memories招募\", \"[日野森雫]HAPPY BIRTHDAY 2026招募\" and \"想望的逐星之人 招募\"."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "\"[宵崎奏]HAPPY BIRTHDAY Memories招募\" runs from February 6 to February 12, 2027.",
+            "\"[宵崎奏]HAPPY BIRTHDAY 2027招募\" runs from February 6 to February 12, 2027.",
+            "The removed gachas are \"[日野森雫]HAPPY BIRTHDAY Memories招募\", \"[日野森雫]HAPPY BIRTHDAY 2026招募\" and \"想望的逐星之人 招募\"."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:47:54Z",
+      "headline": "宵崎奏のHAPPY BIRTHDAY関連ガチャ2件が追加されました。",
+      "highlights": [
+        "「[宵崎奏]HAPPY BIRTHDAY Memories招募」と「[宵崎奏]HAPPY BIRTHDAY 2027招募」が追加されました。",
+        "いずれも2027年2月6日から2027年2月12日まで開催です。",
+        "ガチャ3件が一覧から外れました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「[宵崎奏]HAPPY BIRTHDAY Memories招募」が2027年2月6日から2027年2月12日まで開催。",
+            "「[宵崎奏]HAPPY BIRTHDAY 2027招募」が2027年2月6日から2027年2月12日まで開催。",
+            "「[日野森雫]HAPPY BIRTHDAY Memories招募」が一覧から外れました。",
+            "「[日野森雫]HAPPY BIRTHDAY 2026招募」が一覧から外れました。",
+            "「想望的逐星之人 招募」が一覧から外れました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:47:48Z",
+      "headline": "\"[宵崎奏]HAPPY BIRTHDAY Memories招募\"와 \"[宵崎奏]HAPPY BIRTHDAY 2027招募\"가 추가돼 2027년 2월 6일부터 2027년 2월 12일까지 열린다.",
+      "highlights": [
+        "\"[宵崎奏]HAPPY BIRTHDAY Memories招募\"가 추가됐다. 기간은 2027년 2월 6일부터 2027년 2월 12일까지다.",
+        "\"[宵崎奏]HAPPY BIRTHDAY 2027招募\"도 같은 기간에 추가됐다.",
+        "\"[日野森雫]HAPPY BIRTHDAY Memories招募\", \"[日野森雫]HAPPY BIRTHDAY 2026招募\", \"想望的逐星之人 招募\"가 목록에서 제외됐다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 2종이 추가되고 3종이 목록에서 제외됐다.",
+            "\"[宵崎奏]HAPPY BIRTHDAY Memories招募\"가 2027년 2월 6일부터 2027년 2월 12일까지 열린다.",
+            "\"[宵崎奏]HAPPY BIRTHDAY 2027招募\"도 2027년 2월 6일부터 2027년 2월 12일까지 열린다.",
+            "\"[日野森雫]HAPPY BIRTHDAY Memories招募\"가 목록에서 제외됐다.",
+            "\"[日野森雫]HAPPY BIRTHDAY 2026招募\"가 목록에서 제외됐다.",
+            "\"想望的逐星之人 招募\"가 목록에서 제외됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

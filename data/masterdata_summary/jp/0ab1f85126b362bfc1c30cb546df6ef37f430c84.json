@@ -1,0 +1,502 @@
+{
+  "server": "jp",
+  "sha": "0ab1f85126b362bfc1c30cb546df6ef37f430c84",
+  "data_version": "7.1.0.42",
+  "committed_at": "2026-10-31T02:30:58Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:20:37Z",
+      "headline": "活动「为某朝的你，奏响旋律」与MEIKO周年内容登场，同时新增6张卡牌和2首歌曲。",
+      "highlights": [
+        "活动「为某朝的你，奏响旋律」于10月31日至11月8日举办，活动剧情共8话。",
+        "MEIKO的周年卡牌「Happy Anniversary！！2026」于11月1日登场，配合「[MEIKO]HAPPY ANNIVERSARY 2026招募」等扭蛋。",
+        "新增6张卡牌，其中4张为★4：「为了打破枷锁」（巡音流歌）、「哪怕只有一丝暖意」（朝比奈真冬）、「在黑暗的尽头」（宵崎奏）等。",
+        "新增2首歌曲：「ULTIM@TE☆BE∀M!!」由xi创作，「掠食者」由遼遼创作。",
+        "新增703款3D服装、38个称号与26件MySEKAI家具。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "活动「为某朝的你，奏响旋律」于10月31日至11月8日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "活动剧情「为某朝的你，奏响旋律」共8话。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "共新增4个扭蛋，另有1个扭蛋的时间调整。",
+            "「幽暗中的微光招募」于10月31日至11月11日开放。",
+            "「[MEIKO]HAPPY ANNIVERSARY Memories招募」与「[MEIKO]HAPPY ANNIVERSARY 2026招募」于11月1日至11月7日开放。",
+            "「缤纷月卡招募」于11月2日开放。",
+            "「缤纷月卡招募」的时间调整为10月5日至11月2日。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "共新增6张卡牌。",
+            "「Happy Anniversary！！2026」（MEIKO，周年）于11月1日登场。",
+            "「学习与快乐兼得」（晓山瑞希，★2）、「念及那份决心」（东云绘名，★3）于10月31日登场。",
+            "「为了打破枷锁」（巡音流歌，★4）、「哪怕只有一丝暖意」（朝比奈真冬，★4）、「在黑暗的尽头」（宵崎奏，★4）于10月31日登场。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "共新增2首歌曲。",
+            "「ULTIM@TE☆BE∀M!!」由xi创作，于10月31日登场。",
+            "「掠食者」由遼遼创作，于11月2日登场。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "共新增2场虚拟演唱会，另有3场的时间调整。",
+            "「为某朝的你，奏响旋律 后日谈·演唱会」于10月31日至11月11日举办。",
+            "「HAPPY ANNIVERSARY演唱会 MEIKO 2026」于11月3日至11月6日举办。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "共新增4枚贴纸。",
+            "「[表情]冬弥和绘名：那家伙就拜托你了哦」（青柳冬弥）。",
+            "「[表情]心羽和绘名：好想听小豆泽同学唱歌呀」（小豆泽心羽）。",
+            "「[表情]遥和冬弥：带着笑容前进吧」（桐谷遥）。",
+            "「[表情]奏：真厉害啊……」（宵崎奏）。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "共新增703款3D服装，其中包括「Labyrinth of Time」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "共新增26件MySEKAI家具，1件时间调整。",
+            "新增家具包括「[リミテッドスタイル vol.5] KAITOのぬいぐるみ/L」、「[リミテッドスタイル vol.5] KAITOのぬいぐるみ/M」、「[リミテッドスタイル vol.5] KAITOのぬいぐるみ/S」与「[リミテッドスタイル vol.5] レンのぬいぐるみ/L」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "共新增38个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:20:39Z",
+      "headline": "活動「いつかの君へ、旋律を」與MEIKO週年相關內容登場，並新增6張卡片、4個轉蛋與2首樂曲。",
+      "highlights": [
+        "活動「いつかの君へ、旋律を」於10月31日至11月8日舉辦，活動劇情共8話。",
+        "新增6張卡片，其中MEIKO的「Happy Anniversary！！2026」於11月1日登場，其餘5張於10月31日登場。",
+        "新增4個轉蛋，「[MEIKO]HAPPY ANNIVERSARYメモリーズガチャ」與「[MEIKO]HAPPY ANNIVERSARY2026ガチャ」於11月1日至11月7日開放。",
+        "樂曲「ULTIM@TE☆BE∀M!!」由xi創作，於10月31日登場；「プレデター」由遼遼創作，於11月2日登場。",
+        "新增703件3D服裝、26件MySEKAI家具與38個稱號。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "活動「いつかの君へ、旋律を」於10月31日至11月8日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "活動劇情「いつかの君へ、旋律を」新增，共8話。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "新增4個轉蛋，「Lit in the Darkガチャ」於10月31日至11月11日開放。",
+            "「[MEIKO]HAPPY ANNIVERSARYメモリーズガチャ」與「[MEIKO]HAPPY ANNIVERSARY2026ガチャ」於11月1日至11月7日開放。",
+            "新增「カラフルパスガチャ」，於11月2日開放；原本的「カラフルパスガチャ」開放期間為10月5日至11月2日。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "新增6張卡片。",
+            "「Happy Anniversary！！2026」（MEIKO，週年）於11月1日登場。",
+            "「勉強と楽しいの両立」（曉山瑞希，★2）、「覚悟を想って」（東雲繪名，★3）、「鍵を壊すために」（巡音流歌，★4）、「ほんの少しの温もりを」（朝比奈真冬，★4）與「暗闇の果てに」（宵崎奏，★4）於10月31日登場。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "新增2首樂曲。",
+            "「ULTIM@TE☆BE∀M!!」由xi創作，於10月31日登場。",
+            "「プレデター」由遼遼創作，於11月2日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "新增2場虛擬演唱會。",
+            "「HAPPY ANNIVERSARYライブ MEIKO 2026」於11月3日至11月6日舉辦。",
+            "「いつかの君へ、旋律を アフターライブ」於10月31日至11月11日舉辦。",
+            "另有3場虛擬演唱會的內容已更新。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "新增4張貼圖。",
+            "「[スタンプ]冬弥と絵名：あいつのことよろしくね」（青柳冬彌）、「[スタンプ]こはねと絵名：小豆沢さんの歌聴きたいな」（小豆澤心羽）、「[スタンプ]遥と冬弥：笑顔でいきましょう」（桐谷遙）與「[スタンプ]奏：すごいな…」（宵崎奏）。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "新增703件3D服裝，包含「Labyrinth of Time」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增26件MySEKAI家具，包含「[リミテッドスタイル vol.5] KAITOのぬいぐるみ/L」、「[リミテッドスタイル vol.5] KAITOのぬいぐるみ/M」、「[リミテッドスタイル vol.5] KAITOのぬいぐるみ/S」與「[リミテッドスタイル vol.5] レンのぬいぐるみ/L」。",
+            "另有1件MySEKAI家具已更新。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增38個稱號。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:21:00Z",
+      "headline": "The update added the event \"いつかの君へ、旋律を\", new cards, songs, gachas, virtual lives, stamps, 3D costumes, MySEKAI fixtures and honors.",
+      "highlights": [
+        "The event \"いつかの君へ、旋律を\" runs October 31 to November 8, and its event story has 8 episodes.",
+        "New cards include \"Happy Anniversary！！2026\" for MEIKO and \"暗闇の果てに\" for Kanade Yoisaki.",
+        "The songs \"プレデター\" and \"ULTIM@TE☆BE∀M!!\" were added.",
+        "The gachas \"[MEIKO]HAPPY ANNIVERSARY2026ガチャ\" and \"Lit in the Darkガチャ\" were added.",
+        "The virtual live \"HAPPY ANNIVERSARYライブ MEIKO 2026\" was added."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "One event was added: \"いつかの君へ、旋律を\" from October 31 to November 8."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "One event story was added: \"いつかの君へ、旋律を\", with 8 episodes."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Four gachas were added: \"カラフルパスガチャ\" from November 2, \"[MEIKO]HAPPY ANNIVERSARYメモリーズガチャ\" from November 1 to November 7, \"[MEIKO]HAPPY ANNIVERSARY2026ガチャ\" from November 1 to November 7, and \"Lit in the Darkガチャ\" from October 31 to November 11.",
+            "One gacha was rescheduled: \"カラフルパスガチャ\" now runs October 5 to November 2."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "Six cards were added.",
+            "\"Happy Anniversary！！2026\" for MEIKO, Anniversary, from November 1.",
+            "\"勉強と楽しいの両立\" for Mizuki Akiyama, ★2, from October 31.",
+            "\"覚悟を想って\" for Ena Shinonome, ★3, from October 31.",
+            "\"鍵を壊すために\" for Megurine Luka, ★4, from October 31; \"ほんの少しの温もりを\" for Mafuyu Asahina, ★4, from October 31; and \"暗闇の果てに\" for Kanade Yoisaki, ★4, from October 31."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "Two songs were added: \"プレデター\" with songwriter 遼遼 from November 2, and \"ULTIM@TE☆BE∀M!!\" with songwriter xi from October 31."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "Two virtual lives were added: \"HAPPY ANNIVERSARYライブ MEIKO 2026\" from November 3 to November 6, and \"いつかの君へ、旋律を アフターライブ\" from October 31 to November 11.",
+            "Three virtual lives were modified."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "Four stamps were added: \"[スタンプ]冬弥と絵名：あいつのことよろしくね\" for Toya Aoyagi, \"[スタンプ]こはねと絵名：小豆沢さんの歌聴きたいな\" for Kohane Azusawa, \"[スタンプ]遥と冬弥：笑顔でいきましょう\" for Haruka Kiritani, and \"[スタンプ]奏：すごいな…\" for Kanade Yoisaki."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "703 3D costumes were added, including \"Labyrinth of Time\"."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "26 MySEKAI fixtures were added and one was modified.",
+            "Added fixtures include \"[リミテッドスタイル vol.5] KAITOのぬいぐるみ/L\", \"[リミテッドスタイル vol.5] KAITOのぬいぐるみ/M\", \"[リミテッドスタイル vol.5] KAITOのぬいぐるみ/S\" and \"[リミテッドスタイル vol.5] レンのぬいぐるみ/L\"."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "38 honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:20:37Z",
+      "headline": "イベント「いつかの君へ、旋律を」が10月31日から11月8日まで開催され、楽曲やカード、MEIKOのアニバーサリー関連のガチャなどが追加されました。",
+      "highlights": [
+        "イベント「いつかの君へ、旋律を」が10月31日から11月8日まで開催、イベントストーリーは全8話。",
+        "楽曲「ULTIM@TE☆BE∀M!!」が10月31日、「プレデター」が11月2日に追加。",
+        "「[MEIKO]HAPPY ANNIVERSARY2026ガチャ」など4つのガチャが追加。",
+        "カード6枚が追加、MEIKO「Happy Anniversary！！2026」は11月1日から。",
+        "3D衣装703点、マイセカイ家具26点、称号38点が追加。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "イベント「いつかの君へ、旋律を」が10月31日から11月8日まで開催。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "イベントストーリー「いつかの君へ、旋律を」が全8話で追加されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャが4つ追加され、1つが変更されました。",
+            "「[MEIKO]HAPPY ANNIVERSARYメモリーズガチャ」が11月1日から11月7日まで開催。",
+            "「[MEIKO]HAPPY ANNIVERSARY2026ガチャ」が11月1日から11月7日まで開催。",
+            "「Lit in the Darkガチャ」が10月31日から11月11日まで開催。",
+            "「カラフルパスガチャ」が11月2日から開催。",
+            "「カラフルパスガチャ」の期間が10月5日から11月2日までに変更されました。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "カードが6枚追加されました。",
+            "「Happy Anniversary！！2026」はMEIKOのアニバーサリーで、11月1日から。",
+            "「鍵を壊すために」は巡音ルカの★4、「ほんの少しの温もりを」は朝比奈まふゆの★4、「暗闇の果てに」は宵崎奏の★4で、いずれも10月31日から。",
+            "「覚悟を想って」は東雲絵名の★3、「勉強と楽しいの両立」は暁山瑞希の★2で、いずれも10月31日から。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲「ULTIM@TE☆BE∀M!!」が10月31日に追加、制作はxi。",
+            "楽曲「プレデター」が11月2日に追加、制作は遼遼。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "バーチャルライブが2つ追加され、3つが変更されました。",
+            "「HAPPY ANNIVERSARYライブ MEIKO 2026」が11月3日から11月6日まで開催。",
+            "「いつかの君へ、旋律を アフターライブ」が10月31日から11月11日まで開催。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "スタンプが4つ追加されました。",
+            "「[スタンプ]冬弥と絵名：あいつのことよろしくね」は青柳冬弥、「[スタンプ]こはねと絵名：小豆沢さんの歌聴きたいな」は小豆沢こはね、「[スタンプ]遥と冬弥：笑顔でいきましょう」は桐谷遥、「[スタンプ]奏：すごいな…」は宵崎奏。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が703点追加されました。",
+            "「Labyrinth of Time」の衣装が追加されています。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具が26点追加され、1点が変更されました。",
+            "「[リミテッドスタイル vol.5] KAITOのぬいぐるみ/L」「[リミテッドスタイル vol.5] KAITOのぬいぐるみ/M」「[リミテッドスタイル vol.5] KAITOのぬいぐるみ/S」「[リミテッドスタイル vol.5] レンのぬいぐるみ/L」などが追加されました。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が38点追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:20:51Z",
+      "headline": "새 이벤트 \"いつかの君へ、旋律を\"가 10월 31일부터 11월 8일까지 열리고, MEIKO 애니버서리 가챠와 카드, 버추얼 라이브가 함께 추가됐다.",
+      "highlights": [
+        "이벤트 \"いつかの君へ、旋律を\"가 10월 31일부터 11월 8일까지 진행되며, 이벤트 스토리 \"いつかの君へ、旋律を\" 8화가 추가됐다.",
+        "MEIKO 애니버서리로 \"[MEIKO]HAPPY ANNIVERSARYメモリーズガチャ\"와 \"[MEIKO]HAPPY ANNIVERSARY2026ガチャ\"가 11월 1일부터 11월 7일까지 열리고, 애니버서리 카드 \"Happy Anniversary！！2026\"가 추가됐다.",
+        "신곡 \"ULTIM@TE☆BE∀M!!\"이 10월 31일, \"プレデター\"가 11월 2일 추가됐다.",
+        "카드 6종과 스탬프 4종이 새로 나왔다.",
+        "3D 의상 \"Labyrinth of Time\"을 포함해 703종이 추가됐다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "이벤트 \"いつかの君へ、旋律を\"가 10월 31일부터 11월 8일까지 진행된다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "이벤트 스토리 \"いつかの君へ、旋律を\"가 8화 분량으로 추가됐다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 4종이 추가됐다.",
+            "\"カラフルパスガチャ\"가 11월 2일부터 시작된다.",
+            "\"[MEIKO]HAPPY ANNIVERSARYメモリーズガチャ\"가 11월 1일부터 11월 7일까지 진행된다.",
+            "\"[MEIKO]HAPPY ANNIVERSARY2026ガチャ\"가 11월 1일부터 11월 7일까지 진행된다.",
+            "\"Lit in the Darkガチャ\"가 10월 31일부터 11월 11일까지 진행된다.",
+            "\"カラフルパスガチャ\"는 10월 5일부터 11월 2일까지의 일정으로 바뀌었다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "카드 6종이 추가됐고, \"Happy Anniversary！！2026\"는 MEIKO의 애니버서리 카드로 11월 1일부터 등장한다.",
+            "\"勉強と楽しいの両立\"는 아키야마 미즈키의 ★2 카드로 10월 31일 추가됐다.",
+            "\"覚悟を想って\"는 시노노메 에나의 ★3 카드로 10월 31일 추가됐다.",
+            "\"鍵を壊すために\"는 메구리네 루카의 ★4 카드로 10월 31일 추가됐다.",
+            "\"ほんの少しの温もりを\"는 아사히나 마후유의 ★4 카드로 10월 31일 추가됐다.",
+            "\"暗闇の果てに\"는 요이사키 카나데의 ★4 카드로 10월 31일 추가됐다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 2곡이 추가됐다.",
+            "\"ULTIM@TE☆BE∀M!!\"이 10월 31일 추가됐으며 작곡은 xi다.",
+            "\"プレデター\"가 11월 2일 추가됐으며 작곡은 遼遼다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "버추얼 라이브 2종이 추가됐다.",
+            "\"HAPPY ANNIVERSARYライブ MEIKO 2026\"가 11월 3일부터 11월 6일까지 열린다.",
+            "\"いつかの君へ、旋律を アフターライブ\"가 10월 31일부터 11월 11일까지 열린다.",
+            "버추얼 라이브 3종의 일정이 변경됐다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "스탬프 4종이 추가됐다.",
+            "\"[スタンプ]冬弥と絵名：あいつのことよろしくね\"가 아오야기 토야 관련 스탬프로 추가됐다.",
+            "\"[スタンプ]こはねと絵名：小豆沢さんの歌聴きたいな\"가 아즈사와 코하네 관련 스탬프로 추가됐다.",
+            "\"[スタンプ]遥と冬弥：笑顔でいきましょう\"가 키리타니 하루카 관련 스탬프로 추가됐다.",
+            "\"[スタンプ]奏：すごいな…\"가 요이사키 카나데 관련 스탬프로 추가됐다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 703종이 추가됐으며, 그중 \"Labyrinth of Time\"이 포함됐다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 26종이 추가되고 1종이 변경됐다.",
+            "\"[リミテッドスタイル vol.5] KAITOのぬいぐるみ/L\", \"[リミテッドスタイル vol.5] KAITOのぬいぐるみ/M\", \"[リミテッドスタイル vol.5] KAITOのぬいぐるみ/S\"가 추가됐다.",
+            "\"[リミテッドスタイル vol.5] レンのぬいぐるみ/L\"가 추가됐다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 38종이 추가됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

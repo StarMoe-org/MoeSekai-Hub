@@ -1,0 +1,120 @@
+{
+  "server": "jp",
+  "sha": "3861d5f8abec7399ed41d21b23692d9ec8a1bba8",
+  "data_version": "7.1.0.103",
+  "committed_at": "2026-11-30T11:47:11Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:14:28Z",
+      "headline": "3个扭蛋的开放时间已调整为11月25日至12月1日，其中包含「Leo/need Memories招募」。",
+      "highlights": [
+        "「Leo/need Memories招募」的开放时间已调整为11月25日至12月1日。",
+        "「[新手应援]Leo/need Memories 养成礼包招募」的开放时间已调整为11月25日至12月1日。",
+        "「[100次限定]Leo/need Memories 养成应援Prize招募」的开放时间已调整为11月25日至12月1日。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "「Leo/need Memories招募」的开放时间已调整为11月25日至12月1日。",
+            "「[新手应援]Leo/need Memories 养成礼包招募」的开放时间已调整为11月25日至12月1日。",
+            "「[100次限定]Leo/need Memories 养成应援Prize招募」的开放时间已调整为11月25日至12月1日。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:14:24Z",
+      "headline": "3款轉蛋的開放期間已調整為11月25日至12月1日。",
+      "highlights": [
+        "「Leo/need Memoriesガチャ」開放期間為11月25日至12月1日。",
+        "「[初心者応援]Leo/need Memories グローアップギフトガチャ」開放期間為11月25日至12月1日。",
+        "「[100回限定]Leo/need Memories 育成応援プライズガチャ」開放期間為11月25日至12月1日。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "3款轉蛋的開放期間已調整為11月25日至12月1日。",
+            "「Leo/need Memoriesガチャ」開放期間為11月25日至12月1日。",
+            "「[初心者応援]Leo/need Memories グローアップギフトガチャ」開放期間為11月25日至12月1日。",
+            "「[100回限定]Leo/need Memories 育成応援プライズガチャ」開放期間為11月25日至12月1日。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:54:36Z",
+      "headline": "Three Leo/need gachas were rescheduled to run from November 25 through December 1.",
+      "highlights": [
+        "\"Leo/need Memoriesガチャ\" received the new dates November 25 to December 1.",
+        "\"[初心者応援]Leo/need Memories グローアップギフトガチャ\" received the same new dates.",
+        "\"[100回限定]Leo/need Memories 育成応援プライズガチャ\" received the same new dates."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "\"Leo/need Memoriesガチャ\" was rescheduled to November 25 through December 1.",
+            "\"[初心者応援]Leo/need Memories グローアップギフトガチャ\" was rescheduled to November 25 through December 1.",
+            "\"[100回限定]Leo/need Memories 育成応援プライズガチャ\" was rescheduled to November 25 through December 1."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:54:31Z",
+      "headline": "Leo/need Memoriesガチャなど3件のガチャの開催期間が11月25日から12月1日までに変更されました。",
+      "highlights": [
+        "「Leo/need Memoriesガチャ」は11月25日から12月1日まで開催。",
+        "「[初心者応援]Leo/need Memories グローアップギフトガチャ」は11月25日から12月1日まで開催。",
+        "「[100回限定]Leo/need Memories 育成応援プライズガチャ」は11月25日から12月1日まで開催。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "3件のガチャの開催期間が変更されました。",
+            "「Leo/need Memoriesガチャ」は11月25日から12月1日まで開催。",
+            "「[初心者応援]Leo/need Memories グローアップギフトガチャ」は11月25日から12月1日まで開催。",
+            "「[100回限定]Leo/need Memories 育成応援プライズガチャ」は11月25日から12月1日まで開催。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:54:42Z",
+      "headline": "Leo/need Memories 관련 가챠 3종이 11월 25일부터 12월 1일까지로 일정이 변경됐다.",
+      "highlights": [
+        "\"[初心者応援]Leo/need Memories グローアップギフトガチャ\"가 11월 25일부터 12월 1일까지로 일정이 변경됐다.",
+        "\"[100回限定]Leo/need Memories 育成応援プライズガチャ\"가 11월 25일부터 12월 1일까지로 일정이 변경됐다.",
+        "\"Leo/need Memoriesガチャ\"가 11월 25일부터 12월 1일까지로 일정이 변경됐다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"[初心者応援]Leo/need Memories グローアップギフトガチャ\"의 일정이 11월 25일부터 12월 1일까지로 변경됐다.",
+            "\"[100回限定]Leo/need Memories 育成応援プライズガチャ\"의 일정이 11월 25일부터 12월 1일까지로 변경됐다.",
+            "\"Leo/need Memoriesガチャ\"의 일정이 11월 25일부터 12월 1일까지로 변경됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

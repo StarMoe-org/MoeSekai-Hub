@@ -1,0 +1,138 @@
+{
+  "server": "en",
+  "sha": "2d6fd8a7fc8c27b17d920187ba5466af35b4cb4a",
+  "data_version": "6.1.50.40",
+  "committed_at": "2026-12-01T07:19:33Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:14:13Z",
+      "headline": "本次更新修改了98首歌曲，并新增了4个称号。",
+      "highlights": [
+        "98首歌曲进行了修改。",
+        "新增了4个称号。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "98首歌曲进行了修改。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增了4个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:14:17Z",
+      "headline": "本次更新中，98 項樂曲內容有更新，並新增 4 個稱號。",
+      "highlights": [
+        "樂曲共有 98 項內容更新。",
+        "新增 4 個稱號。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲共有 98 項內容更新。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增 4 個稱號。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:55:37Z",
+      "headline": "The update added 4 Honors and modified 98 songs.",
+      "highlights": [
+        "4 Honors were added.",
+        "98 songs were modified."
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "The update modified 98 songs."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "The update added 4 Honors."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:55:38Z",
+      "headline": "称号が4件追加され、98曲の楽曲情報が更新されました。",
+      "highlights": [
+        "称号が4件追加されました。",
+        "98曲の楽曲情報が更新されました。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "98曲の楽曲情報が更新されました。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が4件追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:55:44Z",
+      "headline": "칭호 4종이 새로 추가되고 악곡 98곡의 정보가 수정되었습니다.",
+      "highlights": [
+        "칭호 4종이 새로 추가되었습니다.",
+        "악곡 98곡의 정보가 수정되었습니다."
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 98곡의 정보가 수정되었습니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 4종이 새로 추가되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

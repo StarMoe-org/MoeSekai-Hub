@@ -1,0 +1,53 @@
+{
+  "server": "jp",
+  "sha": "c91348c62270ae2a251166816fb74068eda51441",
+  "data_version": "7.2.0.30",
+  "committed_at": "2026-12-22T21:00:04Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T06:50:32Z",
+      "headline": "本次更新没有新的游戏内容。",
+      "highlights": [
+        "上游只加入或更新了压缩版数据文件（compactCostume3ds.json），内容与原有文件相同。"
+      ],
+      "sections": []
+    },
+    "zh-TW": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T06:50:32Z",
+      "headline": "本次更新沒有新的遊戲內容。",
+      "highlights": [
+        "上游只加入或更新了壓縮版資料檔案（compactCostume3ds.json），內容與原有檔案相同。"
+      ],
+      "sections": []
+    },
+    "en-US": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T06:50:32Z",
+      "headline": "This update has no new game content.",
+      "highlights": [
+        "Only compact copies of existing data files were added or updated (compactCostume3ds.json)."
+      ],
+      "sections": []
+    },
+    "ja-JP": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T06:50:32Z",
+      "headline": "今回の更新に新しいゲーム内容はありません。",
+      "highlights": [
+        "既存データの圧縮版ファイル（compactCostume3ds.json）が追加・更新されただけです。"
+      ],
+      "sections": []
+    },
+    "ko-KR": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T06:50:32Z",
+      "headline": "이번 업데이트에는 새로운 게임 콘텐츠가 없습니다.",
+      "highlights": [
+        "기존 데이터의 압축본 파일(compactCostume3ds.json)만 추가되거나 갱신되었습니다."
+      ],
+      "sections": []
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "server": "cn",
+  "sha": "47d32cf4d0864fac510ed9cd9536f81a467fa4a8",
+  "data_version": "6.4.1.5",
+  "committed_at": "2026-10-29T05:03:20Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T07:03:43Z",
+      "headline": "本次更新没有新的活动、扭蛋、卡牌或歌曲。",
+      "highlights": [
+        "只调整了其他数据，共 1 个文件。"
+      ],
+      "sections": []
+    },
+    "zh-TW": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T07:03:43Z",
+      "headline": "本次更新沒有新的活動、轉蛋、卡片或樂曲。",
+      "highlights": [
+        "只調整了其他資料，共 1 個檔案。"
+      ],
+      "sections": []
+    },
+    "en-US": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T07:03:43Z",
+      "headline": "This update has no new events, gachas, cards or songs.",
+      "highlights": [
+        "Only other data was adjusted (1 files)."
+      ],
+      "sections": []
+    },
+    "ja-JP": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T07:03:43Z",
+      "headline": "今回の更新に新しいイベント・ガチャ・カード・楽曲はありません。",
+      "highlights": [
+        "その他のデータ（1 ファイル）のみ調整されました。"
+      ],
+      "sections": []
+    },
+    "ko-KR": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T07:03:43Z",
+      "headline": "이번 업데이트에는 새로운 이벤트, 가챠, 카드, 악곡이 없습니다.",
+      "highlights": [
+        "기타 데이터만 조정되었습니다(파일 1개)."
+      ],
+      "sections": []
+    }
+  }
+}

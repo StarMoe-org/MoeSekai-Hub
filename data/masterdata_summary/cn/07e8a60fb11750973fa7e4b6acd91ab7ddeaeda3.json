@@ -1,0 +1,155 @@
+{
+  "server": "cn",
+  "sha": "07e8a60fb11750973fa7e4b6acd91ab7ddeaeda3",
+  "data_version": "6.4.1.3",
+  "committed_at": "2026-10-22T11:25:21Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:23:09Z",
+      "headline": "「The Light We Found招募」将于12月21日至12月31日开放，歌曲方面也有更新。",
+      "highlights": [
+        "「The Light We Found招募」于12月21日至12月31日开放。",
+        "「“秋日”服装特惠招募」和「Follow my heart招募」已移除。",
+        "歌曲方面有更新。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "扭蛋新增1个、移除2个。",
+            "新增「The Light We Found招募」，于12月21日至12月31日开放。",
+            "移除「“秋日”服装特惠招募」和「Follow my heart招募」。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "3首歌曲有更新。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:50:51Z",
+      "headline": "「The Light We Found招募」於12月21日至12月31日開放，另有轉蛋移除及樂曲調整。",
+      "highlights": [
+        "「The Light We Found招募」於12月21日至12月31日開放。",
+        "「“秋日”服装特惠招募」已從轉蛋列表移除。",
+        "「Follow my heart招募」已從轉蛋列表移除。",
+        "樂曲資料有所調整。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "本次轉蛋新增1項，並移除2項。",
+            "「The Light We Found招募」於12月21日至12月31日開放。",
+            "「“秋日”服装特惠招募」已從轉蛋列表移除。",
+            "「Follow my heart招募」已從轉蛋列表移除。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲資料有3項調整。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:50:51Z",
+      "headline": "\"The Light We Found招募\" was added, gachas were taken out of the listings, and songs were modified.",
+      "highlights": [
+        "One gacha was added: \"The Light We Found招募\", with dates December 21 to December 31.",
+        "Two gachas were removed from the listings: \"“秋日”服装特惠招募\" and \"Follow my heart招募\".",
+        "Three songs were modified."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "\"The Light We Found招募\" was added, with dates December 21 to December 31.",
+            "\"“秋日”服装特惠招募\" was removed from the listings.",
+            "\"Follow my heart招募\" was removed from the listings."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "Songs were modified."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:50:40Z",
+      "headline": "「The Light We Found招募」が12月21日から12月31日まで開催され、楽曲3件の情報が更新されました。",
+      "highlights": [
+        "「The Light We Found招募」が追加されました。開催期間は12月21日から12月31日までです。",
+        "「“秋日”服装特惠招募」と「Follow my heart招募」が掲載から外れました。",
+        "楽曲3件の情報が更新されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「The Light We Found招募」が追加されました。12月21日から12月31日まで開催されます。",
+            "「“秋日”服装特惠招募」が掲載から外れました。",
+            "「Follow my heart招募」が掲載から外れました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲3件の情報が更新されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:50:37Z",
+      "headline": "\"The Light We Found招募\"가 추가되고, 가챠 2개가 목록에서 빠졌다.",
+      "highlights": [
+        "\"The Light We Found招募\"가 12월 21일부터 12월 31일까지 진행된다.",
+        "\"“秋日”服装特惠招募\"와 \"Follow my heart招募\"가 게임 목록에서 빠졌다.",
+        "악곡 3곡의 정보가 변경됐다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"The Light We Found招募\"가 추가되어 12월 21일부터 12월 31일까지 열린다.",
+            "\"“秋日”服装特惠招募\"가 목록에서 빠졌다.",
+            "\"Follow my heart招募\"가 목록에서 빠졌다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 3곡의 정보가 변경됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

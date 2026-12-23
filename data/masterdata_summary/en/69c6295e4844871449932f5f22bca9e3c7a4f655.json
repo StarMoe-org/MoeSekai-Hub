@@ -1,0 +1,437 @@
+{
+  "server": "en",
+  "sha": "69c6295e4844871449932f5f22bca9e3c7a4f655",
+  "data_version": "6.1.51.0",
+  "committed_at": "2026-12-09T07:57:48Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:13:09Z",
+      "headline": "活动「Finding the True Ending, Together」于12月10日至12月19日举办，同步新增5张卡牌与活动剧情。",
+      "highlights": [
+        "活动「Finding the True Ending, Together」于12月10日至12月19日举办，活动剧情共8话。",
+        "虚拟演唱会「Finding the True Ending, Together After Show」于12月10日至12月21日举办。",
+        "5张新卡牌于12月10日登场，包括星乃一歌、凤笑梦、巡音流歌、小豆泽心羽与朝比奈真冬的卡牌。",
+        "歌曲「Whatever whatever whatever」由Neru & z’5创作，于12月15日登场。",
+        "3个新扭蛋开放，其中「Human x Tech Gacha」于12月10日率先开放。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "活动「Finding the True Ending, Together」于12月10日至12月19日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "活动剧情「Finding the True Ending, Together」共8话。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增3个扭蛋。「Human x Tech Gacha」于12月10日至12月21日开放。",
+            "「Worldwide Costume Gacha Vol. 3」于12月15日至12月23日开放。",
+            "「[It's Back] That Flower, Once More Gacha」于12月17日至12月26日开放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "新增5张卡牌，均于12月10日登场。",
+            "★2「An Enticing VR Concert」，角色为星乃一歌。",
+            "★3「Fun Sweet Friend!」，角色为凤笑梦。",
+            "★4「Amusement Foreseen」，角色为巡音流歌。",
+            "★4「A Thrilling Chase」，角色为小豆泽心羽。",
+            "★4「A Memory In My Hand」，角色为朝比奈真冬。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "歌曲「Whatever whatever whatever」由Neru & z’5创作，于12月15日登场。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "虚拟演唱会「Finding the True Ending, Together After Show」于12月10日至12月21日举办。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "新增贴纸「[Stamp] Mafuyu: We cleared it」，角色为朝比奈真冬。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增492款3D服装，其中包括「Darkness Bodysuit」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增33项称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:13:13Z",
+      "headline": "新活動「Finding the True Ending, Together」舉辦，並新增5張卡片、3個轉蛋與1首樂曲。",
+      "highlights": [
+        "活動「Finding the True Ending, Together」於12月10日至12月19日舉辦，活動劇情共8話。",
+        "新增5張卡片：「An Enticing VR Concert」（星乃一歌，★2）、「Fun Sweet Friend!」（鳳笑夢，★3）、「Amusement Foreseen」（巡音流歌，★4）、「A Thrilling Chase」（小豆澤心羽，★4）與「A Memory In My Hand」（朝比奈真冬，★4），皆於12月10日登場。",
+        "新增3個轉蛋：「Human x Tech Gacha」於12月10日至12月21日開放，「Worldwide Costume Gacha Vol. 3」於12月15日至12月23日開放，「[It's Back] That Flower, Once More Gacha」於12月17日至12月26日開放。",
+        "樂曲「Whatever whatever whatever」由Neru & z’5創作，於12月15日登場。",
+        "虛擬演唱會「Finding the True Ending, Together After Show」於12月10日至12月21日舉辦。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "新增1項活動「Finding the True Ending, Together」，於12月10日至12月19日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "新增活動劇情「Finding the True Ending, Together」，共8話。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "新增3個轉蛋。",
+            "「Human x Tech Gacha」於12月10日至12月21日開放。",
+            "「Worldwide Costume Gacha Vol. 3」於12月15日至12月23日開放。",
+            "「[It's Back] That Flower, Once More Gacha」於12月17日至12月26日開放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "新增5張卡片，皆於12月10日登場。",
+            "「An Enticing VR Concert」，角色為星乃一歌，稀有度★2。",
+            "「Fun Sweet Friend!」，角色為鳳笑夢，稀有度★3。",
+            "「Amusement Foreseen」，角色為巡音流歌，稀有度★4。",
+            "「A Thrilling Chase」，角色為小豆澤心羽，稀有度★4。",
+            "「A Memory In My Hand」，角色為朝比奈真冬，稀有度★4。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "新增1首樂曲「Whatever whatever whatever」，由Neru & z’5創作，於12月15日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "新增1場虛擬演唱會「Finding the True Ending, Together After Show」，於12月10日至12月21日舉辦。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "新增1款貼圖「[Stamp] Mafuyu: We cleared」，角色為朝比奈真冬。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "新增492套3D服裝，例如「Darkness Bodysuit」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增33項稱號。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:54:11Z",
+      "headline": "A new event, \"Finding the True Ending, Together\", arrived with its story, gachas, cards, a song, a virtual live, a stamp and new 3D costumes.",
+      "highlights": [
+        "The event \"Finding the True Ending, Together\" arrived with an 8-episode event story and the virtual live \"Finding the True Ending, Together After Show\".",
+        "The new gachas are \"Worldwide Costume Gacha Vol. 3\", \"[It's Back] That Flower, Once More Gacha\" and \"Human x Tech Gacha\".",
+        "New cards were added for Ichika Hoshino, Emu Otori, Megurine Luka, Kohane Azusawa and Mafuyu Asahina.",
+        "The new song is \"Whatever whatever whatever\", written by Neru & z’5.",
+        "New 3D costumes were added, including \"Darkness Bodysuit\"."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "One new event was added: \"Finding the True Ending, Together\", running from December 10 to December 19."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "The event story \"Finding the True Ending, Together\" was added with 8 episodes."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Three new gachas were added.",
+            "\"Worldwide Costume Gacha Vol. 3\" runs from December 15 to December 23.",
+            "\"[It's Back] That Flower, Once More Gacha\" runs from December 17 to December 26.",
+            "\"Human x Tech Gacha\" runs from December 10 to December 21."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "Five new cards were added.",
+            "\"An Enticing VR Concert\" for Ichika Hoshino, ★2, starts December 10.",
+            "\"Fun Sweet Friend!\" for Emu Otori, ★3, starts December 10.",
+            "\"Amusement Foreseen\" for Megurine Luka, ★4, starts December 10.",
+            "\"A Thrilling Chase\" for Kohane Azusawa, ★4, starts December 10.",
+            "\"A Memory In My Hand\" for Mafuyu Asahina, ★4, starts December 10."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "One new song was added: \"Whatever whatever whatever\", written by Neru & z’5, starting December 15."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "One new virtual live was added: \"Finding the True Ending, Together After Show\", running from December 10 to December 21."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "One new stamp was added: \"[Stamp] Mafuyu: We cleared it\" for Mafuyu Asahina."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "492 new 3D costumes were added, including \"Darkness Bodysuit\"."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "33 new honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:53:58Z",
+      "headline": "イベント「Finding the True Ending, Together」が12月10日から12月19日まで開催され、関連するカードやガチャ、楽曲などが追加されました。",
+      "highlights": [
+        "イベント「Finding the True Ending, Together」が12月10日から12月19日まで開催。",
+        "イベントストーリー「Finding the True Ending, Together」が全8話で追加。",
+        "カード5枚が追加、★4には「Amusement Foreseen」(巡音ルカ)、「A Thrilling Chase」(小豆沢こはね)、「A Memory In My Hand」(朝比奈まふゆ)。",
+        "ガチャ3種類が追加、うち「Human x Tech Gacha」は12月10日から12月21日まで開催。",
+        "楽曲「Whatever whatever whatever」(制作 Neru & z’5)が12月15日から追加。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "イベント「Finding the True Ending, Together」が追加されました。12月10日から12月19日まで開催されます。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "イベントストーリー「Finding the True Ending, Together」が全8話で追加されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャが3種類追加されました。",
+            "「Human x Tech Gacha」が12月10日から12月21日まで開催されます。",
+            "「Worldwide Costume Gacha Vol. 3」が12月15日から12月23日まで開催されます。",
+            "「[It's Back] That Flower, Once More Gacha」が12月17日から12月26日まで開催されます。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "カードが5枚追加されました。",
+            "「An Enticing VR Concert」星乃一歌 ★2、12月10日から。",
+            "「Fun Sweet Friend!」鳳えむ ★3、12月10日から。",
+            "「Amusement Foreseen」巡音ルカ ★4、12月10日から。",
+            "「A Thrilling Chase」小豆沢こはね ★4、12月10日から。",
+            "「A Memory In My Hand」朝比奈まふゆ ★4、12月10日から。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲「Whatever whatever whatever」が追加されました。制作は Neru & z’5 で、12月15日からです。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "バーチャルライブ「Finding the True Ending, Together After Show」が12月10日から12月21日まで開催されます。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "スタンプ「[Stamp] Mafuyu: We cleared it」が追加されました。朝比奈まふゆのスタンプです。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が492点追加されました。",
+            "追加された衣装には「Darkness Bodysuit」があります。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が33点追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:54:01Z",
+      "headline": "새 이벤트 \"Finding the True Ending, Together\"와 함께 카드 5종, 가챠 3종, 신곡 1곡이 추가되었습니다.",
+      "highlights": [
+        "이벤트 \"Finding the True Ending, Together\"가 12월 10일부터 12월 19일까지 진행됩니다.",
+        "이벤트 스토리 \"Finding the True Ending, Together\"가 8화로 추가되었습니다.",
+        "카드 5종이 추가되었으며, ★4 카드로 \"Amusement Foreseen\"(메구리네 루카), \"A Thrilling Chase\"(아즈사와 코하네), \"A Memory In My Hand\"(아사히나 마후유)가 있습니다.",
+        "가챠 3종이 추가되었습니다: \"Worldwide Costume Gacha Vol. 3\", \"[It's Back] That Flower, Once More Gacha\", \"Human x Tech Gacha\".",
+        "악곡 \"Whatever whatever whatever\"(작곡 Neru & z’5)이 12월 15일에 추가되었습니다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "\"Finding the True Ending, Together\" 이벤트가 12월 10일부터 12월 19일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "\"Finding the True Ending, Together\" 이벤트 스토리가 8화로 추가되었습니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"Human x Tech Gacha\"가 12월 10일부터 12월 21일까지 진행됩니다.",
+            "\"Worldwide Costume Gacha Vol. 3\"가 12월 15일부터 12월 23일까지 진행됩니다.",
+            "\"[It's Back] That Flower, Once More Gacha\"가 12월 17일부터 12월 26일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "★4 \"Amusement Foreseen\"(메구리네 루카)가 12월 10일에 추가되었습니다.",
+            "★4 \"A Thrilling Chase\"(아즈사와 코하네)가 12월 10일에 추가되었습니다.",
+            "★4 \"A Memory In My Hand\"(아사히나 마후유)가 12월 10일에 추가되었습니다.",
+            "★3 \"Fun Sweet Friend!\"(오오토리 에무)가 12월 10일에 추가되었습니다.",
+            "★2 \"An Enticing VR Concert\"(호시노 이치카)가 12월 10일에 추가되었습니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "\"Whatever whatever whatever\"이 12월 15일에 추가되었습니다. 작곡은 Neru & z’5입니다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "\"Finding the True Ending, Together After Show\"가 12월 10일부터 12월 21일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "\"[Stamp] Mafuyu: We cleared it\" 스탬프가 추가되었습니다. 아사히나 마후유의 스탬프입니다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 492종이 추가되었습니다.",
+            "예를 들어 \"Darkness Bodysuit\"가 포함되었습니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 33종이 추가되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

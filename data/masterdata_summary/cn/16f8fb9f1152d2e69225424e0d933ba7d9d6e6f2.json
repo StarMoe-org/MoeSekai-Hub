@@ -1,0 +1,299 @@
+{
+  "server": "cn",
+  "sha": "16f8fb9f1152d2e69225424e0d933ba7d9d6e6f2",
+  "data_version": "6.4.1.7",
+  "committed_at": "2026-11-12T14:10:24Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:43:29Z",
+      "headline": "本次更新新增5首歌曲、6个扭蛋和1个称号，另有5个扭蛋从游戏列表中移除。",
+      "highlights": [
+        "新增5首歌曲，包括「ドリーム・キス」和「魔法少女とチョコレゐト」。",
+        "新增6个扭蛋，其中包含「[日野森志步]HAPPY BIRTHDAY Memories招募」和「[日野森志步]HAPPY BIRTHDAY 2027招募」。",
+        "5个扭蛋已从游戏列表中移除。",
+        "新增1个称号。",
+        "3张卡牌与2个活动剧情有调整。"
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "2个活动剧情有调整。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增6个扭蛋，其中「[感谢有你的「世界」]免费招募」于11月20日至12月27日开放。",
+            "「¿幸福的芭蕾舞者?招募」于2027年1月11日至2027年1月21日开放，「缤纷月卡招募」于2027年1月5日至2027年2月2日开放。",
+            "「游离乐土之鬼 招募」于2027年1月4日至2027年1月11日开放。",
+            "「[日野森志步]HAPPY BIRTHDAY Memories招募」与「[日野森志步]HAPPY BIRTHDAY 2027招募」均于2027年1月4日至2027年1月10日开放。",
+            "5个扭蛋已从游戏列表中移除，包括「[MEIKO]HAPPY ANNIVERSARY Memories招募」「[MEIKO]HAPPY ANNIVERSARY招募」「Hues of the Self招募」「欢乐礼物包招募」和「[复刻]in myfairy tale招募」。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "3张卡牌有调整。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "新增5首歌曲，其中「ドリーム・キス」由吐息.创作，于12月5日登场。",
+            "「い〜やい〜やい〜や」由Neru & z’5创作，于12月12日登场。",
+            "「ぼかろころしあむ」由DIVELA创作，于12月18日登场。",
+            "「魔法少女とチョコレゐト」由ピノキオピー创作，于12月24日登场。",
+            "「上弦の月」由黒うさ创作，于12月31日登场。",
+            "「ファイター」由jon-YAKITORY创作，登场日期改为11月18日。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增1个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:43:30Z",
+      "headline": "本次更新新增5首樂曲與6個轉蛋，活動劇情與卡片亦有更新。",
+      "highlights": [
+        "新增5首樂曲，包括「魔法少女とチョコレゐト」與「上弦の月」。",
+        "新增6個轉蛋，包含「[日野森志步]HAPPY BIRTHDAY 2027招募」。",
+        "2個活動劇情與3張卡片有更新。",
+        "新增1個稱號。"
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "2個活動劇情有更新。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "新增6個轉蛋，另有5個轉蛋從列表中移除。",
+            "「[感谢有你的「世界」]免费招募」於11月20日開放至12月27日。",
+            "「[日野森志步]HAPPY BIRTHDAY Memories招募」與「[日野森志步]HAPPY BIRTHDAY 2027招募」於2027年1月4日開放至2027年1月10日。",
+            "「¿幸福的芭蕾舞者?招募」於2027年1月11日開放至2027年1月21日。",
+            "「缤纷月卡招募」於2027年1月5日開放至2027年2月2日。",
+            "「游离乐土之鬼 招募」於2027年1月4日開放至2027年1月11日。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "3張卡片有更新。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "新增5首樂曲，另有2首樂曲有更新。",
+            "「魔法少女とチョコレゐト」由ピノキオピー創作，於12月24日登場；「上弦の月」由黒うさ創作，於12月31日登場。",
+            "「ドリーム・キス」由吐息.創作，於12月5日登場。",
+            "「ぼかろころしあむ」由DIVELA創作，於12月18日登場。",
+            "「い〜やい〜やい〜や」由Neru & z’5創作，於12月12日登場。",
+            "「ファイター」由jon-YAKITORY創作，登場日期為11月18日。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增1個稱號。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:49:48Z",
+      "headline": "The update added new songs and gachas, with changes to cards, event stories and songs.",
+      "highlights": [
+        "New songs include \"ドリーム・キス\", \"い〜やい〜やい〜や\", \"ぼかろころしあむ\", \"魔法少女とチョコレゐト\" and \"上弦の月\".",
+        "New gachas include \"[感谢有你的「世界」]免费招募\" and \"¿幸福的芭蕾舞者?招募\".",
+        "\"[日野森志步]HAPPY BIRTHDAY Memories招募\" and \"[日野森志步]HAPPY BIRTHDAY 2027招募\" were added for January 4 to January 10, 2027.",
+        "The song \"ファイター\" was rescheduled to November 18."
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "Two event stories were modified."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Six gachas were added and five were removed.",
+            "\"[感谢有你的「世界」]免费招募\" was added, running from November 20 to December 27.",
+            "\"¿幸福的芭蕾舞者?招募\" was added, running from January 11, 2027 to January 21, 2027, and \"缤纷月卡招募\" was added, running from January 5, 2027 to February 2, 2027.",
+            "\"游离乐土之鬼 招募\" was added, running from January 4, 2027 to January 11, 2027, and \"[日野森志步]HAPPY BIRTHDAY Memories招募\" and \"[日野森志步]HAPPY BIRTHDAY 2027招募\" were added, running from January 4, 2027 to January 10, 2027.",
+            "Removed from the listings were \"[MEIKO]HAPPY ANNIVERSARY Memories招募\", \"[MEIKO]HAPPY ANNIVERSARY招募\", \"Hues of the Self招募\", \"欢乐礼物包招募\" and \"[复刻]in myfairy tale招募\"."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "Three cards were modified."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "Five songs were added and two were modified.",
+            "\"ドリーム・キス\" written by 吐息. was added with a start date of December 5.",
+            "\"い〜やい〜やい〜や\" written by Neru & z’5 was added with a start date of December 12.",
+            "\"ぼかろころしあむ\" written by DIVELA was added with a start date of December 18.",
+            "\"魔法少女とチョコレゐト\" written by ピノキオピー was added with a start date of December 24, and \"上弦の月\" written by 黒うさ was added with a start date of December 31.",
+            "\"ファイター\" written by jon-YAKITORY was rescheduled to November 18."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "One honor was added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:43:38Z",
+      "headline": "新しい楽曲とガチャが追加され、ガチャの一部が一覧から取り除かれました。",
+      "highlights": [
+        "楽曲が5件追加されました。",
+        "ガチャが6件追加され、5件が一覧から取り除かれました。",
+        "「[感谢有你的「世界」]免费招募」が11月20日から12月27日まで開催。",
+        "「[日野森志步]HAPPY BIRTHDAY Memories招募」と「[日野森志步]HAPPY BIRTHDAY 2027招募」が2027年1月4日から2027年1月10日まで開催。",
+        "「魔法少女とチョコレゐト」など5曲が追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "イベントストーリーが2件修正されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャが6件追加され、5件が一覧から取り除かれました。",
+            "「[感谢有你的「世界」]免费招募」が11月20日から12月27日まで開催。",
+            "「¿幸福的芭蕾舞者?招募」が2027年1月11日から2027年1月21日まで、「缤纷月卡招募」が2027年1月5日から2027年2月2日まで開催。",
+            "「游离乐土之鬼 招募」が2027年1月4日から2027年1月11日まで開催。",
+            "「[日野森志步]HAPPY BIRTHDAY Memories招募」と「[日野森志步]HAPPY BIRTHDAY 2027招募」が2027年1月4日から2027年1月10日まで開催。",
+            "「[MEIKO]HAPPY ANNIVERSARY Memories招募」「[MEIKO]HAPPY ANNIVERSARY招募」「Hues of the Self招募」「欢乐礼物包招募」「[复刻]in myfairy tale招募」が一覧から取り除かれました。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "カードが3件修正されました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲が5件追加されました。",
+            "「魔法少女とチョコレゐト」（制作：ピノキオピー）が12月24日に追加されました。",
+            "「ドリーム・キス」（制作：吐息.）が12月5日に追加されました。",
+            "「ぼかろころしあむ」（制作：DIVELA）が12月18日に、「い〜やい〜やい〜や」（制作：Neru & z’5）が12月12日に追加されました。",
+            "「上弦の月」（制作：黒うさ）が12月31日に追加されました。",
+            "「ファイター」（制作：jon-YAKITORY）は11月18日からのスケジュールに変更されました。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が1件追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:43:34Z",
+      "headline": "중국 서버에 악곡 5곡과 가챠 6종이 새로 추가되었습니다.",
+      "highlights": [
+        "악곡 \"魔法少女とチョコレゐト\", \"ドリーム・キス\", \"ぼかろころしあむ\", \"い〜やい〜やい〜や\", \"上弦の月\"가 추가되었습니다.",
+        "가챠 6종이 새로 열렸고, 그중 \"[感谢有你的「世界」]免费招募\"는 11월 20일부터 12월 27일까지입니다.",
+        "\"[日野森志步]HAPPY BIRTHDAY 2027招募\"와 \"[日野森志步]HAPPY BIRTHDAY Memories招募\"가 2027년 1월 4일부터 1월 10일까지 진행됩니다.",
+        "칭호 1종이 추가되었습니다."
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "이벤트 스토리 2건의 내용이 변경되었습니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 6종이 추가되었습니다. \"[感谢有你的「世界」]免费招募\"는 11월 20일부터 12월 27일까지, \"¿幸福的芭蕾舞者?招募\"는 2027년 1월 11일부터 1월 21일까지입니다.",
+            "\"缤纷月卡招募\"는 2027년 1월 5일부터 2월 2일까지, \"游离乐土之鬼 招募\"는 2027년 1월 4일부터 1월 11일까지입니다.",
+            "\"[日野森志步]HAPPY BIRTHDAY Memories招募\"와 \"[日野森志步]HAPPY BIRTHDAY 2027招募\"는 2027년 1월 4일부터 1월 10일까지입니다.",
+            "\"[MEIKO]HAPPY ANNIVERSARY Memories招募\", \"[MEIKO]HAPPY ANNIVERSARY招募\", \"Hues of the Self招募\", \"欢乐礼物包招募\", \"[复刻]in myfairy tale招募\"가 목록에서 빠졌습니다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "카드 3종의 내용이 변경되었습니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "\"魔法少女とチョコレゐト\"(작곡 ピノキオピー)가 12월 24일에 추가되었습니다.",
+            "\"ドリーム・キス\"(작곡 吐息.)가 12월 5일에, \"ぼかろころしあむ\"(작곡 DIVELA)가 12월 18일에 추가되었습니다.",
+            "\"い〜やい〜やい〜や\"(작곡 Neru & z’5)가 12월 12일에, \"上弦の月\"(작곡 黒うさ)가 12월 31일에 추가되었습니다.",
+            "\"ファイター\"(작곡 jon-YAKITORY)는 11월 18일로 일정이 바뀌었습니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 1종이 추가되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "server": "en",
+  "sha": "62c4fb67ce4baef567e60763f009c32793650491",
+  "data_version": "6.1.50.20",
+  "committed_at": "2026-11-24T07:15:48Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:16:25Z",
+      "headline": "国际服本次更新修改了歌曲部分的5首歌曲。",
+      "highlights": [
+        "歌曲部分发生修改。",
+        "修改后的歌曲内容已随本次更新生效。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "歌曲部分发生修改。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:16:22Z",
+      "headline": "本次更新修改了5首樂曲的內容。",
+      "highlights": [
+        "樂曲類別共有5首內容被修改。",
+        "相關修改已隨本次更新生效。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "本次更新共修改了5首樂曲的內容。",
+            "相關修改已經生效。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:58:02Z",
+      "headline": "Five songs were modified in the latest data update.",
+      "highlights": [
+        "Five songs were modified in this update."
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "The changes affected songs already available in the game."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:57:56Z",
+      "headline": "楽曲5曲の情報が更新されました。",
+      "highlights": [
+        "5曲の楽曲情報が変更されました。",
+        "今回の更新で追加された楽曲はありません。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "5曲の楽曲情報が変更されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:58:03Z",
+      "headline": "글로벌 서버 6.1.50.20 업데이트에서 악곡 5곡의 정보가 수정되었다.",
+      "highlights": [
+        "악곡 5곡의 정보가 수정되었다.",
+        "수정 사항은 악곡 정보에 반영되었다."
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 5곡의 정보가 수정되었다."
+          ]
+        }
+      ]
+    }
+  }
+}

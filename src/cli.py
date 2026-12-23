@@ -11,6 +11,8 @@ from src.tasks.b30_csv import update_b30_csv
 from src.tasks.bgm_duration import update_bgm_duration
 from src.tasks.event_bvid import update_event_bvid
 from src.tasks.manga import update_manga
+from src.tasks.masterdata_summary import SERVERS as MASTERDATA_SERVERS
+from src.tasks.masterdata_summary import MasterdataSummaryError, update_masterdata_summary
 from src.tasks.music_alias import update_music_aliases
 from src.tasks.music_bpm import update_music_bpm
 from src.tasks.music_meta import update_music_meta
@@ -63,6 +65,23 @@ async def _run_check_story_llm() -> int:
         return 1
     print(f"[check-story-llm] {message}")
     return 0
+
+
+async def _run_masterdata_summary(*, servers: list[str] | None, shas: list[str] | None, max_updates: int, force: bool) -> int:
+    try:
+        stats = await update_masterdata_summary(
+            servers=tuple(servers) if servers else MASTERDATA_SERVERS,
+            shas=tuple(shas) if shas else None,
+            max_updates=max_updates,
+            force=force,
+        )
+    except MasterdataSummaryError as exc:
+        print(f"[update-masterdata-summary] FAILED: {exc}", file=sys.stderr)
+        return 1
+    _print_stats("update-masterdata-summary", stats)
+    # 部分失败留给下次运行补齐；什么都没写成时才让流程报错
+    failed = stats["summaries_failed"] + stats["servers_failed"]
+    return 1 if failed and not stats["summaries_written"] else 0
 
 
 async def _run_music_bpm(ids: list[int] | None, force: bool) -> int:
@@ -208,6 +227,15 @@ def build_parser() -> argparse.ArgumentParser:
         help="Read only --story-lang; skip events missing in that language instead of falling back to jp",
     )
 
+    masterdata_parser = subparsers.add_parser(
+        "update-masterdata-summary",
+        help="Summarize new master data updates (JP / EN / CN) in five languages",
+    )
+    masterdata_parser.add_argument("--server", action="append", choices=list(MASTERDATA_SERVERS), default=None, help="Repeatable")
+    masterdata_parser.add_argument("--sha", action="append", default=None, help="Only these commits (a prefix is enough); repeatable")
+    masterdata_parser.add_argument("--max-updates", type=int, default=12, help="Most updates to summarize in one run (default: 12)")
+    masterdata_parser.add_argument("--force", action="store_true", help="Write existing summaries again")
+
     subparsers.add_parser("run-all")
     return parser
 
@@ -243,6 +271,10 @@ def main() -> int:
                 story_lang=args.story_lang,
                 story_lang_strict=args.story_lang_strict,
             )
+        )
+    if args.command == "update-masterdata-summary":
+        return asyncio.run(
+            _run_masterdata_summary(servers=args.server, shas=args.sha, max_updates=args.max_updates, force=args.force)
         )
     if args.command == "run-all":
         return asyncio.run(_run_all())

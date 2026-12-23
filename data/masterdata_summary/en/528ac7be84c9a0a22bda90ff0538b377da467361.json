@@ -1,0 +1,544 @@
+{
+  "server": "en",
+  "sha": "528ac7be84c9a0a22bda90ff0538b377da467361",
+  "data_version": "6.2.0.1",
+  "committed_at": "2026-12-21T10:00:57Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:11:04Z",
+      "headline": "新增2场活动、19个扭蛋、15张卡牌、10首歌曲与7场虚拟演唱会，新年内容与镜音双子周年、日野森志步生日内容同步登场。",
+      "highlights": [
+        "新增2场活动「A Prayer Dance for the New Year」与「This Story Continues With Hope」，各带8话活动剧情。",
+        "新增19个扭蛋，其中包括「2027 New Year's Free Gacha」与「Talismans of Luck & Wealth Gacha (Red)」等新年扭蛋。",
+        "新增15张卡牌，包含镜音铃、镜音连的周年卡与日野森志步的生日卡「Happy Birthday! 2027」。",
+        "新增10首歌曲，包括「Magical Girl and Chocolate」（由PinocchioP创作）与「Dream Kiss」（由Toiki.创作）。",
+        "新增7场虚拟演唱会，包括「Happy New Year 2027 Show Part 1」与「Shiho's Birthday Show 2027」。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "新增2场活动：「A Prayer Dance for the New Year」于12月31日至2027年1月9日举办。",
+            "「This Story Continues With Hope」于12月21日至12月29日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "新增2个活动剧情，「A Prayer Dance for the New Year」共8话。",
+            "「This Story Continues With Hope」共8话。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "共新增19个扭蛋。",
+            "「2027 New Year's Free Gacha」于12月31日至2027年1月31日开放。",
+            "「2027 New Year's Lucky Bag Gacha」与「2027 New Year 50-50 Your Pick Gacha」于12月31日至2027年1月11日开放。",
+            "「Talismans of Luck & Wealth Gacha (Purple)」、「Talismans of Luck & Wealth Gacha (Red)」与「Talismans of Luck & Wealth Gacha (Blue)」于12月31日至2027年1月31日开放。",
+            "「Kagamine Rin Happy Anniversary 2026 Gacha」、「Kagamine Rin Happy Anniversary Memories Gacha」、「Kagamine Len Happy Anniversary 2026 Gacha」与「Kagamine Len Happy Anniversary Memories Gacha」于12月23日至12月29日开放。",
+            "「Shiho Hinomori Happy Birthday 2027 Gacha」与「Shiho Hinomori Happy Birthday Memories Gacha」于2027年1月4日至2027年1月10日开放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "共新增15张卡牌。",
+            "「Happy Birthday! 2027」（日野森志步，生日）于2027年1月4日登场。",
+            "「Happy Anniversary! 2026」（镜音连，周年）与「Happy Anniversary! 2026」（镜音铃，周年）于12月23日登场。",
+            "「A Heartfelt Dance」（花里实乃理，★4）、「A Cheer For All Your Hard Work」（镜音铃，★4）与「The Place Where I'll Return」（凤笑梦，★4）于12月31日登场。",
+            "「An Unwavering Heart Lit With Passion」（桐谷遥，★4）与「Turning Adversity Into Power!」（桃井爱莉，★4）于12月21日登场。",
+            "「Ogre Memories」（小豆泽心羽，★2）于12月31日登场，「Until We Meet Again」（花里实乃理，★2）于12月21日登场。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "共新增10首歌曲。",
+            "「Dream Kiss」由Toiki.创作，于12月22日登场。",
+            "「Magical Girl and Chocolate」由PinocchioP创作，于2027年1月1日登场。",
+            "「JOGEN NO TSUKI」由Kurousa创作，于2027年1月2日登场；「Planet Loop」由NayutalieN创作，于2027年1月3日登场。",
+            "「Letter to the Black World」由Frog96创作，于2027年1月4日登场；「Chain Girl-Re Alive-」由Noboru创作，于2027年1月6日登场。",
+            "「Polar Star」由Karasuyasabou创作，于12月29日登场；「Vocaloid Colosseum」由DIVELA创作，于12月30日登场；「Yankee Boy Yankee Girl」由Tohma创作，于12月31日登场。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "共新增7场虚拟演唱会。",
+            "「Happy New Year 2027 Show Part 1」与「Happy New Year 2027 Show Part 2」于12月31日至2027年1月4日举办。",
+            "「A Prayer Dance for the New Year After Show」于12月31日至2027年1月11日举办。",
+            "「This Story Continues With Hope After Show」于12月21日至12月31日举办。",
+            "「Rin's Anniversary Show 2026」与「Len's Anniversary Show 2026」于12月25日至12月29日举办。",
+            "「Shiho's Birthday Show 2027」于2027年1月6日至2027年1月10日举办。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "新增2款贴纸：「[Stamp] Minori: So that you smile」（花里实乃理）与「[Stamp] Haruka: You can do it!」（桐谷遥）。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增1717件3D服装，例如「Old-Fashioned Literary Adventure」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增49件MySEKAI家具。",
+            "新增的家具中包括「Limited Style #2 Luka Plushie (L)」、「Limited Style #2 Luka Plushie (M)」、「Limited Style #2 Luka Plushie (S)」与「Limited Style #2 Len Plushie (L)」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增107个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:11:08Z",
+      "headline": "國際服新增2個活動、19個轉蛋、15張卡片與10首樂曲，新年活動「A Prayer Dance for the New Year」於12月31日舉辦。",
+      "highlights": [
+        "「A Prayer Dance for the New Year」於12月31日至2027年1月9日舉辦，「This Story Continues With Hope」於12月21日至12月29日舉辦。",
+        "新增19個轉蛋，包含「2027 New Year's Free Gacha」、「2027 New Year's Lucky Bag Gacha」與「2027 New Year Premium Gift Gacha」等新年轉蛋。",
+        "新增15張卡片，包含日野森志步的生日卡片「Happy Birthday! 2027」。",
+        "新增10首樂曲，包含由PinocchioP創作的「Magical Girl and Chocolate」。",
+        "新增7場虛擬演唱會，包含「Happy New Year 2027 Show Part 1」與「Shiho's Birthday Show 2027」。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "新增2個活動：「A Prayer Dance for the New Year」於12月31日至2027年1月9日舉辦，「This Story Continues With Hope」於12月21日至12月29日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "新增2個活動劇情，兩者各為8話：「A Prayer Dance for the New Year」與「This Story Continues With Hope」。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "新增19個轉蛋。「Talismans of Luck & Wealth Gacha (Purple)」、「Talismans of Luck & Wealth Gacha (Red)」與「Talismans of Luck & Wealth Gacha (Blue)」於12月31日至2027年1月31日開放。",
+            "「2027 New Year 50-50 Your Pick Gacha」、「2027 New Year's Lucky Bag Gacha」與「2027 New Year Premium Gift Gacha」於12月31日至2027年1月11日開放，「2027 New Year Bloom Festival Gacha」於12月31日至2027年1月4日開放，「2027 New Year's Free Gacha」於12月31日至2027年1月31日開放。",
+            "「Kagamine Rin Happy Anniversary 2026 Gacha」、「Kagamine Rin Happy Anniversary Memories Gacha」、「Kagamine Len Happy Anniversary 2026 Gacha」與「Kagamine Len Happy Anniversary Memories Gacha」於12月23日至12月29日開放。",
+            "「Shiho Hinomori Happy Birthday 2027 Gacha」與「Shiho Hinomori Happy Birthday Memories Gacha」於2027年1月4日至2027年1月10日開放，「Wandering Ogres of Mahoroba Gacha」於2027年1月4日至2027年1月11日開放。",
+            "「The Light We Found Gacha」於12月21日至12月31日開放，「Worldwide Costume Gacha Vol. 4」於12月24日至2027年1月1日開放，「[It's Back] Play With Dogs Gacha」於12月26日至2027年1月4日開放。",
+            "「[It's Back] Delivered to You♡ Live Streaming Gacha」於2027年1月8日至2027年1月17日開放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "新增15張卡片。「Happy Birthday! 2027」（日野森志步，生日）於2027年1月4日登場。",
+            "12月31日登場的卡片包含「Ogre Memories」（小豆澤心羽，★2）、「A Long-Awaited Face-Off」（天馬司，★3）與「A Cheer For All Your Hard Work」（鏡音鈴，★4）。",
+            "同日登場的還有「A Challenging Storytelling Session」（青柳冬彌，★4）、「A Heartfelt Dance」（花里實乃理，★4）、「The Place Where I'll Return」（鳳笑夢，★4）與「Like This Sunlit Moment」（日野森志步，★4）。",
+            "「Happy Anniversary! 2026」（鏡音連，週年）與「Happy Anniversary! 2026」（鏡音鈴，週年）於12月23日登場。",
+            "12月21日登場的卡片包含「Until We Meet Again」（花里實乃理，★2）、「The Moment Has Come」（日野森雫，★3）、「The Stage Expert」（鏡音連，★4）、「Turning Adversity Into Power!」（桃井愛莉，★4）與「An Unwavering Heart Lit With Passion」（桐谷遙，★4）。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "新增10首樂曲，另有8首樂曲有所調整。",
+            "「Dream Kiss」由Toiki.創作，於12月22日登場；「Polar Star」由Karasuyasabou創作，於12月29日登場；「Vocaloid Colosseum」由DIVELA創作，於12月30日登場。",
+            "「Yankee Boy Yankee Girl」由Tohma創作，於12月31日登場；「Magical Girl and Chocolate」由PinocchioP創作，於2027年1月1日登場。",
+            "「JOGEN NO TSUKI」由Kurousa創作，於2027年1月2日登場；「Planet Loop」由NayutalieN創作，於2027年1月3日登場；「Letter to the Black World」由Frog96創作，於2027年1月4日登場。",
+            "「In Case You're Gonna Jump」由Omoi創作，於2027年1月5日登場；「Chain Girl-Re Alive-」由Noboru創作，於2027年1月6日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "新增7場虛擬演唱會，另有2場有所調整。",
+            "「This Story Continues With Hope After Show」於12月21日至12月31日舉辦，「Rin's Anniversary Show 2026」與「Len's Anniversary Show 2026」於12月25日至12月29日舉辦。",
+            "「Happy New Year 2027 Show Part 1」與「Happy New Year 2027 Show Part 2」於12月31日至2027年1月4日舉辦，「A Prayer Dance for the New Year After Show」於12月31日至2027年1月11日舉辦。",
+            "「Shiho's Birthday Show 2027」於2027年1月6日至2027年1月10日舉辦。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "新增2款貼圖：「[Stamp] Minori: So that you smile」（花里實乃理）與「[Stamp] Haruka: You can do it!」（桐谷遙）。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "新增1717件3D服裝，包含「Old-Fashioned Literary Adventure」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增49件MySEKAI家具，包含「Limited Style #2 Luka Plushie (L)」、「Limited Style #2 Luka Plushie (M)」、「Limited Style #2 Luka Plushie (S)」與「Limited Style #2 Len Plushie (L)」。",
+            "另有980件MySEKAI家具有所調整。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增107個稱號，另有1個稱號有所調整。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:50:43Z",
+      "headline": "Two new events, 19 gachas and 10 new songs arrived, led by the New Year celebrations and birthday and anniversary content for Shiho Hinomori, Kagamine Rin and Kagamine Len.",
+      "highlights": [
+        "Two new events: \"A Prayer Dance for the New Year\" and \"This Story Continues With Hope\", each with an 8-episode event story.",
+        "19 gachas were added, including the \"2027 New Year's Free Gacha\" and the \"Talismans of Luck & Wealth Gacha (Purple)\", \"Talismans of Luck & Wealth Gacha (Red)\" and \"Talismans of Luck & Wealth Gacha (Blue)\".",
+        "15 cards were added, among them \"Happy Birthday! 2027\" for Shiho Hinomori and \"Happy Anniversary! 2026\" for Kagamine Rin and Kagamine Len.",
+        "10 songs were added, starting with \"Dream Kiss\" on December 22 and including \"Magical Girl and Chocolate\" on January 1, 2027.",
+        "7 Virtual Lives were added, including \"Happy New Year 2027 Show Part 1\" and \"Happy New Year 2027 Show Part 2\"."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "\"This Story Continues With Hope\" runs from December 21 to December 29.",
+            "\"A Prayer Dance for the New Year\" runs from December 31 to January 9, 2027."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "\"A Prayer Dance for the New Year\" has 8 episodes.",
+            "\"This Story Continues With Hope\" has 8 episodes."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "The New Year line-up includes the \"2027 New Year's Free Gacha\", running from December 31 to January 31, 2027, and the \"2027 New Year's Lucky Bag Gacha\" and \"2027 New Year 50-50 Your Pick Gacha\", both running from December 31 to January 11, 2027.",
+            "The \"2027 New Year Bloom Festival Gacha\" runs from December 31 to January 4, 2027, and the \"2027 New Year Premium Gift Gacha\" runs from December 31 to January 11, 2027.",
+            "The \"Talismans of Luck & Wealth Gacha (Purple)\", \"Talismans of Luck & Wealth Gacha (Red)\" and \"Talismans of Luck & Wealth Gacha (Blue)\" all run from December 31 to January 31, 2027.",
+            "Shiho Hinomori's birthday gachas, \"Shiho Hinomori Happy Birthday Memories Gacha\" and \"Shiho Hinomori Happy Birthday 2027 Gacha\", run from January 4, 2027 to January 10, 2027.",
+            "Kagamine Rin and Kagamine Len anniversary gachas ran from December 23 to December 29: \"Kagamine Rin Happy Anniversary Memories Gacha\", \"Kagamine Rin Happy Anniversary 2026 Gacha\", \"Kagamine Len Happy Anniversary Memories Gacha\" and \"Kagamine Len Happy Anniversary 2026 Gacha\".",
+            "Also added were \"The Light We Found Gacha\" from December 21 to December 31, \"Worldwide Costume Gacha Vol. 4\" from December 24 to January 1, 2027, \"[It's Back] Play With Dogs Gacha\" from December 26 to January 4, 2027, \"Wandering Ogres of Mahoroba Gacha\" from January 4, 2027 to January 11, 2027, and \"[It's Back] Delivered to You♡ Live Streaming Gacha\" from January 8, 2027 to January 17, 2027."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "\"Happy Birthday! 2027\" for Shiho Hinomori is a Birthday rarity card available from January 4, 2027.",
+            "\"Happy Anniversary! 2026\" was added for Kagamine Rin and Kagamine Len as Anniversary rarity cards, available from December 23.",
+            "Five ★4 cards arrived on December 31: \"A Cheer For All Your Hard Work\" for Kagamine Rin, \"A Challenging Storytelling Session\" for Toya Aoyagi, \"A Heartfelt Dance\" for Minori Hanasato, \"The Place Where I'll Return\" for Emu Otori and \"Like This Sunlit Moment\" for Shiho Hinomori.",
+            "December 31 also brought \"Ogre Memories\", a ★2 card for Kohane Azusawa, and \"A Long-Awaited Face-Off\", a ★3 card for Tsukasa Tenma.",
+            "From December 21: \"Until We Meet Again\", a ★2 card for Minori Hanasato, \"The Moment Has Come\", a ★3 card for Shizuku Hinomori, and the ★4 cards \"The Stage Expert\" for Kagamine Len, \"Turning Adversity Into Power!\" for Airi Momoi and \"An Unwavering Heart Lit With Passion\" for Haruka Kiritani."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "\"Dream Kiss\" by Toiki. arrived on December 22, followed by \"Polar Star\" by Karasuyasabou on December 29 and \"Vocaloid Colosseum\" by DIVELA on December 30.",
+            "\"Yankee Boy Yankee Girl\" by Tohma arrived on December 31, and \"Magical Girl and Chocolate\" by PinocchioP on January 1, 2027.",
+            "January continues with \"JOGEN NO TSUKI\" by Kurousa on January 2, 2027, \"Planet Loop\" by NayutalieN on January 3, 2027, \"Letter to the Black World\" by Frog96 on January 4, 2027, \"In Case You're Gonna Jump\" by Omoi on January 5, 2027 and \"Chain Girl-Re Alive-\" by Noboru on January 6, 2027."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "\"This Story Continues With Hope After Show\" runs from December 21 to December 31.",
+            "\"Len's Anniversary Show 2026\" and \"Rin's Anniversary Show 2026\" both run from December 25 to December 29.",
+            "\"Happy New Year 2027 Show Part 1\" and \"Happy New Year 2027 Show Part 2\" both run from December 31 to January 4, 2027.",
+            "\"A Prayer Dance for the New Year After Show\" runs from December 31 to January 11, 2027.",
+            "\"Shiho's Birthday Show 2027\" runs from January 6, 2027 to January 10, 2027."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "\"[Stamp] Minori: So that you smile\" for Minori Hanasato.",
+            "\"[Stamp] Haruka: You can do it!\" for Haruka Kiritani."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "1717 3D costumes were added, including \"Old-Fashioned Literary Adventure\"."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "49 fixtures were added, among them \"Limited Style #2 Luka Plushie (L)\", \"Limited Style #2 Luka Plushie (M)\", \"Limited Style #2 Luka Plushie (S)\" and \"Limited Style #2 Len Plushie (L)\".",
+            "980 fixtures were modified."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "107 honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:50:45Z",
+      "headline": "新イベント2件とガチャ19件、カード15枚、楽曲10曲が追加されました。",
+      "highlights": [
+        "新イベント「A Prayer Dance for the New Year」が12月31日から2027年1月9日まで、「This Story Continues With Hope」が12月21日から12月29日まで開催。",
+        "ガチャは19件追加され、「2027 New Year's Free Gacha」が12月31日から2027年1月31日まで開催。",
+        "カードは15枚追加され、「Happy Birthday! 2027」(日野森志歩、バースデー)が2027年1月4日に登場。",
+        "楽曲は10曲追加され、8曲が更新されました。",
+        "バーチャルライブは7件追加され、「Happy New Year 2027 Show Part 1」と「Happy New Year 2027 Show Part 2」が12月31日から2027年1月4日まで開催。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "「A Prayer Dance for the New Year」が12月31日から2027年1月9日まで開催。",
+            "「This Story Continues With Hope」が12月21日から12月29日まで開催。",
+            "イベントは2件追加されました。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "「A Prayer Dance for the New Year」全8話が追加されました。",
+            "「This Story Continues With Hope」全8話が追加されました。",
+            "イベントストーリーは2件追加されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャは19件追加されました。",
+            "「2027 New Year's Free Gacha」が12月31日から2027年1月31日まで開催。",
+            "「Talismans of Luck & Wealth Gacha (Purple)」「Talismans of Luck & Wealth Gacha (Red)」「Talismans of Luck & Wealth Gacha (Blue)」が12月31日から2027年1月31日まで開催。",
+            "「2027 New Year 50-50 Your Pick Gacha」が12月31日から2027年1月11日まで開催。",
+            "「Kagamine Rin Happy Anniversary 2026 Gacha」と「Kagamine Len Happy Anniversary 2026 Gacha」が12月23日から12月29日まで開催。",
+            "「Shiho Hinomori Happy Birthday 2027 Gacha」が2027年1月4日から2027年1月10日まで開催。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "カードは15枚追加されました。",
+            "「Happy Birthday! 2027」(日野森志歩、バースデー)が2027年1月4日に追加。",
+            "「Happy Anniversary! 2026」(鏡音リン、アニバーサリー)と「Happy Anniversary! 2026」(鏡音レン、アニバーサリー)が12月23日に追加。",
+            "「A Cheer For All Your Hard Work」(鏡音リン、★4)と「A Challenging Storytelling Session」(青柳冬弥、★4)が12月31日に追加。",
+            "「The Stage Expert」(鏡音レン、★4)と「Turning Adversity Into Power!」(桃井愛莉、★4)が12月21日に追加。",
+            "「An Unwavering Heart Lit With Passion」(桐谷遥、★4)が12月21日に追加。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲は10曲追加され、8曲が更新されました。",
+            "「Letter to the Black World」(制作: Frog96)が2027年1月4日に追加。",
+            "「Magical Girl and Chocolate」(制作: PinocchioP)が2027年1月1日に追加。",
+            "「Dream Kiss」(制作: Toiki.)が12月22日に追加。",
+            "「Polar Star」(制作: Karasuyasabou)が12月29日に追加。",
+            "「Yankee Boy Yankee Girl」(制作: Tohma)が12月31日に追加。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "バーチャルライブは7件追加され、2件が更新されました。",
+            "「Happy New Year 2027 Show Part 1」と「Happy New Year 2027 Show Part 2」が12月31日から2027年1月4日まで開催。",
+            "「A Prayer Dance for the New Year After Show」が12月31日から2027年1月11日まで開催。",
+            "「Shiho's Birthday Show 2027」が2027年1月6日から2027年1月10日まで開催。",
+            "「Rin's Anniversary Show 2026」と「Len's Anniversary Show 2026」が12月25日から12月29日まで開催。",
+            "「This Story Continues With Hope After Show」が12月21日から12月31日まで開催。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "スタンプは2件追加されました。",
+            "「[Stamp] Minori: So that you smile」(花里みのり)。",
+            "「[Stamp] Haruka: You can do it!」(桐谷遥)。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装は1717件追加されました。",
+            "「Old-Fashioned Literary Adventure」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具は49件追加され、980件が更新されました。",
+            "「Limited Style #2 Luka Plushie (L)」「Limited Style #2 Luka Plushie (M)」「Limited Style #2 Luka Plushie (S)」「Limited Style #2 Len Plushie (L)」が追加されました。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号は107件追加され、1件が更新されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:51:06Z",
+      "headline": "신년 이벤트와 가챠 19종, 카드 15종, 악곡 10곡이 새로 추가되었습니다.",
+      "highlights": [
+        "이벤트 \"A Prayer Dance for the New Year\"가 12월 31일부터 2027년 1월 9일까지, \"This Story Continues With Hope\"가 12월 21일부터 12월 29일까지 열리며 두 이벤트의 스토리 8화씩이 추가되었습니다.",
+        "신년 가챠 \"2027 New Year's Free Gacha\"(12월 31일~2027년 1월 31일)와 \"2027 New Year Bloom Festival Gacha\"(12월 31일~2027년 1월 4일)를 비롯해 가챠 19종이 추가되었습니다.",
+        "카드 15종이 추가되었고, 히노모리 시호의 생일 카드 \"Happy Birthday! 2027\"과 카가미네 린, 카가미네 렌의 \"Happy Anniversary! 2026\"가 포함되었습니다.",
+        "악곡 10곡이 새로 추가되고 8곡이 수정되었습니다.",
+        "버추얼 라이브 7개가 추가되었고, 3D 의상 1717종과 칭호 107종도 함께 추가되었습니다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "\"A Prayer Dance for the New Year\"가 12월 31일부터 2027년 1월 9일까지 진행됩니다.",
+            "\"This Story Continues With Hope\"가 12월 21일부터 12월 29일까지 진행됩니다.",
+            "이벤트 2개가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "\"A Prayer Dance for the New Year\" 스토리 8화가 추가되었습니다.",
+            "\"This Story Continues With Hope\" 스토리 8화가 추가되었습니다.",
+            "이벤트 스토리 2개가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"2027 New Year Bloom Festival Gacha\"(12월 31일~2027년 1월 4일), \"2027 New Year 50-50 Your Pick Gacha\"(12월 31일~2027년 1월 11일), \"2027 New Year's Lucky Bag Gacha\"(12월 31일~2027년 1월 11일), \"2027 New Year Premium Gift Gacha\"(12월 31일~2027년 1월 11일), \"2027 New Year's Free Gacha\"(12월 31일~2027년 1월 31일)가 추가되었습니다.",
+            "\"Talismans of Luck & Wealth Gacha (Purple)\", \"Talismans of Luck & Wealth Gacha (Red)\", \"Talismans of Luck & Wealth Gacha (Blue)\"가 12월 31일부터 2027년 1월 31일까지 진행됩니다.",
+            "\"Shiho Hinomori Happy Birthday Memories Gacha\"와 \"Shiho Hinomori Happy Birthday 2027 Gacha\"가 2027년 1월 4일부터 2027년 1월 10일까지 진행됩니다.",
+            "\"Kagamine Rin Happy Anniversary Memories Gacha\", \"Kagamine Rin Happy Anniversary 2026 Gacha\", \"Kagamine Len Happy Anniversary Memories Gacha\", \"Kagamine Len Happy Anniversary 2026 Gacha\"가 12월 23일부터 12월 29일까지 진행됩니다.",
+            "\"Wandering Ogres of Mahoroba Gacha\"(2027년 1월 4일~2027년 1월 11일), \"The Light We Found Gacha\"(12월 21일~12월 31일), \"Worldwide Costume Gacha Vol. 4\"(12월 24일~2027년 1월 1일)가 추가되었습니다.",
+            "\"[It's Back] Delivered to You♡ Live Streaming Gacha\"(2027년 1월 8일~2027년 1월 17일)와 \"[It's Back] Play With Dogs Gacha\"(12월 26일~2027년 1월 4일)가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "히노모리 시호의 생일 카드 \"Happy Birthday! 2027\"(등급 생일)이 2027년 1월 4일 추가되었습니다.",
+            "12월 31일 \"Ogre Memories\"(아즈사와 코하네, ★2)와 \"A Long-Awaited Face-Off\"(텐마 츠카사, ★3)가 추가되었습니다.",
+            "12월 31일 \"A Cheer For All Your Hard Work\"(카가미네 린), \"A Challenging Storytelling Session\"(아오야기 토야), \"A Heartfelt Dance\"(하나사토 미노리), \"The Place Where I'll Return\"(오오토리 에무), \"Like This Sunlit Moment\"(히노모리 시호)가 ★4로 추가되었습니다.",
+            "12월 23일 카가미네 렌과 카가미네 린의 \"Happy Anniversary! 2026\" 카드가 등급 애니버서리로 추가되었습니다.",
+            "12월 21일 \"Until We Meet Again\"(하나사토 미노리, ★2)과 \"The Moment Has Come\"(히노모리 시즈쿠, ★3)이 추가되었습니다.",
+            "12월 21일 \"The Stage Expert\"(카가미네 렌), \"Turning Adversity Into Power!\"(모모이 아이리), \"An Unwavering Heart Lit With Passion\"(키리타니 하루카)가 ★4로 추가되었습니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 10곡이 추가되고 8곡이 수정되었습니다.",
+            "\"Letter to the Black World\"(작곡 Frog96, 2027년 1월 4일), \"Magical Girl and Chocolate\"(작곡 PinocchioP, 2027년 1월 1일), \"Chain Girl-Re Alive-\"(작곡 Noboru, 2027년 1월 6일), \"Dream Kiss\"(작곡 Toiki., 12월 22일), \"Vocaloid Colosseum\"(작곡 DIVELA, 12월 30일)가 추가되었습니다.",
+            "\"Planet Loop\"(작곡 NayutalieN, 2027년 1월 3일), \"JOGEN NO TSUKI\"(작곡 Kurousa, 2027년 1월 2일), \"In Case You're Gonna Jump\"(작곡 Omoi, 2027년 1월 5일), \"Polar Star\"(작곡 Karasuyasabou, 12월 29일), \"Yankee Boy Yankee Girl\"(작곡 Tohma, 12월 31일)가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "\"This Story Continues With Hope After Show\"가 12월 21일부터 12월 31일까지 진행됩니다.",
+            "\"Rin's Anniversary Show 2026\"과 \"Len's Anniversary Show 2026\"이 12월 25일부터 12월 29일까지 진행됩니다.",
+            "\"Happy New Year 2027 Show Part 1\"과 \"Happy New Year 2027 Show Part 2\"가 12월 31일부터 2027년 1월 4일까지 진행됩니다.",
+            "\"A Prayer Dance for the New Year After Show\"가 12월 31일부터 2027년 1월 11일까지 진행됩니다.",
+            "\"Shiho's Birthday Show 2027\"이 2027년 1월 6일부터 2027년 1월 10일까지 진행됩니다.",
+            "버추얼 라이브 7개가 추가되고 2개가 수정되었습니다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "\"[Stamp] Minori: So that you smile\"(하나사토 미노리)가 추가되었습니다.",
+            "\"[Stamp] Haruka: You can do it!\"(키리타니 하루카)가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 1717종이 추가되었습니다.",
+            "\"Old-Fashioned Literary Adventure\"가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 49종이 추가되고 980종이 수정되었습니다.",
+            "\"Limited Style #2 Luka Plushie (L)\", \"Limited Style #2 Luka Plushie (M)\", \"Limited Style #2 Luka Plushie (S)\", \"Limited Style #2 Len Plushie (L)\"가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 107종이 추가되고 1종이 수정되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

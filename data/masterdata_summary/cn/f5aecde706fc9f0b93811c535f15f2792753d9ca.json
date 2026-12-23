@@ -1,0 +1,162 @@
+{
+  "server": "cn",
+  "sha": "f5aecde706fc9f0b93811c535f15f2792753d9ca",
+  "data_version": "6.4.1.8",
+  "committed_at": "2026-11-18T03:25:20Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:49:07Z",
+      "headline": "新增2个复刻扭蛋，并有3个扭蛋从扭蛋中移除。",
+      "highlights": [
+        "「[复刻]传递给你♡Live Streaming招募」于2027年1月12日开放，至2027年1月21日。",
+        "「[復刻]晶莹的回忆 招募」于2027年1月12日开放，至2027年1月21日。",
+        "「[茶会]服装特惠招募」、「[东云彰人]HAPPY BIRTHDAY Memories招募」和「[东云彰人]HAPPY BIRTHDAY招募」已从扭蛋中移除。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "活动部分有1项变更。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "「[复刻]传递给你♡Live Streaming招募」于2027年1月12日开放，至2027年1月21日。",
+            "「[復刻]晶莹的回忆 招募」于2027年1月12日开放，至2027年1月21日。",
+            "「[茶会]服装特惠招募」已从扭蛋中移除。",
+            "「[东云彰人]HAPPY BIRTHDAY Memories招募」已从扭蛋中移除。",
+            "「[东云彰人]HAPPY BIRTHDAY招募」已从扭蛋中移除。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:49:12Z",
+      "headline": "復刻轉蛋「[复刻]传递给你♡Live Streaming招募」與「[復刻]晶莹的回忆 招募」於2027年1月12日開放，另有一些轉蛋從列表中移除。",
+      "highlights": [
+        "「[复刻]传递给你♡Live Streaming招募」於2027年1月12日開放至2027年1月21日。",
+        "「[復刻]晶莹的回忆 招募」於2027年1月12日開放至2027年1月21日。",
+        "「[茶会]服装特惠招募」、「[东云彰人]HAPPY BIRTHDAY Memories招募」與「[东云彰人]HAPPY BIRTHDAY招募」從列表中移除。",
+        "活動有一項調整。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "活動有1項調整。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "轉蛋新增2項，另有3項從列表中移除。",
+            "「[复刻]传递给你♡Live Streaming招募」於2027年1月12日開放至2027年1月21日。",
+            "「[復刻]晶莹的回忆 招募」於2027年1月12日開放至2027年1月21日。",
+            "「[茶会]服装特惠招募」、「[东云彰人]HAPPY BIRTHDAY Memories招募」與「[东云彰人]HAPPY BIRTHDAY招募」已從列表中移除。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:49:19Z",
+      "headline": "New gachas featuring \"[复刻]传递给你♡Live Streaming招募\" and \"[復刻]晶莹的回忆 招募\" were added.",
+      "highlights": [
+        "\"[复刻]传递给你♡Live Streaming招募\" was added, running from January 12, 2027 to January 21, 2027.",
+        "\"[復刻]晶莹的回忆 招募\" was added, running from January 12, 2027 to January 21, 2027.",
+        "The gachas \"[茶会]服装特惠招募\", \"[东云彰人]HAPPY BIRTHDAY Memories招募\" and \"[东云彰人]HAPPY BIRTHDAY招募\" were removed from the listings."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "One event was updated."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Two gachas were added and three were removed.",
+            "The added gachas were \"[复刻]传递给你♡Live Streaming招募\" and \"[復刻]晶莹的回忆 招募\", both with dates from January 12, 2027 to January 21, 2027.",
+            "The gachas taken out of the listings were \"[茶会]服装特惠招募\", \"[东云彰人]HAPPY BIRTHDAY Memories招募\" and \"[东云彰人]HAPPY BIRTHDAY招募\"."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:00:01Z",
+      "headline": "復刻のガチャが新たに追加されました。",
+      "highlights": [
+        "「[复刻]传递给你♡Live Streaming招募」が2027年1月12日から2027年1月21日まで開催のガチャとして追加されました。",
+        "「[復刻]晶莹的回忆 招募」が2027年1月12日から2027年1月21日まで開催のガチャとして追加されました。",
+        "イベント情報が1件更新されました。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "イベント情報が1件更新されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャは2件が追加され、3件が削除されました。",
+            "「[复刻]传递给你♡Live Streaming招募」が2027年1月12日から2027年1月21日まで開催のガチャとして追加されました。",
+            "「[復刻]晶莹的回忆 招募」が2027年1月12日から2027年1月21日まで開催のガチャとして追加されました。",
+            "「[茶会]服装特惠招募」が削除されました。",
+            "「[东云彰人]HAPPY BIRTHDAY Memories招募」が削除されました。",
+            "「[东云彰人]HAPPY BIRTHDAY招募」が削除されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:49:09Z",
+      "headline": "복각 가챠 2종이 새로 추가되고 3종이 목록에서 제외됐으며, 이벤트 1건이 변경됐다.",
+      "highlights": [
+        "\"[复刻]传递给你♡Live Streaming招募\"이 2027년 1월 12일부터 1월 21일까지 운영된다.",
+        "\"[復刻]晶莹的回忆 招募\"이 2027년 1월 12일부터 1월 21일까지 운영된다.",
+        "목록에서 제외된 가챠는 \"[茶会]服装特惠招募\", \"[东云彰人]HAPPY BIRTHDAY Memories招募\", \"[东云彰人]HAPPY BIRTHDAY招募\"이다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "이벤트 1건이 변경됐다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"[复刻]传递给你♡Live Streaming招募\"이 추가됐다. 기간은 2027년 1월 12일부터 2027년 1월 21일까지이다.",
+            "\"[復刻]晶莹的回忆 招募\"이 추가됐다. 기간은 2027년 1월 12일부터 2027년 1월 21일까지이다.",
+            "\"[茶会]服装特惠招募\"이 목록에서 제외됐다.",
+            "\"[东云彰人]HAPPY BIRTHDAY Memories招募\"이 목록에서 제외됐다.",
+            "\"[东云彰人]HAPPY BIRTHDAY招募\"이 목록에서 제외됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

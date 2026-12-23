@@ -1,0 +1,180 @@
+{
+  "server": "jp",
+  "sha": "f25a76621092617bd2dbc157204d61eb28b8c704",
+  "data_version": "7.1.0.92",
+  "committed_at": "2026-11-27T02:32:24Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:15:02Z",
+      "headline": "歌曲「重逢」与期间限定扭蛋登场，并新增208件3D服装。",
+      "highlights": [
+        "歌曲「重逢」由 はるまきごはん 创作，于11月27日登场。",
+        "「[AWAKE Real Pulse 举办纪念]高级礼物招募」于11月28日至12月7日开放。",
+        "新增208件3D服装，其中包括「Real Direct Song（メンズ）」。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "「[AWAKE Real Pulse 举办纪念]高级礼物招募」于11月28日开放，至12月7日结束。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "歌曲「重逢」由 はるまきごはん 创作，于11月27日登场。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增208件3D服装，其中包括「Real Direct Song（メンズ）」。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:15:03Z",
+      "headline": "新樂曲「再会」於11月27日登場，並新增208件3D服裝與1項轉蛋。",
+      "highlights": [
+        "樂曲「再会」由はるまきごはん創作，於11月27日登場。",
+        "轉蛋「[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ」於11月28日開放，至12月7日結束。",
+        "新增208件3D服裝，其中包括「Real Direct Song（メンズ）」。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "轉蛋「[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ」於11月28日開放，至12月7日結束。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲「再会」由はるまきごはん創作，於11月27日登場。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "新增208件3D服裝，其中包括「Real Direct Song（メンズ）」。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:56:42Z",
+      "headline": "The gacha \"[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ\" and the song \"再会\" were added, alongside 208 new 3D costumes.",
+      "highlights": [
+        "The gacha \"[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ\" was added and runs from November 28 to December 7.",
+        "The song \"再会\" was added on November 27, written by はるまきごはん.",
+        "208 3D costumes were added, including \"Real Direct Song（メンズ）\"."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "The gacha \"[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ\" was added and runs from November 28 to December 7."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "The song \"再会\" was added on November 27, written by はるまきごはん."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "208 3D costumes were added, including \"Real Direct Song（メンズ）\"."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:56:38Z",
+      "headline": "楽曲「再会」が11月27日から追加され、ガチャ「[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ」が11月28日から12月7日まで開催されます。",
+      "highlights": [
+        "楽曲「再会」が追加されました。制作は はるまきごはん、11月27日からです。",
+        "ガチャ「[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ」が11月28日から12月7日まで開催です。",
+        "3D衣装が208点追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ」が追加され、11月28日から12月7日まで開催です。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲「再会」が追加されました。制作は はるまきごはん、11月27日からです。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が208点追加されました。",
+            "「Real Direct Song（メンズ）」が追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:56:54Z",
+      "headline": "악곡 \"再会\"와 가챠 \"[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ\", 3D 의상이 새로 추가됐습니다.",
+      "highlights": [
+        "악곡 \"再会\"가 추가됐고, 작곡은 はるまきごはん입니다.",
+        "가챠 \"[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ\"가 11월 28일부터 12월 7일까지입니다.",
+        "3D 의상에 \"Real Direct Song（メンズ）\"가 새로 포함됐습니다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 1종이 추가됐습니다. \"[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ\"는 11월 28일부터 12월 7일까지입니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 1곡이 추가됐습니다. \"再会\"는 11월 27일부터이며 작곡은 はるまきごはん입니다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 208종이 추가됐습니다.",
+            "추가된 의상으로 \"Real Direct Song（メンズ）\"가 있습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "server": "jp",
+  "sha": "f651cd8df5ae6207d878224b1c1c1afa1425ce56",
+  "data_version": "7.1.0.60",
+  "committed_at": "2026-11-11T02:30:51Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:19:29Z",
+      "headline": "活动「我那灼热的光芒」与5张新卡牌、2首新歌曲登场，三种扭蛋也已开放。",
+      "highlights": [
+        "活动「我那灼热的光芒」于11月11日至11月18日举办，活动剧情共8话。",
+        "5张新卡牌于11月11日登场，其中包含3张★4卡牌。",
+        "歌曲「虚构不再」与「Slow Light」登场。",
+        "虚拟演唱会「我那灼热的光芒 后日谈·演唱会」于11月11日至11月30日举办。",
+        "3种扭蛋开放，其中包含2种复刻扭蛋。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "活动「我那灼热的光芒」于11月11日至11月18日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "活动剧情「我那灼热的光芒」共8话登场。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "「俘获你心！招募」于11月11日至11月20日开放。",
+            "「[复刻]永无止境的守护之战招募」与「[复刻]Hues of the Self招募」于11月12日至11月21日开放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "「坚信同伴」（桐谷遥，★2）于11月11日登场。",
+            "「既然已经决定要做了！」（花里实乃理，★3）于11月11日登场。",
+            "「璀璨笑容的彼端」（镜音铃，★4）于11月11日登场。",
+            "「所忽视之物」（桃井爱莉，★4）于11月11日登场。",
+            "「紧拥夺眶而出的泪水」（日野森雫，★4）于11月11日登场。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "由晴いちばん创作的「虚构不再」于11月11日登场。",
+            "由パンタレイ创作的「Slow Light」于11月16日登场。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "虚拟演唱会「我那灼热的光芒 后日谈·演唱会」于11月11日至11月30日举办。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "贴纸「[表情]雫：谢谢」（日野森雫）登场。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增了492款3D服装，其中包括「SWEET MELODY」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增了33个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:19:32Z",
+      "headline": "活動「My Searing Light」舉辦，同步新增5張卡片、3個轉蛋與2首樂曲。",
+      "highlights": [
+        "活動「My Searing Light」於11月11日至11月18日舉辦，活動劇情共8話。",
+        "新增5張卡片，包含鏡音鈴、桃井愛莉與日野森雫的★4卡片。",
+        "3個轉蛋開放，其中2個為復刻轉蛋。",
+        "樂曲「ノーモアフィクション」由晴いちばん創作，「スロウライト」由パンタレイ創作。",
+        "虛擬演唱會「My Searing Light アフターライブ」於11月11日至11月30日舉辦。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "活動「My Searing Light」於11月11日至11月18日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "活動劇情「My Searing Light」共8話。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "「[復刻]果てなき護るための戦いガチャ」於11月12日至11月21日開放。",
+            "「[復刻]Hues of the Selfガチャ」於11月12日至11月21日開放。",
+            "「Captivate YOU！ガチャ」於11月11日至11月20日開放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "「仲間を信じて」（桐谷遙，★2）於11月11日登場。",
+            "「やるって決めたから！」（花里實乃理，★3）於11月11日登場。",
+            "「きらめく笑顔の先には」（鏡音鈴，★4）於11月11日登場。",
+            "「見落としたもの」（桃井愛莉，★4）於11月11日登場。",
+            "「こぼれる涙も抱きしめて」（日野森雫，★4）於11月11日登場。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "「ノーモアフィクション」由晴いちばん創作，於11月11日登場。",
+            "「スロウライト」由パンタレイ創作，於11月16日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "「My Searing Light アフターライブ」於11月11日至11月30日舉辦。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "新增貼圖「[スタンプ]雫：ありがとう」（日野森雫）。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "新增492件3D服裝，其中包含「SWEET MELODY」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增33個稱號。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:01:42Z",
+      "headline": "The new event \"My Searing Light\" brought an event story, a virtual live, new cards, gachas and songs.",
+      "highlights": [
+        "The event \"My Searing Light\" ran from November 11 to November 18, with a story of 8 episodes and the \"My Searing Light アフターライブ\" virtual live.",
+        "Among the new cards were \"きらめく笑顔の先には\" for Kagamine Rin, \"見落としたもの\" for Airi Momoi and \"こぼれる涙も抱きしめて\" for Shizuku Hinomori.",
+        "New songs arrived: \"ノーモアフィクション\" with 晴いちばん as songwriter on November 11, and \"スロウライト\" with パンタレイ as songwriter on November 16.",
+        "The gachas \"Captivate YOU！ガチャ\", \"[復刻]果てなき護るための戦いガチャ\" and \"[復刻]Hues of the Selfガチャ\" were added.",
+        "A new stamp for Shizuku Hinomori, \"[スタンプ]雫：ありがとう\", was added."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "1 event was added: \"My Searing Light\", which ran from November 11 to November 18."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "1 event story was added: \"My Searing Light\", with 8 episodes."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "3 gachas were added.",
+            "\"[復刻]果てなき護るための戦いガチャ\" ran from November 12 to November 21.",
+            "\"[復刻]Hues of the Selfガチャ\" ran from November 12 to November 21.",
+            "\"Captivate YOU！ガチャ\" ran from November 11 to November 20."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "5 cards were added.",
+            "\"仲間を信じて\" was added as a ★2 card for Haruka Kiritani on November 11.",
+            "\"やるって決めたから！\" was added as a ★3 card for Minori Hanasato on November 11.",
+            "\"きらめく笑顔の先には\" was added as a ★4 card for Kagamine Rin on November 11.",
+            "\"見落としたもの\" was added as a ★4 card for Airi Momoi on November 11.",
+            "\"こぼれる涙も抱きしめて\" was added as a ★4 card for Shizuku Hinomori on November 11."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "2 songs were added.",
+            "\"スロウライト\" was added on November 16, with パンタレイ as songwriter.",
+            "\"ノーモアフィクション\" was added on November 11, with 晴いちばん as songwriter."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "1 virtual live was added: \"My Searing Light アフターライブ\", which ran from November 11 to November 30."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "1 stamp was added: \"[スタンプ]雫：ありがとう\", for Shizuku Hinomori."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "492 3D costumes were added; \"SWEET MELODY\" was among them."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "33 honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:01:44Z",
+      "headline": "イベント「My Searing Light」が11月11日から11月18日まで開催され、ガチャやカード、楽曲などが追加されました。",
+      "highlights": [
+        "イベント「My Searing Light」が11月11日から11月18日まで開催。",
+        "「Captivate YOU！ガチャ」が11月11日から11月20日まで、「[復刻]果てなき護るための戦いガチャ」と「[復刻]Hues of the Selfガチャ」が11月12日から11月21日まで開催。",
+        "★4「きらめく笑顔の先には」鏡音リン、「見落としたもの」桃井愛莉、「こぼれる涙も抱きしめて」日野森雫などのカードが追加。",
+        "楽曲「ノーモアフィクション」が11月11日、「スロウライト」が11月16日に追加。",
+        "バーチャルライブ「My Searing Light アフターライブ」が11月11日から11月30日まで開催。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "イベント1件が追加されました。",
+            "「My Searing Light」が11月11日から11月18日まで開催されました。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "イベントストーリー1件が追加されました。",
+            "「My Searing Light」が全8話追加されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャ3件が追加されました。",
+            "「[復刻]果てなき護るための戦いガチャ」が11月12日から11月21日まで開催されました。",
+            "「[復刻]Hues of the Selfガチャ」が11月12日から11月21日まで開催されました。",
+            "「Captivate YOU！ガチャ」が11月11日から11月20日まで開催されました。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "カード5枚が追加されました。",
+            "「仲間を信じて」桐谷遥 ★2が11月11日に追加されました。",
+            "「やるって決めたから！」花里みのり ★3が11月11日に追加されました。",
+            "「きらめく笑顔の先には」鏡音リン ★4が11月11日に追加されました。",
+            "「見落としたもの」桃井愛莉 ★4が11月11日に追加されました。",
+            "「こぼれる涙も抱きしめて」日野森雫 ★4が11月11日に追加されました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲2曲が追加されました。",
+            "「スロウライト」制作 パンタレイが11月16日に追加されました。",
+            "「ノーモアフィクション」制作 晴いちばんが11月11日に追加されました。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "バーチャルライブ1件が追加されました。",
+            "「My Searing Light アフターライブ」が11月11日から11月30日まで開催されました。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "スタンプ1件が追加されました。",
+            "「[スタンプ]雫：ありがとう」日野森雫が追加されました。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装492点が追加されました。",
+            "追加されたものに「SWEET MELODY」があります。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号33件が追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:01:33Z",
+      "headline": "이벤트 \"My Searing Light\"와 신규 카드 5장, 악곡 2곡이 추가됐다.",
+      "highlights": [
+        "이벤트 \"My Searing Light\"가 11월 11일부터 11월 18일까지 열린다.",
+        "이벤트 스토리 \"My Searing Light\"가 8화로 추가됐다.",
+        "가챠 3종이 새로 열렸고, 그중 \"Captivate YOU！ガチャ\"는 11월 11일부터 11월 20일까지다.",
+        "카드 5장이 11월 11일 추가됐으며, ★4 카드는 \"きらめく笑顔の先には\", \"見落としたもの\", \"こぼれる涙も抱きしめて\"다.",
+        "악곡 \"ノーモアフィクション\"과 \"スロウライト\"가 추가됐다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "이벤트 \"My Searing Light\"가 11월 11일부터 11월 18일까지 진행된다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "이벤트 스토리 \"My Searing Light\"가 8화로 추가됐다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 3종이 추가됐다.",
+            "\"Captivate YOU！ガチャ\"가 11월 11일부터 11월 20일까지 열린다.",
+            "\"[復刻]果てなき護るための戦いガチャ\"와 \"[復刻]Hues of the Selfガチャ\"가 11월 12일부터 11월 21일까지 열린다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "카드 5장이 11월 11일 추가됐다.",
+            "\"仲間を信じて\"는 키리타니 하루카의 ★2 카드다.",
+            "\"やるって決めたから！\"는 하나사토 미노리의 ★3 카드다.",
+            "\"きらめく笑顔の先には\"는 카가미네 린의 ★4 카드다.",
+            "\"見落としたもの\"은 모모이 아이리의 ★4 카드다.",
+            "\"こぼれる涙も抱きしめて\"는 히노모리 시즈쿠의 ★4 카드다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 2곡이 추가됐다.",
+            "\"ノーモアフィクション\"은 작곡 晴いちばん이며 11월 11일 추가됐다.",
+            "\"スロウライト\"는 작곡 パンタレイ이며 11월 16일 추가됐다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "버추얼 라이브 \"My Searing Light アフターライブ\"가 11월 11일부터 11월 30일까지 열린다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "스탬프 \"[スタンプ]雫：ありがとう\"가 히노모리 시즈쿠용으로 추가됐다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 492종이 추가됐다.",
+            "그중 \"SWEET MELODY\"가 포함됐다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 33종이 추가됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

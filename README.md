@@ -9,6 +9,7 @@
 4. PJSK B30 JP/CN CSV 与合并表
 5. PJSK BGM / MySekai BGM 时长索引
 6. PJSK 活动剧情摘要（AI生成的中文总结）
+7. 日服 / 国际服 / 国服主数据更新摘要（AI 生成，五种语言）
 
 ## 目录结构
 
@@ -19,6 +20,8 @@
 - `src/tasks/b30_csv.py`：B30 JP/CN CSV 抓取与合并
 - `src/tasks/bgm_duration.py`：BGM / MySekai BGM 时长增量索引
 - `src/tasks/story_summary.py`：活动剧情摘要生成（基于LLM）
+- `src/tasks/masterdata_summary.py`：主数据更新摘要生成（基于LLM）
+- `src/tasks/masterdata_terms.py`：摘要使用的角色名与分类名（与 pjsk.moe 界面一致）
 - `data/event_bvid/events_bilibili.json`：活动映射主文件
 - `data/event_bvid/unmatched_events.json`：未匹配活动清单
 - `data/music_alias/music_aliases.json`：音乐别名主文件
@@ -28,6 +31,7 @@
 - `data/pjskb30/merged_chart.csv`：B30 合并表（不附加 `server` 字段）
 - `mangas/mangas.json`、`mangas/*.webp`：四格漫画历史数据与图片（WebP 格式，由 `src/tasks/manga.py` 下载时实时转码）
 - `story/detail/event_*.json`：活动剧情摘要（中文总结）
+- `data/masterdata_summary/{jp,en,cn}/<commit sha>.json`：主数据更新摘要
 - `guides/guides-index.json`：攻略文章索引
 - `guides/**/*.md`：攻略 Markdown 文件（按分类子目录组织）
 
@@ -78,6 +82,20 @@ uv run python -m src.cli update-story-summary --story-lang cn
 uv run python -m src.cli update-story-summary --story-lang cn --story-lang-strict
 ```
 
+### 主数据更新摘要生成
+
+与活动剧情摘要共用 `STORY_SUMMARY_*` 配置。更新列表与差异取自 `pjsk.moe/api/masterdata-diff`，默认检查每个服最近 20 次更新，只补缺少的（用 `--sha` 可指定最近 50 次以内的更新）：
+
+```bash
+# 补齐缺少的摘要（每次最多 12 个更新）
+uv run python -m src.cli update-masterdata-summary
+
+# 只处理指定服务器或指定提交（可只写 sha 开头几位）
+uv run python -m src.cli update-masterdata-summary --server jp --sha c73f0fd2 --force
+```
+
+`.github/workflows/masterdata-summary-update.yml` 每小时运行一次。
+
 ### 漫画图片格式迁移
 
 漫画图片以 WebP 格式存储。如需将历史 `mangas/*.png` 批量转换为 WebP，可使用迁移脚本：
@@ -114,6 +132,15 @@ uv run python scripts/convert_mangas_to_webp.py --keep-png # 仅生成 WebP，�
 - `tracks` 每项：`key`、`route`、`file_name`、`size`、`etag`、`last_modified`、`duration_seconds`、`duration_milliseconds`、`duration_source`、`duration_fetched_at`
 - 索引来源：`storage2.pjsk.moe/sekai-jp-assets/` 的 `sound/scenario/bgm/` 与 `mysekai/sound/bgm/`
 - 时长来源：从 `storage.pjsk.moe/sekai-jp-assets/{key}` 读取 MP3 头部解析；已有有效时长的 `key` 会复用缓存，重复 CI 不重新请求音频文件
+
+### `data/masterdata_summary/{server}/{sha}.json`
+
+- 顶层：`server`、`sha`、`data_version`、`committed_at`、`summaries`
+- `summaries` 以 `zh-CN`、`zh-TW`、`en-US`、`ja-JP`、`ko-KR` 为键，每项：`source`、`model`、`generated_at`、`headline`、`highlights`、`sections`（`category`、`title`、`items`）
+- `source` 为 `ai`（模型生成）或 `fallback`（没有游戏内容的更新，使用固定文字，不调用模型）
+- 日服条目的简体中文名称取自本站译文，没有译文的保留原名；角色名取自固定表
+- 校验规则：摘要里引用的名称与三位以上的数字必须能在差异数据中找到，否则重写，仍不符的条目会被去掉
+- 某种语言生成失败时不写入，下次运行补齐
 
 ### `story/detail/event_*.json`
 

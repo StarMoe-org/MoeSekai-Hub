@@ -1,0 +1,154 @@
+{
+  "server": "cn",
+  "sha": "e0605585f831a18eff03c3f34039623623a87eff",
+  "data_version": "6.4.0.12",
+  "committed_at": "2026-09-28T12:03:32Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:25:27Z",
+      "headline": "本次更新新增扭蛋「自选清单招募」，扭蛋与称号内容均有调整。",
+      "highlights": [
+        "「自选清单招募」于11月26日至12月5日开放。",
+        "部分扭蛋已下架并调整。",
+        "称号信息有调整。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "「自选清单招募」于11月26日至12月5日开放。",
+            "扭蛋新增1个、调整4个、下架6个。",
+            "下架扭蛋包括「【1.5周年前夜庆典】[25点，Nightcord见。]Special Prize招募」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号有1项调整。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:25:23Z",
+      "headline": "「自选清单招募」開放，轉蛋與稱號清單更新。",
+      "highlights": [
+        "「自选清单招募」於11月26日至12月5日開放。",
+        "「【1.5周年前夜庆典】[25点，Nightcord见。]Special Prize招募」已移除。",
+        "稱號有調整。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "轉蛋新增1項、調整4項、移除6項。",
+            "「自选清单招募」於11月26日至12月5日開放。",
+            "移除的轉蛋為「【1.5周年前夜庆典】[25点，Nightcord见。]Special Prize招募」、「【1.5周年前夜庆典】[Wonderlands×Showtime]Special Prize招募」、「【1.5周年前夜庆典】[Vivid BAD SQUAD]Special Prize招募」、「【1.5周年前夜庆典】[MORE MORE JUMP！]Special Prize招募」、「【1.5周年前夜庆典】[Leo/need]Special Prize招募」及「【1.5周年前夜庆典】[虚拟歌手]Special Prize招募」。",
+            "這些轉蛋的開放期間為9月24日至9月27日。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "稱號有1項調整。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:08:28Z",
+      "headline": "The CN server added \"自选清单招募\", a new gacha running from November 26 to December 5.",
+      "highlights": [
+        "\"自选清单招募\" was added, running from November 26 to December 5.",
+        "Four gachas were modified.",
+        "Six gachas were removed."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "\"自选清单招募\" was added and runs from November 26 to December 5.",
+            "The removed gachas were \"【1.5周年前夜庆典】[25点，Nightcord见。]Special Prize招募\", \"【1.5周年前夜庆典】[Wonderlands×Showtime]Special Prize招募\", \"【1.5周年前夜庆典】[Vivid BAD SQUAD]Special Prize招募\", \"【1.5周年前夜庆典】[MORE MORE JUMP！]Special Prize招募\", \"【1.5周年前夜庆典】[Leo/need]Special Prize招募\" and \"【1.5周年前夜庆典】[虚拟歌手]Special Prize招募\"."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "One honor was modified."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:46:02Z",
+      "headline": "11月26日から12月5日まで開催の「自选清单招募」が追加されました。",
+      "highlights": [
+        "「自选清单招募」が追加されました。",
+        "「自选清单招募」は11月26日から12月5日まで開催されます。",
+        "称号が1件変更されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャは1件追加、4件変更、6件削除されました。",
+            "追加されたのは「自选清单招募」で、11月26日から12月5日まで開催されます。",
+            "削除されたガチャは「【1.5周年前夜庆典】[25点，Nightcord见。]Special Prize招募」、「【1.5周年前夜庆典】[Wonderlands×Showtime]Special Prize招募」、「【1.5周年前夜庆典】[Vivid BAD SQUAD]Special Prize招募」、「【1.5周年前夜庆典】[MORE MORE JUMP！]Special Prize招募」、「【1.5周年前夜庆典】[Leo/need]Special Prize招募」、「【1.5周年前夜庆典】[虚拟歌手]Special Prize招募」です。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が1件変更されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:08:26Z",
+      "headline": "가챠에 \"自选清单招募\"가 추가됐고, 11월 26일부터 12월 5일까지 진행된다.",
+      "highlights": [
+        "가챠 \"自选清单招募\"가 추가됐다. 기간은 11월 26일부터 12월 5일까지다.",
+        "가챠 4종이 변경됐다.",
+        "가챠 6종이 제거됐다.",
+        "칭호 1종이 변경됐다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"自选清单招募\"가 추가됐다. 기간은 11월 26일부터 12월 5일까지다.",
+            "가챠 4종이 변경됐다.",
+            "가챠 6종이 제거됐다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 1종이 변경됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

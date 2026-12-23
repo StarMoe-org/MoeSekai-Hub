@@ -1,0 +1,283 @@
+{
+  "server": "cn",
+  "sha": "3259ce290b11d93a79960a4947dd80f4b595d188",
+  "data_version": "6.4.1.10",
+  "committed_at": "2026-11-20T02:38:27Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:42:41Z",
+      "headline": "新表情贴纸登场，同时有多项招募与内容从列表中移除。",
+      "highlights": [
+        "新增表情贴纸「[表情]冬弥：对食物心怀感激」（青柳冬弥）与「[表情]彰人：多谢款待」（东云彰人）。",
+        "新增表情贴纸「[表情]杏：非常！感谢！」（白石杏）与「[表情]心羽：能遇见你太好了」（小豆泽心羽）。",
+        "「福财神签招募（极）」与「[2027元旦]福袋招募」等招募已从列表中移除。",
+        "歌曲和3D服装也有内容从列表中移除。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "活动有1项调整。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "15项招募已从列表中移除。",
+            "其中包括「福财神签招募（极）」「福财神签招募（特）」「福财神签招募（大）」。",
+            "「[2027元旦]福袋招募」「[2027元旦]绚烂节日招募」「[2027元旦]免费招募」也已从列表中移除。",
+            "「[镜音连]HAPPY ANNIVERSARY Memories招募」「[镜音铃]HAPPY ANNIVERSARY 2026招募」等同样从列表中移除。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "歌曲有39项调整。",
+            "3首歌曲已从列表中移除。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "新增4款表情贴纸：「[表情]冬弥：对食物心怀感激」（青柳冬弥）、「[表情]彰人：多谢款待」（东云彰人）、「[表情]杏：非常！感谢！」（白石杏）、「[表情]心羽：能遇见你太好了」（小豆泽心羽）。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "624件3D服装已从列表中移除。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:48:32Z",
+      "headline": "本次更新新增4款角色貼圖，樂曲與活動資料亦有更新。",
+      "highlights": [
+        "新增4款貼圖，分別是青柳冬彌的「[表情]冬弥：对食物心怀感激」、東雲彰人的「[表情]彰人：多谢款待」、白石杏的「[表情]杏：非常！感谢！」與小豆澤心羽的「[表情]心羽：能遇见你太好了」。",
+        "樂曲有39項更新，3首樂曲已從列表中移除。",
+        "活動有1項更新。",
+        "15項轉蛋已從列表中移除。",
+        "624項3D服裝已從列表中移除。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "活動有1項更新。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "15項轉蛋已從列表中移除，包括「福财神签招募（极）」、「福财神签招募（特）」、「福财神签招募（大）」、「[2027元旦]福袋招募」、「[2027元旦]绚烂节日招募」、「[2027元旦]免费招募」、「[2027元旦]高级礼物招募」、「[镜音连]HAPPY ANNIVERSARY Memories招募」、「[镜音连]HAPPY ANNIVERSARY 2026招募」、「[镜音铃]HAPPY ANNIVERSARY Memories招募」、「[镜音铃]HAPPY ANNIVERSARY 2026招募」、「The Light We Found招募」、「Human×Tech招募」、「[日野森雫]HAPPY BIRTHDAY Memories招募」與「[日野森雫]HAPPY BIRTHDAY 2026招募」。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲有39項更新。",
+            "3首樂曲已從列表中移除。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "新增4款貼圖，分別是青柳冬彌的「[表情]冬弥：对食物心怀感激」、東雲彰人的「[表情]彰人：多谢款待」、白石杏的「[表情]杏：非常！感谢！」與小豆澤心羽的「[表情]心羽：能遇见你太好了」。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "624項3D服裝已從列表中移除。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:48:36Z",
+      "headline": "New stamps were added for Toya Aoyagi, Akito Shinonome, An Shiraishi and Kohane Azusawa.",
+      "highlights": [
+        "The stamp \"[表情]冬弥：对食物心怀感激\" was added for Toya Aoyagi.",
+        "The stamp \"[表情]彰人：多谢款待\" was added for Akito Shinonome.",
+        "The stamp \"[表情]杏：非常！感谢！\" was added for An Shiraishi.",
+        "The stamp \"[表情]心羽：能遇见你太好了\" was added for Kohane Azusawa."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "1 event was modified."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "15 gachas were removed.",
+            "The gacha \"福财神签招募（极）\" was removed.",
+            "The gacha \"福财神签招募（特）\" was removed.",
+            "The gacha \"福财神签招募（大）\" was removed.",
+            "The gacha \"[2027元旦]福袋招募\" was removed.",
+            "The gacha \"[2027元旦]绚烂节日招募\" was removed."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "39 songs were modified.",
+            "3 songs were removed."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "4 stamps were added.",
+            "The stamp \"[表情]冬弥：对食物心怀感激\" was added for Toya Aoyagi.",
+            "The stamp \"[表情]彰人：多谢款待\" was added for Akito Shinonome.",
+            "The stamp \"[表情]杏：非常！感谢！\" was added for An Shiraishi.",
+            "The stamp \"[表情]心羽：能遇见你太好了\" was added for Kohane Azusawa."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "624 3D costumes were removed."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:42:32Z",
+      "headline": "表情スタンプが4種追加され、ガチャ15件と3D衣装624件がゲーム内の一覧から外れました。",
+      "highlights": [
+        "東雲彰人、青柳冬弥、白石杏、小豆沢こはねの表情スタンプが4種追加されました。",
+        "ガチャ15件が一覧から外れました。",
+        "3D衣装624件が一覧から外れました。",
+        "楽曲は39件の情報が更新され、3件が一覧から外れました。",
+        "イベントは1件の情報が更新されました。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "イベント情報が1件更新されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャ15件が一覧から外れました。",
+            "「福财神签招募（极）」「福财神签招募（特）」「福财神签招募（大）」が一覧から外れました。",
+            "「[2027元旦]福袋招募」「[2027元旦]绚烂节日招募」「[2027元旦]免费招募」「[2027元旦]高级礼物招募」が一覧から外れました。",
+            "「[镜音连]HAPPY ANNIVERSARY Memories招募」「[镜音连]HAPPY ANNIVERSARY 2026招募」「[镜音铃]HAPPY ANNIVERSARY Memories招募」「[镜音铃]HAPPY ANNIVERSARY 2026招募」が一覧から外れました。",
+            "「The Light We Found招募」「Human×Tech招募」が一覧から外れました。",
+            "「[日野森雫]HAPPY BIRTHDAY Memories招募」「[日野森雫]HAPPY BIRTHDAY 2026招募」が一覧から外れました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲は39件の情報が更新され、3件が一覧から外れました。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "青柳冬弥の「[表情]冬弥：对食物心怀感激」が追加されました。",
+            "東雲彰人の「[表情]彰人：多谢款待」が追加されました。",
+            "白石杏の「[表情]杏：非常！感谢！」が追加されました。",
+            "小豆沢こはねの「[表情]心羽：能遇见你太好了」が追加されました。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装624件が一覧から外れました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:48:57Z",
+      "headline": "새 스탬프가 추가됐고, 가챠와 3D 의상이 게임 목록에서 제외됐다.",
+      "highlights": [
+        "새 스탬프로 \"[表情]冬弥：对食物心怀感激\", \"[表情]彰人：多谢款待\", \"[表情]杏：非常！感谢！\", \"[表情]心羽：能遇见你太好了\"가 추가됐다.",
+        "가챠 목록에서 \"福财神签招募（极）\", \"[2027元旦]福袋招募\", \"[镜音连]HAPPY ANNIVERSARY 2026招募\", \"[日野森雫]HAPPY BIRTHDAY 2026招募\"가 제외됐다.",
+        "3D 의상이 게임 목록에서 제외됐다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "이벤트 1개가 수정됐다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 15종이 게임 목록에서 제외됐다.",
+            "제외된 가챠 가운데 \"福财神签招募（特）\", \"[2027元旦]绚烂节日招募\", \"[镜音铃]HAPPY ANNIVERSARY 2026招募\", \"[日野森雫]HAPPY BIRTHDAY Memories招募\"가 있다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 39개가 수정됐다.",
+            "악곡 3개가 게임 목록에서 제외됐다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "스탬프 4종이 추가됐다.",
+            "스탬프 \"[表情]冬弥：对食物心怀感激\"(아오야기 토야)가 추가됐다.",
+            "스탬프 \"[表情]彰人：多谢款待\"(시노노메 아키토)가 추가됐다.",
+            "스탬프 \"[表情]杏：非常！感谢！\"(시라이시 안)가 추가됐다.",
+            "스탬프 \"[表情]心羽：能遇见你太好了\"(아즈사와 코하네)가 추가됐다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 624종이 게임 목록에서 제외됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

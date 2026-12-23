@@ -1,0 +1,134 @@
+{
+  "server": "cn",
+  "sha": "fdc3125ff866dbd749edae0d1f438c01539cc604",
+  "data_version": "6.4.1.1",
+  "committed_at": "2026-10-08T17:02:20Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:51:11Z",
+      "headline": "国服本次更新新增4个扭蛋，包括日野森雫生日招募与缤纷月卡招募。",
+      "highlights": [
+        "「[日野森雫]HAPPY BIRTHDAY Memories招募」与「[日野森雫]HAPPY BIRTHDAY 2026招募」于12月2日开放，至12月8日。",
+        "「想望的逐星之人 招募」于11月30日开放，至12月10日。",
+        "「缤纷月卡招募」于12月1日开放，至2027年1月5日。",
+        "本次更新共有4个扭蛋新增，6个扭蛋从列表中移除。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "「[日野森雫]HAPPY BIRTHDAY Memories招募」于12月2日开放，至12月8日。",
+            "「[日野森雫]HAPPY BIRTHDAY 2026招募」于12月2日开放，至12月8日。",
+            "「想望的逐星之人 招募」于11月30日开放，至12月10日。",
+            "「缤纷月卡招募」于12月1日开放，至2027年1月5日。",
+            "以下扭蛋从列表中移除：「T恤服装特惠招募」、「[1.5周年纪念]绚烂节日招募 金色热潮」、「[桐谷遥]HAPPY BIRTHDAY Memories 招募」、「[桐谷遥]HAPPY BIRTHDAY 2026招募」、「[1.5周年纪念]绚烂节日招募 梦幻Pick」、「缤纷月卡招募」。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:51:10Z",
+      "headline": "簡中服轉蛋新增4個，包含「[日野森雫]HAPPY BIRTHDAY Memories招募」與「[日野森雫]HAPPY BIRTHDAY 2026招募」。",
+      "highlights": [
+        "「[日野森雫]HAPPY BIRTHDAY Memories招募」於12月2日開放至12月8日。",
+        "「[日野森雫]HAPPY BIRTHDAY 2026招募」於12月2日開放至12月8日。",
+        "「缤纷月卡招募」於12月1日開放至2027年1月5日。",
+        "「想望的逐星之人 招募」於11月30日開放至12月10日。",
+        "另有6個轉蛋從列表中移除。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "「[日野森雫]HAPPY BIRTHDAY Memories招募」於12月2日開放至12月8日。",
+            "「[日野森雫]HAPPY BIRTHDAY 2026招募」於12月2日開放至12月8日。",
+            "「缤纷月卡招募」於12月1日開放至2027年1月5日。",
+            "「想望的逐星之人 招募」於11月30日開放至12月10日。",
+            "6個轉蛋從列表中移除，分別為「T恤服装特惠招募」、「[1.5周年纪念]绚烂节日招募 金色热潮」、「[桐谷遥]HAPPY BIRTHDAY Memories 招募」、「[桐谷遥]HAPPY BIRTHDAY 2026招募」、「[1.5周年纪念]绚烂节日招募 梦幻Pick」與「缤纷月卡招募」。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:51:16Z",
+      "headline": "Four gachas were added and six were removed, including \"[日野森雫]HAPPY BIRTHDAY Memories招募\" and \"[日野森雫]HAPPY BIRTHDAY 2026招募\".",
+      "highlights": [
+        "\"[日野森雫]HAPPY BIRTHDAY Memories招募\" and \"[日野森雫]HAPPY BIRTHDAY 2026招募\" were added with dates December 2 to December 8.",
+        "\"缤纷月卡招募\" was added with dates December 1 to January 5, 2027.",
+        "\"想望的逐星之人 招募\" was added with dates November 30 to December 10."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "\"[日野森雫]HAPPY BIRTHDAY Memories招募\" was added with dates December 2 to December 8.",
+            "\"[日野森雫]HAPPY BIRTHDAY 2026招募\" was added with dates December 2 to December 8.",
+            "\"缤纷月卡招募\" was added with dates December 1 to January 5, 2027.",
+            "\"想望的逐星之人 招募\" was added with dates November 30 to December 10.",
+            "Removed from the listings were \"T恤服装特惠招募\", \"[1.5周年纪念]绚烂节日招募 金色热潮\", \"[桐谷遥]HAPPY BIRTHDAY Memories 招募\", \"[桐谷遥]HAPPY BIRTHDAY 2026招募\", \"[1.5周年纪念]绚烂节日招募 梦幻Pick\" and \"缤纷月卡招募\"."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:51:12Z",
+      "headline": "「[日野森雫]HAPPY BIRTHDAY Memories招募」が12月2日から12月8日まで開催。",
+      "highlights": [
+        "「[日野森雫]HAPPY BIRTHDAY Memories招募」と「[日野森雫]HAPPY BIRTHDAY 2026招募」が12月2日から12月8日まで開催。",
+        "「想望的逐星之人 招募」が11月30日から12月10日まで開催。",
+        "「缤纷月卡招募」が12月1日から2027年1月5日まで開催。",
+        "6件のガチャが一覧から削除されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「[日野森雫]HAPPY BIRTHDAY Memories招募」が12月2日から12月8日まで開催。",
+            "「[日野森雫]HAPPY BIRTHDAY 2026招募」が12月2日から12月8日まで開催。",
+            "「想望的逐星之人 招募」が11月30日から12月10日まで開催。",
+            "「缤纷月卡招募」が12月1日から2027年1月5日まで開催。",
+            "一覧から削除されたガチャは「T恤服装特惠招募」、「[1.5周年纪念]绚烂节日招募 金色热潮」、「[桐谷遥]HAPPY BIRTHDAY Memories 招募」、「[桐谷遥]HAPPY BIRTHDAY 2026招募」、「[1.5周年纪念]绚烂节日招募 梦幻Pick」、「缤纷月卡招募」です。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:51:27Z",
+      "headline": "가챠 4종이 새로 추가되고 6종이 목록에서 빠졌으며, \"[日野森雫]HAPPY BIRTHDAY 2026招募\"의 기간은 12월 2일부터 12월 8일까지다.",
+      "highlights": [
+        "\"[日野森雫]HAPPY BIRTHDAY Memories招募\"이 12월 2일부터 12월 8일까지 추가됐다.",
+        "\"[日野森雫]HAPPY BIRTHDAY 2026招募\"이 12월 2일부터 12월 8일까지 추가됐다.",
+        "\"缤纷月卡招募\"이 12월 1일부터 2027년 1월 5일까지 추가됐다.",
+        "\"想望的逐星之人 招募\"이 11월 30일부터 12월 10일까지 추가됐다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"[日野森雫]HAPPY BIRTHDAY Memories招募\"이 12월 2일부터 12월 8일까지 추가됐다.",
+            "\"[日野森雫]HAPPY BIRTHDAY 2026招募\"이 12월 2일부터 12월 8일까지 추가됐다.",
+            "\"缤纷月卡招募\"이 12월 1일부터 2027년 1월 5일까지 추가됐다.",
+            "\"想望的逐星之人 招募\"이 11월 30일부터 12월 10일까지 추가됐다.",
+            "\"T恤服装特惠招募\", \"[1.5周年纪念]绚烂节日招募 金色热潮\", \"[桐谷遥]HAPPY BIRTHDAY Memories 招募\"가 가챠 목록에서 빠졌다.",
+            "\"[桐谷遥]HAPPY BIRTHDAY 2026招募\", \"[1.5周年纪念]绚烂节日招募 梦幻Pick\", \"缤纷月卡招募\"가 가챠 목록에서 빠졌다."
+          ]
+        }
+      ]
+    }
+  }
+}

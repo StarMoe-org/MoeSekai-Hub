@@ -1,0 +1,359 @@
+{
+  "server": "jp",
+  "sha": "2f9aa34374778fef2e86085a8cc98a10eae8dc63",
+  "data_version": "7.1.0.70",
+  "committed_at": "2026-11-19T02:30:52Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:17:40Z",
+      "headline": "活动「Wonderlands×Showtime Memories」于11月20日至11月24日举办，活动剧情共20话。",
+      "highlights": [
+        "活动「Wonderlands×Showtime Memories」于11月20日至11月24日举办，活动剧情「Wonderlands×Showtime Memories」共20话。",
+        "歌曲「轩辕十四（REMIX）」于11月20日登场，由ゆうゆ创作；「拼图」于11月23日登场，由まふまふ创作。",
+        "扭蛋「Wonderlands×Showtime Memories招募」于11月20日至11月25日开放。",
+        "虚拟演唱会「Connect Live AWAKE Real Pulse DAY1」与「Connect Live AWAKE Real Pulse DAY2」于11月20日举办。",
+        "MySEKAI新增「ワンダーランズ×ショウタイムのレコードプレーヤー」等家具，并新增、调整称号。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "新增1个活动，「Wonderlands×Showtime Memories」于11月20日至11月24日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "新增1个活动剧情，「Wonderlands×Showtime Memories」共20话。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增4个扭蛋：「[Wonderlands×Showtime]★4成员必出招募」于11月20日至2027年1月9日开放；「[新手应援]Wonderlands×Showtime Memories 养成礼包招募」于11月20日至11月25日开放；「[100次限定]Wonderlands×Showtime Memories 养成应援Prize招募」于11月20日至11月25日开放；「Wonderlands×Showtime Memories招募」于11月20日至11月25日开放。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "新增2首歌曲：「轩辕十四（REMIX）」于11月20日登场，由ゆうゆ创作；「拼图」于11月23日登场，由まふまふ创作。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "新增2场虚拟演唱会：「Connect Live AWAKE Real Pulse DAY1」于11月20日至11月28日举办；「Connect Live AWAKE Real Pulse DAY2」于11月20日至12月1日举办。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增15件MySEKAI家具，调整4件；新增的家具包括「ワンダーランズ×ショウタイムのレコードプレーヤー」「Leo/needのレコードプレーヤー」「みんなの教室の掃除ロッカー」「みんなの教室の黒板」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增34个称号，调整5个。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:17:45Z",
+      "headline": "活動「ワンダーランズ×ショウタイム Memories」舉辦，多項轉蛋開放，並有樂曲登場及虛擬演唱會舉辦。",
+      "highlights": [
+        "活動「ワンダーランズ×ショウタイム Memories」於11月20日至11月24日舉辦，活動劇情共20話。",
+        "轉蛋「ワンダーランズ×ショウタイム Memoriesガチャ」於11月20日至11月25日開放。",
+        "樂曲「ジグソーパズル」由まふまふ創作，於11月23日登場。",
+        "虛擬演唱會「コネクトライブ AWAKE Real Pulse DAY1」與「コネクトライブ AWAKE Real Pulse DAY2」舉辦。",
+        "MySEKAI新增「ワンダーランズ×ショウタイムのレコードプレーヤー」，稱號亦有新增與調整。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "新增1項活動：「ワンダーランズ×ショウタイム Memories」於11月20日至11月24日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "新增1項活動劇情：「ワンダーランズ×ショウタイム Memories」，共20話。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "新增4項轉蛋。",
+            "「[ワンダーランズ×ショウタイム]★4メンバー確定ガチャ」於11月20日至2027年1月9日開放。",
+            "「[初心者応援]ワンダーランズ×ショウタイム Memories グローアップギフトガチャ」於11月20日至11月25日開放。",
+            "「[100回限定]ワンダーランズ×ショウタイム Memories 育成応援プライズガチャ」於11月20日至11月25日開放。",
+            "「ワンダーランズ×ショウタイム Memoriesガチャ」於11月20日至11月25日開放。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "新增2首樂曲。",
+            "「ジグソーパズル」由まふまふ創作，於11月23日登場。",
+            "「レグルス（REMIX）」由ゆうゆ創作，於11月20日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "新增2場虛擬演唱會。",
+            "「コネクトライブ AWAKE Real Pulse DAY2」於11月20日至12月1日舉辦。",
+            "「コネクトライブ AWAKE Real Pulse DAY1」於11月20日至11月28日舉辦。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增15項家具，並調整4項。",
+            "新增的家具例如「ワンダーランズ×ショウタイムのレコードプレーヤー」、「Leo/needのレコードプレーヤー」、「みんなの教室の掃除ロッカー」與「みんなの教室の黒板」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增34項稱號，並調整5項。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:59:39Z",
+      "headline": "The JP server added the \"ワンダーランズ×ショウタイム Memories\" event, its story, and four related gachas.",
+      "highlights": [
+        "The \"ワンダーランズ×ショウタイム Memories\" event was added for November 20 to November 24, with a 20-episode event story.",
+        "Four gachas were added, including \"ワンダーランズ×ショウタイム Memoriesガチャ\" for November 20 to November 25.",
+        "Two songs were added: \"ジグソーパズル\" on November 23 and \"レグルス（REMIX）\" on November 20.",
+        "Two Virtual Lives were added, including \"コネクトライブ AWAKE Real Pulse DAY2\" for November 20 to December 1.",
+        "MySEKAI Fixtures gained 15 additions and 4 modifications, including \"ワンダーランズ×ショウタイムのレコードプレーヤー\"."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "One event was added: \"ワンダーランズ×ショウタイム Memories\", from November 20 to November 24."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "One event story was added: \"ワンダーランズ×ショウタイム Memories\", with 20 episodes."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Four gachas were added.",
+            "The \"[ワンダーランズ×ショウタイム]★4メンバー確定ガチャ\" was added for November 20 to January 9, 2027.",
+            "The \"[初心者応援]ワンダーランズ×ショウタイム Memories グローアップギフトガチャ\" was added for November 20 to November 25.",
+            "The \"[100回限定]ワンダーランズ×ショウタイム Memories 育成応援プライズガチャ\" was added for November 20 to November 25.",
+            "The \"ワンダーランズ×ショウタイム Memoriesガチャ\" was added for November 20 to November 25."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "Two songs were added.",
+            "The song \"ジグソーパズル\" was added on November 23, with songwriter まふまふ.",
+            "The song \"レグルス（REMIX）\" was added on November 20, with songwriter ゆうゆ."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "Two Virtual Lives were added.",
+            "The \"コネクトライブ AWAKE Real Pulse DAY2\" was added for November 20 to December 1.",
+            "The \"コネクトライブ AWAKE Real Pulse DAY1\" was added for November 20 to November 28."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "15 MySEKAI Fixtures were added and 4 were modified.",
+            "The added fixtures included \"ワンダーランズ×ショウタイムのレコードプレーヤー\", \"Leo/needのレコードプレーヤー\", \"みんなの教室の掃除ロッカー\" and \"みんなの教室の黒板\"."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "34 honors were added and 5 were modified."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:59:37Z",
+      "headline": "イベント「ワンダーランズ×ショウタイム Memories」と全20話のイベントストーリー、ガチャ4種類が追加されました。",
+      "highlights": [
+        "イベント「ワンダーランズ×ショウタイム Memories」が11月20日から11月24日まで開催。",
+        "イベントストーリー「ワンダーランズ×ショウタイム Memories」全20話が追加。",
+        "ガチャが4種類追加され、11月20日から順次開催。",
+        "楽曲「ジグソーパズル」と「レグルス（REMIX）」が追加。",
+        "バーチャルライブ「コネクトライブ AWAKE Real Pulse DAY1」「コネクトライブ AWAKE Real Pulse DAY2」が追加。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "「ワンダーランズ×ショウタイム Memories」が11月20日から11月24日まで開催されます。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "「ワンダーランズ×ショウタイム Memories」が全20話で追加されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「[ワンダーランズ×ショウタイム]★4メンバー確定ガチャ」が追加され、11月20日から2027年1月9日まで開催されます。",
+            "「[初心者応援]ワンダーランズ×ショウタイム Memories グローアップギフトガチャ」が追加され、11月20日から11月25日まで開催されます。",
+            "「[100回限定]ワンダーランズ×ショウタイム Memories 育成応援プライズガチャ」が追加され、11月20日から11月25日まで開催されます。",
+            "「ワンダーランズ×ショウタイム Memoriesガチャ」が追加され、11月20日から11月25日まで開催されます。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "「ジグソーパズル」が追加されました。制作はまふまふ、11月23日からです。",
+            "「レグルス（REMIX）」が追加されました。制作はゆうゆ、11月20日からです。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "「コネクトライブ AWAKE Real Pulse DAY2」が追加され、11月20日から12月1日まで開催されます。",
+            "「コネクトライブ AWAKE Real Pulse DAY1」が追加され、11月20日から11月28日まで開催されます。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "家具が15点追加され、4点が変更されました。",
+            "追加された家具には「ワンダーランズ×ショウタイムのレコードプレーヤー」「Leo/needのレコードプレーヤー」「みんなの教室の掃除ロッカー」「みんなの教室の黒板」があります。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が34点追加され、5点が変更されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:59:47Z",
+      "headline": "이벤트 \"ワンダーランズ×ショウタイム Memories\"가 추가되고, 같은 이름의 가챠와 이벤트 스토리, 신곡까지 함께 업데이트됐습니다.",
+      "highlights": [
+        "이벤트 \"ワンダーランズ×ショウタイム Memories\"가 11월 20일부터 11월 24일까지 진행됩니다.",
+        "이벤트 스토리 \"ワンダーランズ×ショウタイム Memories\"가 20화로 추가됐습니다.",
+        "가챠 \"ワンダーランズ×ショウタイム Memoriesガチャ\"가 11월 20일부터 11월 25일까지 열립니다.",
+        "악곡 \"ジグソーパズル\"과 \"レグルス（REMIX）\"가 추가됐습니다.",
+        "버추얼 라이브 \"コネクトライブ AWAKE Real Pulse DAY1\"과 \"コネクトライブ AWAKE Real Pulse DAY2\"가 추가됐습니다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "\"ワンダーランズ×ショウタイム Memories\"가 11월 20일부터 11월 24일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "\"ワンダーランズ×ショウタイム Memories\" 스토리가 20화로 추가됐습니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"ワンダーランズ×ショウタイム Memoriesガチャ\"가 11월 20일부터 11월 25일까지 열립니다.",
+            "\"[100回限定]ワンダーランズ×ショウタイム Memories 育成応援プライズガチャ\"가 11월 20일부터 11월 25일까지 열립니다.",
+            "\"[初心者応援]ワンダーランズ×ショウタイム Memories グローアップギフトガチャ\"가 11월 20일부터 11월 25일까지 열립니다.",
+            "\"[ワンダーランズ×ショウタイム]★4メンバー確定ガチャ\"가 11월 20일부터 2027년 1월 9일까지 열립니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "\"レグルス（REMIX）\"가 11월 20일에 추가됐고, 작곡은 ゆうゆ입니다.",
+            "\"ジグソーパズル\"가 11월 23일에 추가됐고, 작곡은 まふまふ입니다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "\"コネクトライブ AWAKE Real Pulse DAY1\"이 11월 20일부터 11월 28일까지 진행됩니다.",
+            "\"コネクトライブ AWAKE Real Pulse DAY2\"가 11월 20일부터 12월 1일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 15종이 새로 추가되고 4종이 수정됐습니다.",
+            "\"ワンダーランズ×ショウタイムのレコードプレーヤー\"와 \"Leo/needのレコードプレーヤー\"가 추가됐습니다.",
+            "\"みんなの教室の掃除ロッカー\"와 \"みんなの教室の黒板\"가 추가됐습니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 34종이 새로 추가되고 5종이 수정됐습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

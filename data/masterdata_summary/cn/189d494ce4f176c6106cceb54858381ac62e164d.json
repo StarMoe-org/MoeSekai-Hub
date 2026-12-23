@@ -1,0 +1,295 @@
+{
+  "server": "cn",
+  "sha": "189d494ce4f176c6106cceb54858381ac62e164d",
+  "data_version": "6.4.1.2",
+  "committed_at": "2026-10-13T08:46:21Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:23:31Z",
+      "headline": "本次更新新增2个扭蛋与3首歌曲，另有4款贴纸登场。",
+      "highlights": [
+        "「Human×Tech招募」于12月10日至12月21日开放。",
+        "「[复刻]Play with dogs招募」于12月12日至12月21日开放。",
+        "「バイオレンストリガー」「ラヴィ」「アルカリレットウセイ」3首歌曲登场。",
+        "新增4款贴纸。",
+        "6件3D服装与1项虚拟演唱会内容有调整。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "「Human×Tech招募」于12月10日至12月21日开放。",
+            "「[复刻]Play with dogs招募」于12月12日至12月21日开放。",
+            "本次共下架13个扭蛋。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "「バイオレンストリガー」由八王子P创作，于10月25日登场。",
+            "「ラヴィ」由すりぃ创作，于10月26日登场。",
+            "「アルカリレットウセイ」由かいりきベア创作，于10月27日登场。",
+            "本次共新增3首歌曲。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "虚拟演唱会有1项内容调整。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "新增4款贴纸。",
+            "「[表情]雫：给你献上鲜花」，角色为日野森雫。",
+            "「[表情]爱莉：喜报送达！」，角色为桃井爱莉。",
+            "「[表情]遥：予你满心祝愿」，角色为桐谷遥。",
+            "「[表情]实乃理：恭喜你获得幸福！」，角色为花里实乃理。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "3D服装共有6件调整。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:51:00Z",
+      "headline": "簡中服新增2項轉蛋與3首樂曲，並推出4款新貼圖。",
+      "highlights": [
+        "新增「Human×Tech招募」，於12月10日至12月21日開放。",
+        "新增「[复刻]Play with dogs招募」，於12月12日至12月21日開放。",
+        "3首樂曲登場，包含「ラヴィ」與「アルカリレットウセイ」。",
+        "新增4款角色貼圖，另有13項轉蛋從列表中移除。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "轉蛋共新增2項：「Human×Tech招募」於12月10日至12月21日開放，「[复刻]Play with dogs招募」於12月12日至12月21日開放。",
+            "共13項轉蛋從列表中移除，包含「EYES ON ME招募」、「[复刻]Grace Marriage招募」與「[1.5周年纪念]阶梯招募」。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲「バイオレンストリガー」由八王子P創作，於10月25日登場。",
+            "樂曲「ラヴィ」由すりぃ創作，於10月26日登場。",
+            "樂曲「アルカリレットウセイ」由かいりきベア創作，於10月27日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "有1項虛擬演唱會相關內容調整。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "新增貼圖「[表情]实乃理：恭喜你获得幸福！」，角色為花里實乃理。",
+            "新增貼圖「[表情]遥：予你满心祝愿」，角色為桐谷遙。",
+            "新增貼圖「[表情]爱莉：喜报送达！」，角色為桃井愛莉。",
+            "新增貼圖「[表情]雫：给你献上鲜花」，角色為日野森雫。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "有6件3D服裝內容調整。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:06:32Z",
+      "headline": "The update added two gachas, three songs and four stamps.",
+      "highlights": [
+        "Two gachas were added: \"[复刻]Play with dogs招募\" and \"Human×Tech招募\".",
+        "Three songs were added: \"アルカリレットウセイ\", \"ラヴィ\" and \"バイオレンストリガー\".",
+        "Four stamps were added for Shizuku Hinomori, Airi Momoi, Haruka Kiritani and Minori Hanasato.",
+        "One Virtual Live and six 3D costumes were modified."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "2 gachas were added: \"[复刻]Play with dogs招募\" runs December 12 to December 21, and \"Human×Tech招募\" runs December 10 to December 21.",
+            "13 gachas were removed."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "\"アルカリレットウセイ\" was added on October 27, written by かいりきベア.",
+            "\"ラヴィ\" was added on October 26, written by すりぃ.",
+            "\"バイオレンストリガー\" was added on October 25, written by 八王子P."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "1 Virtual Live was modified."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "\"[表情]雫：给你献上鲜花\" was added for Shizuku Hinomori.",
+            "\"[表情]爱莉：喜报送达！\" was added for Airi Momoi.",
+            "\"[表情]遥：予你满心祝愿\" was added for Haruka Kiritani.",
+            "\"[表情]实乃理：恭喜你获得幸福！\" was added for Minori Hanasato."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "6 3D costumes were modified."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:45:27Z",
+      "headline": "新たなガチャと楽曲、スタンプが追加されました。",
+      "highlights": [
+        "「Human×Tech招募」が12月10日から12月21日まで、「[复刻]Play with dogs招募」が12月12日から12月21日まで開催。",
+        "楽曲「バイオレンストリガー」、「ラヴィ」、「アルカリレットウセイ」が追加されました。",
+        "スタンプ「[表情]雫：给你献上鲜花」、「[表情]爱莉：喜报送达！」、「[表情]遥：予你满心祝愿」、「[表情]实乃理：恭喜你获得幸福！」が追加されました。",
+        "3D衣装とバーチャルライブが変更されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャは2件が追加され、13件が削除されました。",
+            "「Human×Tech招募」が追加され、12月10日から12月21日まで開催。",
+            "「[复刻]Play with dogs招募」が追加され、12月12日から12月21日まで開催。",
+            "「EYES ON ME招募」と「[复刻]Grace Marriage招募」が削除されました。",
+            "「[1.5周年纪念]阶梯招募」と「[1.5周年纪念]纪念自选招募」が削除されました。",
+            "「[1.5周年纪念][25点，Nightcord见。]高级礼物招募」と「[1.5周年纪念][Wonderlands×Showtime]高级礼物招募」が削除されました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲が3曲追加されました。",
+            "「バイオレンストリガー」(制作：八王子P)が10月25日に追加されました。",
+            "「ラヴィ」(制作：すりぃ)が10月26日に追加されました。",
+            "「アルカリレットウセイ」(制作：かいりきベア)が10月27日に追加されました。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "バーチャルライブ1件が変更されました。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "スタンプが4種追加されました。",
+            "「[表情]雫：给你献上鲜花」(日野森雫)が追加されました。",
+            "「[表情]爱莉：喜报送达！」(桃井愛莉)が追加されました。",
+            "「[表情]遥：予你满心祝愿」(桐谷遥)が追加されました。",
+            "「[表情]实乃理：恭喜你获得幸福！」(花里みのり)が追加されました。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装6件が変更されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:06:43Z",
+      "headline": "\"Human×Tech招募\"와 \"[复刻]Play with dogs招募\"가 추가되고 새 악곡과 스탬프도 함께 업데이트됐다.",
+      "highlights": [
+        "가챠 \"Human×Tech招募\"와 \"[复刻]Play with dogs招募\"가 추가됐다.",
+        "악곡 \"アルカリレットウセイ\", \"ラヴィ\", \"バイオレンストリガー\"가 추가됐다.",
+        "스탬프 \"[表情]雫：给你献上鲜花\", \"[表情]爱莉：喜报送达！\", \"[表情]遥：予你满心祝愿\", \"[表情]实乃理：恭喜你获得幸福！\"가 추가됐다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 2개가 추가되고 13개가 제거됐다.",
+            "\"Human×Tech招募\"가 추가됐다. 기간은 12월 10일부터 12월 21일까지다.",
+            "\"[复刻]Play with dogs招募\"가 추가됐다. 기간은 12월 12일부터 12월 21일까지다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 3곡이 추가됐다.",
+            "\"アルカリレットウセイ\"가 추가됐다. 작곡은 かいりきベア, 시작일은 10월 27일이다.",
+            "\"ラヴィ\"가 추가됐다. 작곡은 すりぃ, 시작일은 10월 26일이다.",
+            "\"バイオレンストリガー\"가 추가됐다. 작곡은 八王子P, 시작일은 10월 25일이다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "버추얼 라이브 1개가 변경됐다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "스탬프 4개가 추가됐다.",
+            "\"[表情]雫：给你献上鲜花\"가 추가됐다. 캐릭터는 히노모리 시즈쿠다.",
+            "\"[表情]爱莉：喜报送达！\"가 추가됐다. 캐릭터는 모모이 아이리다.",
+            "\"[表情]遥：予你满心祝愿\"가 추가됐다. 캐릭터는 키리타니 하루카다.",
+            "\"[表情]实乃理：恭喜你获得幸福！\"가 추가됐다. 캐릭터는 하나사토 미노리다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 6개가 변경됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

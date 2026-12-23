@@ -1,0 +1,219 @@
+{
+  "server": "cn",
+  "sha": "58584da50991a2c8ceb1eb88c968a4fc37232d72",
+  "data_version": "6.4.1.12",
+  "committed_at": "2026-12-07T10:00:24Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:48:04Z",
+      "headline": "本次更新新增6个扭蛋和3首歌曲，另有5个扭蛋已从招募列表中移除。",
+      "highlights": [
+        "新增「[巡音流歌]HAPPY ANNIVERSARY 2027招募」与「[巡音流歌]HAPPY ANNIVERSARY Memories招募」，均于2027年1月26日开放。",
+        "歌曲「初音ミクの消失−劇場版−」由cosMo@暴走P创作，于12月22日登场。",
+        "歌曲「幽玄ノ乱」由世阿弥创作，于12月23日登场。",
+        "新增「缤纷月卡招募」，于2027年2月2日开放。",
+        "5个扭蛋已从招募列表中移除。"
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "2个活动剧情有调整。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增「[巡音流歌]HAPPY ANNIVERSARY 2027招募」与「[巡音流歌]HAPPY ANNIVERSARY Memories招募」，均于2027年1月26日开放，至2027年2月1日。",
+            "新增「欢乐礼物包招募」，于2027年1月26日开放，至2027年2月4日。",
+            "新增「A sweet afternoon招募」，于2027年1月31日开放，至2027年2月10日。",
+            "新增「缤纷月卡招募」，于2027年2月2日开放，至2027年3月2日。",
+            "新增「[复刻]在「SEKAI」Hello♡美妙的邂逅 招募」，于2027年2月5日开放，至2027年2月19日。",
+            "另有1个扭蛋有调整；「[侦探]服装特惠招募」「Good to go！招募」「缤纷月卡招募」「[邀请朋友]★4成员必出招募」「[复刻]奏响心愿的行进乐队巡游招募」已从招募列表中移除。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "新增「さいたま2000」，由LindaAI-CUE(BNSI)创作，于12月21日登场。",
+            "新增「初音ミクの消失−劇場版−」，由cosMo@暴走P创作，于12月22日登场。",
+            "新增「幽玄ノ乱」，由世阿弥创作，于12月23日登场。",
+            "10首歌曲有调整。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:48:02Z",
+      "headline": "新增3首樂曲與6個轉蛋，「初音ミクの消失−劇場版−」等新曲於12月登場。",
+      "highlights": [
+        "新增樂曲「初音ミクの消失−劇場版−」、「幽玄ノ乱」與「さいたま2000」。",
+        "新增6個轉蛋，包含「[巡音流歌]HAPPY ANNIVERSARY 2027招募」與「[巡音流歌]HAPPY ANNIVERSARY Memories招募」。",
+        "「[复刻]在「SEKAI」Hello♡美妙的邂逅 招募」於2027年2月5日開放。",
+        "5個轉蛋已從列表中移除。"
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "活動劇情有2項內容更新。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "新增6個轉蛋：「[巡音流歌]HAPPY ANNIVERSARY 2027招募」與「[巡音流歌]HAPPY ANNIVERSARY Memories招募」於2027年1月26日開放，至2027年2月1日結束。",
+            "「欢乐礼物包招募」於2027年1月26日開放，至2027年2月4日結束。",
+            "「A sweet afternoon招募」於2027年1月31日開放，至2027年2月10日結束。",
+            "「缤纷月卡招募」於2027年2月2日開放，至2027年3月2日結束。",
+            "「[复刻]在「SEKAI」Hello♡美妙的邂逅 招募」於2027年2月5日開放，至2027年2月19日結束。",
+            "5個轉蛋已從列表中移除，包括「[侦探]服装特惠招募」、「Good to go！招募」、「缤纷月卡招募」、「[邀请朋友]★4成员必出招募」與「[复刻]奏响心愿的行进乐队巡游招募」。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "新增「さいたま2000」，由LindaAI-CUE(BNSI)創作，於12月21日登場。",
+            "新增「初音ミクの消失−劇場版−」，由cosMo@暴走P創作，於12月22日登場。",
+            "新增「幽玄ノ乱」，由世阿弥創作，於12月23日登場。",
+            "另有10首樂曲內容更新。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:47:59Z",
+      "headline": "Six new gachas and three new songs were added to the CN server.",
+      "highlights": [
+        "Three songs were added: \"初音ミクの消失−劇場版−\", \"幽玄ノ乱\" and \"さいたま2000\".",
+        "Two gachas for 巡音流歌 arrived: \"[巡音流歌]HAPPY ANNIVERSARY Memories招募\" and \"[巡音流歌]HAPPY ANNIVERSARY 2027招募\", both running from January 26, 2027 to February 1, 2027.",
+        "A returning gacha, \"[复刻]在「SEKAI」Hello♡美妙的邂逅 招募\", runs from February 5, 2027 to February 19, 2027.",
+        "Two event stories were updated."
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "Two event stories were updated."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Six gachas were added. Alongside the two 巡音流歌 anniversary gachas, they include \"A sweet afternoon招募\", running from January 31, 2027 to February 10, 2027, and \"[复刻]在「SEKAI」Hello♡美妙的邂逅 招募\", running from February 5, 2027 to February 19, 2027.",
+            "\"缤纷月卡招募\" runs from February 2, 2027 to March 2, 2027, and \"欢乐礼物包招募\" runs from January 26, 2027 to February 4, 2027.",
+            "One gacha was modified."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "Three songs were added: \"さいたま2000\", written by LindaAI-CUE(BNSI), starting December 21; \"初音ミクの消失−劇場版−\", written by cosMo@暴走P, starting December 22; and \"幽玄ノ乱\", written by 世阿弥, starting December 23.",
+            "Ten songs were modified."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:48:20Z",
+      "headline": "楽曲3曲とガチャ6件が追加されました。",
+      "highlights": [
+        "楽曲「さいたま2000」「初音ミクの消失−劇場版−」「幽玄ノ乱」が追加されました。",
+        "「[巡音流歌]HAPPY ANNIVERSARY 2027招募」と「[巡音流歌]HAPPY ANNIVERSARY Memories招募」が2027年1月26日から2027年2月1日まで開催されます。",
+        "「缤纷月卡招募」が2027年2月2日から2027年3月2日まで開催されます。",
+        "イベントストーリー2件と楽曲10曲が変更されました。"
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "イベントストーリー2件が変更されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「[巡音流歌]HAPPY ANNIVERSARY 2027招募」が2027年1月26日から2027年2月1日まで開催されます。",
+            "「[巡音流歌]HAPPY ANNIVERSARY Memories招募」が2027年1月26日から2027年2月1日まで開催されます。",
+            "「欢乐礼物包招募」が2027年1月26日から2027年2月4日まで開催されます。",
+            "「A sweet afternoon招募」が2027年1月31日から2027年2月10日まで開催されます。",
+            "「缤纷月卡招募」が2027年2月2日から2027年3月2日まで、「[复刻]在「SEKAI」Hello♡美妙的邂逅 招募」が2027年2月5日から2027年2月19日まで開催されます。",
+            "1件が変更され、「[侦探]服装特惠招募」「Good to go！招募」「缤纷月卡招募」「[邀请朋友]★4成员必出招募」「[复刻]奏响心愿的行进乐队巡游招募」の5件が一覧から外れました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "「さいたま2000」（制作: LindaAI-CUE(BNSI)）が12月21日から追加されました。",
+            "「初音ミクの消失−劇場版−」（制作: cosMo@暴走P）が12月22日から追加されました。",
+            "「幽玄ノ乱」（制作: 世阿弥）が12月23日から追加されました。",
+            "楽曲10曲が変更されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:48:10Z",
+      "headline": "신곡 \"初音ミクの消失−劇場版−\", \"幽玄ノ乱\", \"さいたま2000\"이 추가되고 새 가챠 6종이 열렸습니다.",
+      "highlights": [
+        "\"初音ミクの消失−劇場版−\", \"幽玄ノ乱\", \"さいたま2000\" 세 곡이 악곡에 추가됐습니다.",
+        "\"[巡音流歌]HAPPY ANNIVERSARY 2027招募\"와 \"[巡音流歌]HAPPY ANNIVERSARY Memories招募\"가 추가돼 2027년 1월 26일부터 2월 1일까지 열립니다.",
+        "\"[复刻]在「SEKAI」Hello♡美妙的邂逅 招募\"가 2027년 2월 5일부터 2월 19일까지 열립니다.",
+        "이벤트 스토리 2개가 변경됐습니다."
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "이벤트 스토리 2개가 변경됐습니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 6종이 추가되고 1종이 변경됐으며 5종이 목록에서 빠졌습니다.",
+            "\"[巡音流歌]HAPPY ANNIVERSARY 2027招募\"와 \"[巡音流歌]HAPPY ANNIVERSARY Memories招募\"가 추가됐으며 기간은 2027년 1월 26일부터 2월 1일까지입니다.",
+            "\"欢乐礼物包招募\"가 추가됐으며 기간은 2027년 1월 26일부터 2월 4일까지입니다.",
+            "\"A sweet afternoon招募\"가 추가됐으며 기간은 2027년 1월 31일부터 2월 10일까지입니다.",
+            "\"缤纷月卡招募\"가 추가됐으며 기간은 2027년 2월 2일부터 3월 2일까지입니다.",
+            "\"[复刻]在「SEKAI」Hello♡美妙的邂逅 招募\"가 추가됐으며 기간은 2027년 2월 5일부터 2월 19일까지입니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 3곡이 추가되고 10곡이 변경됐습니다.",
+            "\"初音ミクの消失−劇場版−\"이 추가됐으며 작곡은 cosMo@暴走P, 시작일은 12월 22일입니다.",
+            "\"幽玄ノ乱\"이 추가됐으며 작곡은 世阿弥, 시작일은 12월 23일입니다.",
+            "\"さいたま2000\"이 추가됐으며 작곡은 LindaAI-CUE(BNSI), 시작일은 12월 21일입니다."
+          ]
+        }
+      ]
+    }
+  }
+}

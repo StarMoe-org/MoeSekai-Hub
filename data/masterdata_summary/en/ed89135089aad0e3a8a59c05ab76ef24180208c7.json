@@ -1,0 +1,497 @@
+{
+  "server": "en",
+  "sha": "ed89135089aad0e3a8a59c05ab76ef24180208c7",
+  "data_version": "6.1.1.0",
+  "committed_at": "2026-11-09T07:15:40Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:19:44Z",
+      "headline": "本次更新新增2场活动、12张卡牌与2首歌曲，活动「Triumphant Protagonista」于11月10日举办。",
+      "highlights": [
+        "新增2场活动，其中「Triumphant Protagonista」于11月10日至11月17日举办，并配有8话活动剧情。",
+        "新增12张卡牌，包括日野森雫的生日卡「Happy Birthday! 2026」，于12月2日登场。",
+        "新增9个扭蛋，「Get My Bright Wings Gacha」于11月10日至11月20日开放。",
+        "新增2首歌曲：「Golden clock」由TakoyakiKZY创作，于11月12日登场；「Go forth」由SekikomiGohan创作，于11月17日登场。",
+        "虚拟演唱会「Triumphant Protagonista After Show」于11月10日至11月20日举办，另有1575件3D服装新增。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "共新增2场活动。",
+            "「Triumphant Protagonista」于11月10日至11月17日举办。",
+            "「2nd Cheerful Carnival Event Test Event」于11月18日至11月19日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "新增1段活动剧情「Triumphant Protagonista」，共8话。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "共新增9个扭蛋。",
+            "「Shizuku Hinomori Happy Birthday Memories Gacha」与「Shizuku Hinomori Happy Birthday 2026 Gacha」于12月2日至12月8日开放。",
+            "「Longing Star Chasers Gacha」于11月30日至12月10日开放。",
+            "「Get My Bright Wings Gacha」于11月10日至11月20日开放。",
+            "「Your Pick Gacha」于11月17日至11月26日开放，「Good to Go! Gacha」于11月20日至11月30日开放。",
+            "「3★ or Higher Guaranteed Ticket Gacha」于11月10日开放，「[It's Back] Eternal Bout Gacha」于11月14日至11月23日开放，「COLORFUL+ Gacha」于12月7日开放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "共新增12张卡牌。",
+            "生日卡「Happy Birthday! 2026」（日野森雫，生日）于12月2日登场。",
+            "于11月30日登场的★4卡牌：「Walking An Oblivious Troublemaker」（望月穗波）、「Words We Weave For You」（星乃一歌）、「Truth Lost To The Wind」（天马咲希）。",
+            "于11月20日登场的★4卡牌：「Calling For Advice」（白石杏）、「Diligent Preparation」（小豆泽心羽）、「Wielding My Arsenal」（东云彰人）。",
+            "于11月10日登场的★4卡牌：「A Little Guardian」（镜音铃）、「Happy Happy Hostess」（凤笑梦）、「The Flower Blooms」（草薙宁宁）。",
+            "于11月10日登场的★3卡牌「To Help A Friend」（天马司）与★2卡牌「A Flood Of Ideas」（神代类）。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "新增2首歌曲，另有7首歌曲有调整。",
+            "「Golden clock」由TakoyakiKZY创作，于11月12日登场。",
+            "「Go forth」由SekikomiGohan创作，于11月17日登场。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "「Triumphant Protagonista After Show」于11月10日至11月20日举办。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "新增1张贴纸「[Stamp] Nene: I have to step up!」（草薙宁宁）。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增1575件3D服装，例如「Gallant Garb」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "MySEKAI家具方面有1项调整。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增33个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:19:47Z",
+      "headline": "活動「Triumphant Protagonista」與12張新卡片登場，9個轉蛋同步開放。",
+      "highlights": [
+        "活動「Triumphant Protagonista」於11月10日至11月17日舉辦，並新增8話活動劇情。",
+        "12張卡片登場，其中日野森雫的生日卡「Happy Birthday! 2026」於12月2日登場。",
+        "9個轉蛋開放，包含「Shizuku Hinomori Happy Birthday 2026 Gacha」與「Longing Star Chasers Gacha」。",
+        "樂曲「Golden clock」與「Go forth」登場。",
+        "3D 服裝新增1575件，稱號新增33個。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "共新增2個活動。",
+            "活動「Triumphant Protagonista」於11月10日至11月17日舉辦。",
+            "活動「2nd Cheerful Carnival Event Test Event」於11月18日至11月19日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "活動劇情「Triumphant Protagonista」新增，共8話。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "共新增9個轉蛋。",
+            "「Get My Bright Wings Gacha」與「3★ or Higher Guaranteed Ticket Gacha」於11月10日開放。",
+            "「[It's Back] Eternal Bout Gacha」於11月14日至11月23日開放，「Your Pick Gacha」於11月17日至11月26日開放。",
+            "「Good to Go! Gacha」於11月20日至11月30日開放，「Longing Star Chasers Gacha」於11月30日至12月10日開放，「COLORFUL+ Gacha」於12月7日開放。",
+            "「Shizuku Hinomori Happy Birthday Memories Gacha」與「Shizuku Hinomori Happy Birthday 2026 Gacha」於12月2日至12月8日開放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "共新增12張卡片。",
+            "11月10日登場：「The Flower Blooms」（草薙寧寧，★4）、「Happy Happy Hostess」（鳳笑夢，★4）、「A Little Guardian」（鏡音鈴，★4）、「To Help A Friend」（天馬司，★3）、「A Flood Of Ideas」（神代類，★2）。",
+            "11月20日登場：「Calling For Advice」（白石杏，★4）、「Diligent Preparation」（小豆澤心羽，★4）、「Wielding My Arsenal」（東雲彰人，★4）。",
+            "11月30日登場：「Walking An Oblivious Troublemaker」（望月穗波，★4）、「Words We Weave For You」（星乃一歌，★4）、「Truth Lost To The Wind」（天馬咲希，★4）。",
+            "生日卡「Happy Birthday! 2026」（日野森雫，生日）於12月2日登場。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "共新增2首樂曲，另有7首樂曲調整。",
+            "「Golden clock」由TakoyakiKZY創作，於11月12日登場。",
+            "「Go forth」由SekikomiGohan創作，於11月17日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "虛擬演唱會「Triumphant Protagonista After Show」於11月10日至11月20日舉辦。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "貼圖「[Stamp] Nene: I have to step up!」（草薙寧寧）新增。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "3D 服裝新增1575件，包含「Gallant Garb」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "MySEKAI 家具共1項調整。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "稱號新增33個。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:20:01Z",
+      "headline": "The update added \"Triumphant Protagonista\" and its event story, along with new cards, gachas and songs.",
+      "highlights": [
+        "\"Triumphant Protagonista\" was added as an event from November 10 to November 17, with its event story and \"Triumphant Protagonista After Show\" virtual live.",
+        "\"2nd Cheerful Carnival Event Test Event\" was added for November 18 to November 19.",
+        "New cards include \"Happy Birthday! 2026\" for Shizuku Hinomori and ★4 cards for Honami Mochizuki, Ichika Hoshino and Saki Tenma.",
+        "New gachas include \"Shizuku Hinomori Happy Birthday 2026 Gacha\" and \"Longing Star Chasers Gacha\".",
+        "The songs \"Golden clock\" and \"Go forth\" were added."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "Two events were added: \"2nd Cheerful Carnival Event Test Event\" from November 18 to November 19, and \"Triumphant Protagonista\" from November 10 to November 17."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "One event story was added: \"Triumphant Protagonista\", with 8 episodes."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Nine gachas were added, including \"3★ or Higher Guaranteed Ticket Gacha\" starting November 10.",
+            "\"Shizuku Hinomori Happy Birthday Memories Gacha\" and \"Shizuku Hinomori Happy Birthday 2026 Gacha\" were added for December 2 to December 8.",
+            "\"COLORFUL+ Gacha\" was added starting December 7.",
+            "\"Longing Star Chasers Gacha\" was added from November 30 to December 10, and \"Your Pick Gacha\" from November 17 to November 26.",
+            "\"Good to Go! Gacha\" was added from November 20 to November 30, and \"[It's Back] Eternal Bout Gacha\" from November 14 to November 23.",
+            "\"Get My Bright Wings Gacha\" was added from November 10 to November 20."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "Twelve cards were added, including \"Happy Birthday! 2026\" for Shizuku Hinomori as a Birthday card starting December 2.",
+            "\"Walking An Oblivious Troublemaker\" for Honami Mochizuki, \"Words We Weave For You\" for Ichika Hoshino and \"Truth Lost To The Wind\" for Saki Tenma were added as ★4 cards starting November 30.",
+            "\"Calling For Advice\" for An Shiraishi, \"Diligent Preparation\" for Kohane Azusawa and \"Wielding My Arsenal\" for Akito Shinonome were added as ★4 cards starting November 20.",
+            "\"A Flood Of Ideas\" for Rui Kamishiro was added as a ★2 card starting November 10, and \"To Help A Friend\" for Tsukasa Tenma as a ★3 card starting November 10.",
+            "\"A Little Guardian\" for Kagamine Rin, \"Happy Happy Hostess\" for Emu Otori and \"The Flower Blooms\" for Nene Kusanagi were added as ★4 cards starting November 10."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "Two songs were added: \"Golden clock\", written by TakoyakiKZY, starting November 12, and \"Go forth\", written by SekikomiGohan, starting November 17.",
+            "Seven songs were modified."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "One virtual live was added: \"Triumphant Protagonista After Show\" from November 10 to November 20."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "One stamp was added: \"[Stamp] Nene: I have to step up!\" for Nene Kusanagi."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "1,575 3D costumes were added, including \"Gallant Garb\"."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "One MySEKAI fixture was modified."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "33 honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:19:47Z",
+      "headline": "「Triumphant Protagonista」のイベントとイベントストーリーをはじめ、ガチャやカード、楽曲などが追加されました。",
+      "highlights": [
+        "イベント「Triumphant Protagonista」が11月10日から11月17日まで開催され、全8話のイベントストーリーとバーチャルライブ「Triumphant Protagonista After Show」(11月10日から11月20日まで開催)も追加されました。",
+        "「2nd Cheerful Carnival Event Test Event」が11月18日から11月19日まで開催されます。",
+        "ガチャが9件追加されました。",
+        "カードが12枚追加されました。",
+        "楽曲「Golden clock」と「Go forth」が追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "「Triumphant Protagonista」が11月10日から11月17日まで開催されます。",
+            "「2nd Cheerful Carnival Event Test Event」が11月18日から11月19日まで開催されます。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "「Triumphant Protagonista」のイベントストーリー(全8話)が追加されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「Get My Bright Wings Gacha」が11月10日から11月20日まで、「3★ or Higher Guaranteed Ticket Gacha」が11月10日から開催されます。",
+            "「[It's Back] Eternal Bout Gacha」が11月14日から11月23日まで、「Your Pick Gacha」が11月17日から11月26日まで開催されます。",
+            "「Good to Go! Gacha」が11月20日から11月30日まで開催されます。",
+            "「Longing Star Chasers Gacha」が11月30日から12月10日まで開催されます。",
+            "「Shizuku Hinomori Happy Birthday Memories Gacha」と「Shizuku Hinomori Happy Birthday 2026 Gacha」が12月2日から12月8日まで開催されます。",
+            "「COLORFUL+ Gacha」が12月7日から開催されます。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "カードが12枚追加されました。",
+            "日野森雫の「Happy Birthday! 2026」(バースデー)が12月2日から登場します。",
+            "望月穂波の「Walking An Oblivious Troublemaker」、星乃一歌の「Words We Weave For You」、天馬咲希の「Truth Lost To The Wind」(いずれも★4)が11月30日から登場します。",
+            "白石杏の「Calling For Advice」、小豆沢こはねの「Diligent Preparation」、東雲彰人の「Wielding My Arsenal」(いずれも★4)が11月20日から登場します。",
+            "鳳えむの「Happy Happy Hostess」、草薙寧々の「The Flower Blooms」、鏡音リンの「A Little Guardian」(いずれも★4)が11月10日から登場します。",
+            "天馬司の「To Help A Friend」(★3)、神代類の「A Flood Of Ideas」(★2)が11月10日から登場します。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲が2曲追加されました。",
+            "「Golden clock」(制作: TakoyakiKZY)が11月12日に追加されました。",
+            "「Go forth」(制作: SekikomiGohan)が11月17日に追加されました。",
+            "7曲が変更されました。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "「Triumphant Protagonista After Show」が11月10日から11月20日まで開催されます。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "草薙寧々のスタンプ「[Stamp] Nene: I have to step up!」が追加されました。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が1575点追加されました。",
+            "「Gallant Garb」などが追加されました。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具が1件変更されました。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が33件追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:20:01Z",
+      "headline": "이벤트 \"Triumphant Protagonista\"와 카드 12장, 가챠 9종이 새로 추가되었습니다.",
+      "highlights": [
+        "이벤트 \"Triumphant Protagonista\"가 11월 10일부터 11월 17일까지 열리고, 이벤트 스토리 8화와 버추얼 라이브 \"Triumphant Protagonista After Show\"도 함께 추가되었습니다.",
+        "카드 12장이 추가되었습니다. 히노모리 시즈쿠의 생일 카드 \"Happy Birthday! 2026\"은 12월 2일에 등장합니다.",
+        "가챠 9종이 추가되었으며, \"Get My Bright Wings Gacha\"가 11월 10일부터 11월 20일까지 진행됩니다.",
+        "악곡 \"Golden clock\"과 \"Go forth\"가 추가되었고, 기존 악곡 7곡의 정보가 갱신되었습니다.",
+        "3D 의상 1575종과 칭호 33종이 새로 추가되었습니다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "\"Triumphant Protagonista\"가 11월 10일부터 11월 17일까지 진행됩니다.",
+            "\"2nd Cheerful Carnival Event Test Event\"가 11월 18일부터 11월 19일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "\"Triumphant Protagonista\" 이벤트 스토리 8화가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"Shizuku Hinomori Happy Birthday 2026 Gacha\"와 \"Shizuku Hinomori Happy Birthday Memories Gacha\"가 12월 2일부터 12월 8일까지 진행됩니다.",
+            "\"Get My Bright Wings Gacha\"가 11월 10일부터 11월 20일까지 진행됩니다.",
+            "\"3★ or Higher Guaranteed Ticket Gacha\"가 11월 10일부터 진행됩니다.",
+            "\"[It's Back] Eternal Bout Gacha\"가 11월 14일부터 11월 23일까지 진행됩니다.",
+            "\"Your Pick Gacha\"가 11월 17일부터 11월 26일까지 진행됩니다.",
+            "\"Good to Go! Gacha\"가 11월 20일부터 11월 30일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "카드 12장이 새로 추가되었습니다.",
+            "\"Happy Birthday! 2026\"은 히노모리 시즈쿠의 생일 카드이며 12월 2일에 추가됩니다.",
+            "11월 30일에는 모치즈키 호나미의 \"Walking An Oblivious Troublemaker\" ★4, 호시노 이치카의 \"Words We Weave For You\" ★4, 텐마 사키의 \"Truth Lost To The Wind\" ★4가 추가됩니다.",
+            "11월 20일에는 시라이시 안의 \"Calling For Advice\" ★4, 아즈사와 코하네의 \"Diligent Preparation\" ★4, 시노노메 아키토의 \"Wielding My Arsenal\" ★4가 추가됩니다.",
+            "11월 10일에는 쿠사나기 네네의 \"The Flower Blooms\" ★4, 오오토리 에무의 \"Happy Happy Hostess\" ★4, 카가미네 린의 \"A Little Guardian\" ★4가 추가됩니다.",
+            "텐마 츠카사의 \"To Help A Friend\" ★3와 카미시로 루이의 \"A Flood Of Ideas\" ★2도 11월 10일에 추가됩니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "\"Golden clock\"이 11월 12일에 추가되었습니다. 작곡은 TakoyakiKZY입니다.",
+            "\"Go forth\"가 11월 17일에 추가되었습니다. 작곡은 SekikomiGohan입니다.",
+            "기존 악곡 7곡의 정보가 갱신되었습니다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "\"Triumphant Protagonista After Show\"가 11월 10일부터 11월 20일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "쿠사나기 네네의 스탬프 \"[Stamp] Nene: I have to step up!\"가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 1575종이 추가되었습니다. \"Gallant Garb\"가 포함되어 있습니다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 1종의 정보가 변경되었습니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 33종이 추가되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

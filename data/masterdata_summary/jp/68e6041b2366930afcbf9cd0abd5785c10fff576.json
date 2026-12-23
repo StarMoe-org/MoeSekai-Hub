@@ -1,0 +1,479 @@
+{
+  "server": "jp",
+  "sha": "68e6041b2366930afcbf9cd0abd5785c10fff576",
+  "data_version": "7.2.0.11",
+  "committed_at": "2026-12-11T02:30:56Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:13:01Z",
+      "headline": "活动「镜中怪诞」于12月11日至12月19日举办，5张新卡牌与3个扭蛋同步登场。",
+      "highlights": [
+        "活动「镜中怪诞」于12月11日至12月19日举办，活动剧情「镜中怪诞」共8话。",
+        "5张新卡牌于12月11日登场，包括凤笑梦的★2「寻找奇迹的结晶」、草薙宁宁的★3「一丝不对劲」，以及KAITO、天马司、神代类的★4卡牌。",
+        "扭蛋「无极之艺招募」于12月11日至12月21日开放，两个复刻扭蛋「[复刻]Papilio Vinculatus招募」与「[复刻]想望的逐星之人招募」于12月12日至12月21日开放。",
+        "歌曲「Dancer in the Bunny」由宮守文学创作，于12月11日登场；「突变」由もくろ创作，于12月14日登场。",
+        "3场虚拟演唱会举办，包括「镜中怪诞 后日谈·演唱会」与「Connect Live FEEL Pure Harmony」DAY1、DAY2。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "活动「镜中怪诞」于12月11日至12月19日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "活动剧情「镜中怪诞」共8话。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "扭蛋「无极之艺招募」于12月11日至12月21日开放。",
+            "复刻扭蛋「[复刻]Papilio Vinculatus招募」于12月12日至12月21日开放。",
+            "复刻扭蛋「[复刻]想望的逐星之人招募」于12月12日至12月21日开放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "凤笑梦的★2「寻找奇迹的结晶」于12月11日登场。",
+            "草薙宁宁的★3「一丝不对劲」于12月11日登场。",
+            "KAITO的★4「陪伴在身边的决心」于12月11日登场。",
+            "天马司的★4「发声练习就要中气十足！」于12月11日登场。",
+            "神代类的★4「无法抗拒的引力」于12月11日登场。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "「Dancer in the Bunny」由宮守文学创作，于12月11日登场。",
+            "「突变」由もくろ创作，于12月14日登场。",
+            "另有73首歌曲有调整。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "「镜中怪诞 后日谈·演唱会」于12月11日至12月31日举办。",
+            "「Connect Live FEEL Pure Harmony DAY2」于12月11日至12月22日举办。",
+            "「Connect Live FEEL Pure Harmony DAY1」于12月11日至12月19日举办。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "神代类的贴纸「[表情]类：太异样了……」登场。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增156件3D服装，包括「Strange Man」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "2件MySEKAI家具调整。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增34个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:13:04Z",
+      "headline": "活動「Grotesque in the Mirror」與新樂曲於12月11日登場，同步新增5張卡片、3個轉蛋與3場虛擬演唱會。",
+      "highlights": [
+        "活動「Grotesque in the Mirror」於12月11日至12月19日舉辦，活動劇情共8話。",
+        "新樂曲「ダンサーインザバニー」由宮守文学創作，於12月11日登場；「ミューテーション」由もくろ創作，於12月14日登場。",
+        "5張新卡片於12月11日登場，角色為鳳笑夢、草薙寧寧、KAITO、天馬司與神代類。",
+        "轉蛋「無極の業ガチャ」於12月11日開放，「[復刻]Papilio Vinculatusガチャ」與「[復刻]想望の星追い人ガチャ」於12月12日開放。",
+        "3場虛擬演唱會舉辦，包含「Grotesque in the Mirror アフターライブ」與「コネクトライブ FEEL Pure Harmony」DAY1、DAY2。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "活動「Grotesque in the Mirror」於12月11日至12月19日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "活動劇情「Grotesque in the Mirror」共8話。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "轉蛋「無極の業ガチャ」於12月11日至12月21日開放。",
+            "轉蛋「[復刻]Papilio Vinculatusガチャ」於12月12日至12月21日開放。",
+            "轉蛋「[復刻]想望の星追い人ガチャ」於12月12日至12月21日開放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "「奇跡の結晶を探して」（鳳笑夢，★2）於12月11日登場。",
+            "「小さな違和感」（草薙寧寧，★3）於12月11日登場。",
+            "「寄り添うという覚悟」（KAITO，★4）於12月11日登場。",
+            "「発声練習は元気よく！」（天馬司，★4）於12月11日登場。",
+            "「抗えない引力」（神代類，★4）於12月11日登場。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲「ダンサーインザバニー」由宮守文学創作，於12月11日登場。",
+            "樂曲「ミューテーション」由もくろ創作，於12月14日登場。",
+            "另有73首樂曲的內容有所調整。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "「Grotesque in the Mirror アフターライブ」於12月11日至12月31日舉辦。",
+            "「コネクトライブ FEEL Pure Harmony DAY2」於12月11日至12月22日舉辦。",
+            "「コネクトライブ FEEL Pure Harmony DAY1」於12月11日至12月19日舉辦。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "貼圖「[スタンプ]類：異様だ…」（神代類）新增。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "3D 服裝新增156套，包含「Strange Man」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "MySEKAI 家具共2項有所調整。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "稱號新增34個。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:53:48Z",
+      "headline": "A new event, \"Grotesque in the Mirror\", arrived alongside its event story, new cards and gachas.",
+      "highlights": [
+        "The event \"Grotesque in the Mirror\" was added for December 11 to December 19, with an 8-episode event story.",
+        "New cards were added, with ★4 cards \"寄り添うという覚悟\" for KAITO, \"発声練習は元気よく！\" for Tsukasa Tenma and \"抗えない引力\" for Rui Kamishiro.",
+        "New gachas were added: \"無極の業ガチャ\", \"[復刻]Papilio Vinculatusガチャ\" and \"[復刻]想望の星追い人ガチャ\".",
+        "New songs were added: \"ダンサーインザバニー\" with songwriter 宮守文学 and \"ミューテーション\" with songwriter もくろ.",
+        "New virtual lives were added: \"Grotesque in the Mirror アフターライブ\", \"コネクトライブ FEEL Pure Harmony DAY2\" and \"コネクトライブ FEEL Pure Harmony DAY1\"."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "1 event was added: \"Grotesque in the Mirror\", running December 11 to December 19."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "1 event story was added: \"Grotesque in the Mirror\", with 8 episodes."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "3 gachas were added: \"[復刻]Papilio Vinculatusガチャ\" from December 12 to December 21, \"[復刻]想望の星追い人ガチャ\" from December 12 to December 21, and \"無極の業ガチャ\" from December 11 to December 21."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "5 cards were added; \"奇跡の結晶を探して\" for Emu Otori (★2) was added on December 11.",
+            "\"小さな違和感\" for Nene Kusanagi (★3) was added on December 11.",
+            "\"寄り添うという覚悟\" for KAITO (★4) was added on December 11.",
+            "\"発声練習は元気よく！\" for Tsukasa Tenma (★4) was added on December 11.",
+            "\"抗えない引力\" for Rui Kamishiro (★4) was added on December 11."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "2 songs were added and 73 songs were modified.",
+            "\"ダンサーインザバニー\" was added on December 11 with songwriter 宮守文学.",
+            "\"ミューテーション\" was added on December 14 with songwriter もくろ."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "3 virtual lives were added: \"Grotesque in the Mirror アフターライブ\" from December 11 to December 31, \"コネクトライブ FEEL Pure Harmony DAY2\" from December 11 to December 22, and \"コネクトライブ FEEL Pure Harmony DAY1\" from December 11 to December 19."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "1 stamp was added: \"[スタンプ]類：異様だ…\" for Rui Kamishiro."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "156 3D costumes were added, with \"Strange Man\" among them."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "2 MySEKAI fixtures were modified."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "34 honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:53:43Z",
+      "headline": "イベント「Grotesque in the Mirror」が12月11日から12月19日まで開催され、新しいガチャやカード、楽曲が追加されました。",
+      "highlights": [
+        "イベント「Grotesque in the Mirror」が12月11日から12月19日まで開催されました。",
+        "イベントストーリー「Grotesque in the Mirror」が全8話で追加されました。",
+        "「無極の業ガチャ」「[復刻]Papilio Vinculatusガチャ」「[復刻]想望の星追い人ガチャ」が追加されました。",
+        "新カードとして「寄り添うという覚悟」「発声練習は元気よく！」「抗えない引力」が追加されました。",
+        "楽曲「ダンサーインザバニー」と「ミューテーション」が追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "イベントが1件追加されました。「Grotesque in the Mirror」が12月11日から12月19日まで開催です。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "イベントストーリーが1件追加されました。「Grotesque in the Mirror」は全8話です。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャが3種追加されました。「[復刻]Papilio Vinculatusガチャ」は12月12日から12月21日まで開催、「[復刻]想望の星追い人ガチャ」は12月12日から12月21日まで開催、「無極の業ガチャ」は12月11日から12月21日まで開催です。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "カードが5枚追加されました。",
+            "「奇跡の結晶を探して」は鳳えむの★2カードで、12月11日から追加されました。",
+            "「小さな違和感」は草薙寧々の★3カードで、12月11日から追加されました。",
+            "「寄り添うという覚悟」はKAITOの★4カードで、12月11日から追加されました。",
+            "「発声練習は元気よく！」は天馬司の★4カードで、12月11日から追加されました。",
+            "「抗えない引力」は神代類の★4カードで、12月11日から追加されました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲が2曲追加され、73曲が変更されました。",
+            "「ダンサーインザバニー」は制作が宮守文学で、12月11日から追加されました。",
+            "「ミューテーション」は制作がもくろで、12月14日から追加されました。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "バーチャルライブが3件追加されました。",
+            "「Grotesque in the Mirror アフターライブ」は12月11日から12月31日まで開催です。",
+            "「コネクトライブ FEEL Pure Harmony DAY2」は12月11日から12月22日まで開催です。",
+            "「コネクトライブ FEEL Pure Harmony DAY1」は12月11日から12月19日まで開催です。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "スタンプが1件追加されました。「[スタンプ]類：異様だ…」は神代類のスタンプです。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が156点追加されました。追加されたものには「Strange Man」があります。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具が2点変更されました。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が34件追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:53:50Z",
+      "headline": "새 이벤트 \"Grotesque in the Mirror\"와 가챠, 카드, 악곡, 버추얼 라이브가 추가되었다.",
+      "highlights": [
+        "새 이벤트 \"Grotesque in the Mirror\"가 12월 11일부터 12월 19일까지 진행되고, 이벤트 스토리 8화가 추가되었다.",
+        "가챠 \"[復刻]Papilio Vinculatusガチャ\", \"[復刻]想望の星追い人ガチャ\", \"無極の業ガチャ\"가 추가되었다.",
+        "카드 \"寄り添うという覚悟\", \"発声練習は元気よく！\", \"抗えない引力\"가 추가되었다.",
+        "악곡 \"ダンサーインザバニー\"와 \"ミューテーション\"가 추가되었다.",
+        "버추얼 라이브 \"Grotesque in the Mirror アフターライブ\", \"コネクトライブ FEEL Pure Harmony DAY1\", \"コネクトライブ FEEL Pure Harmony DAY2\"가 추가되었다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "이벤트 1개가 추가되었다. \"Grotesque in the Mirror\"가 12월 11일부터 12월 19일까지 진행되었다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "이벤트 스토리 1개가 추가되었다. \"Grotesque in the Mirror\"는 8화로 구성되었다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 3종이 추가되었다. \"[復刻]Papilio Vinculatusガチャ\"와 \"[復刻]想望の星追い人ガチャ\"는 12월 12일부터 12월 21일까지, \"無極の業ガチャ\"는 12월 11일부터 12월 21일까지 진행되었다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "카드 5장이 추가되었다.",
+            "오오토리 에무의 ★2 카드 \"奇跡の結晶を探して\"가 12월 11일에 추가되었다.",
+            "쿠사나기 네네의 ★3 카드 \"小さな違和感\"가 12월 11일에 추가되었다.",
+            "KAITO의 ★4 카드 \"寄り添うという覚悟\"가 12월 11일에 추가되었다.",
+            "텐마 츠카사의 ★4 카드 \"発声練習は元気よく！\"가 12월 11일에 추가되었다.",
+            "카미시로 루이의 ★4 카드 \"抗えない引力\"가 12월 11일에 추가되었다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 2곡이 추가되었고 73곡이 변경되었다.",
+            "\"ダンサーインザバニー\"는 작곡 宮守文学, 12월 11일에 추가되었다.",
+            "\"ミューテーション\"는 작곡 もくろ, 12월 14일에 추가되었다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "버추얼 라이브 3개가 추가되었다.",
+            "\"Grotesque in the Mirror アフターライブ\"는 12월 11일부터 12월 31일까지 진행되었다.",
+            "\"コネクトライブ FEEL Pure Harmony DAY2\"는 12월 11일부터 12월 22일까지 진행되었다.",
+            "\"コネクトライブ FEEL Pure Harmony DAY1\"는 12월 11일부터 12월 19일까지 진행되었다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "스탬프 1개가 추가되었다. \"[スタンプ]類：異様だ…\"는 카미시로 루이의 스탬프이다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 156개가 추가되었다. \"Strange Man\"이 새로 포함되었다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 2개가 변경되었다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 34개가 추가되었다."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "server": "jp",
+  "sha": "c73f0fd2c24fb139e6420a44f308e579fb71d42e",
+  "data_version": "7.2.0.30",
+  "committed_at": "2026-12-20T12:15:56Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:11:16Z",
+      "headline": "活动「25点，Nightcord见。 Memories」于12月21日至12月25日举办，镜音铃与镜音连的周年内容也于同期登场。",
+      "highlights": [
+        "活动「25点，Nightcord见。 Memories」于12月21日至12月25日举办，活动剧情共20话。",
+        "镜音连与镜音铃的周年卡牌「Happy Anniversary！！2026」于12月23日登场。",
+        "「Killer（REMIX）」由夏代孝明创作，于12月21日登场。",
+        "「HAPPY ANNIVERSARY演唱会 镜音连 2026」与「HAPPY ANNIVERSARY演唱会 镜音铃 2026」于12月25日至12月28日举办。",
+        "新增8个扭蛋，包括「25点，Nightcord见。 Memories招募」等。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "活动「25点，Nightcord见。 Memories」于12月21日至12月25日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "活动剧情「25点，Nightcord见。 Memories」共20话。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增8个扭蛋。",
+            "「[镜音连]HAPPY ANNIVERSARY Memories招募」与「[镜音连]HAPPY ANNIVERSARY 2026招募」于12月23日至12月29日开放。",
+            "「[镜音铃]HAPPY ANNIVERSARY Memories招募」与「[镜音铃]HAPPY ANNIVERSARY 2026招募」于12月23日至12月29日开放。",
+            "「25点，Nightcord见。 Memories招募」于12月21日至12月26日开放。",
+            "「[25点，Nightcord见。]★4成员必出招募」于12月21日至2027年2月9日开放。",
+            "「[新手应援]25点，Nightcord见。 Memories 养成礼包招募」与「[100次限定]25点，Nightcord见。 Memories 养成应援Prize招募」于12月21日至12月26日开放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "新增2张卡牌，均为「Happy Anniversary！！2026」。",
+            "镜音连的「Happy Anniversary！！2026」稀有度为周年，于12月23日登场。",
+            "镜音铃的「Happy Anniversary！！2026」稀有度为周年，于12月23日登场。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "「Killer（REMIX）」由夏代孝明创作，于12月21日登场。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "「HAPPY ANNIVERSARY演唱会 镜音连 2026」于12月25日至12月28日举办。",
+            "「HAPPY ANNIVERSARY演唱会 镜音铃 2026」于12月25日至12月28日举办。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增10件MySEKAI家具。",
+            "其中包括「アニバーサリーアーチ '26（レン）」、「アニバーサリーネームブロック '26（レン）」、「アニバーサリーブーケ '26（レン）」和「アニバーサリーバルーン '26（レン）」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增43个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:11:41Z",
+      "headline": "活動「25時、ナイトコードで。 Memories」於12月21日至12月25日舉辦，樂曲「キラー（REMIX）」於12月21日登場，鏡音連與鏡音鈴的週年卡片「Happy Anniversary！！2026」於12月23日登場。",
+      "highlights": [
+        "活動「25時、ナイトコードで。 Memories」於12月21日至12月25日舉辦，活動劇情共20話。",
+        "鏡音連與鏡音鈴的週年卡片「Happy Anniversary！！2026」於12月23日登場。",
+        "樂曲「キラー（REMIX）」於12月21日登場，由夏代孝明創作。",
+        "轉蛋「25時、ナイトコードで。 Memoriesガチャ」於12月21日至12月26日開放，「[鏡音レン]HAPPY ANNIVERSARYメモリーズガチャ」與「[鏡音リン]HAPPY ANNIVERSARY2026ガチャ」於12月23日至12月29日開放。",
+        "虛擬演唱會「HAPPY ANNIVERSARYライブ レン 2026」與「HAPPY ANNIVERSARYライブ リン 2026」於12月25日至12月28日舉辦。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "新增1個活動，活動「25時、ナイトコードで。 Memories」於12月21日至12月25日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "新增1段活動劇情「25時、ナイトコードで。 Memories」，共20話。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "新增8種轉蛋。",
+            "「[鏡音レン]HAPPY ANNIVERSARYメモリーズガチャ」與「[鏡音レン]HAPPY ANNIVERSARY2026ガチャ」於12月23日至12月29日開放。",
+            "「[鏡音リン]HAPPY ANNIVERSARYメモリーズガチャ」與「[鏡音リン]HAPPY ANNIVERSARY2026ガチャ」於12月23日至12月29日開放。",
+            "「[25時、ナイトコードで。]★4メンバー確定ガチャ」於12月21日至2027年2月9日開放。",
+            "「[初心者応援]25時、ナイトコードで。 Memories グローアップギフトガチャ」與「[100回限定]25時、ナイトコードで。 Memories 育成応援プライズガチャ」於12月21日至12月26日開放。",
+            "「25時、ナイトコードで。 Memoriesガチャ」於12月21日至12月26日開放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "新增2張卡片。",
+            "鏡音連的週年卡片「Happy Anniversary！！2026」於12月23日登場。",
+            "鏡音鈴的週年卡片「Happy Anniversary！！2026」於12月23日登場。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "新增1首樂曲，樂曲「キラー（REMIX）」於12月21日登場，由夏代孝明創作。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "新增2場虛擬演唱會，「HAPPY ANNIVERSARYライブ レン 2026」與「HAPPY ANNIVERSARYライブ リン 2026」於12月25日至12月28日舉辦。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增10件MySEKAI家具，包括「アニバーサリーアーチ '26（レン）」、「アニバーサリーネームブロック '26（レン）」、「アニバーサリーブーケ '26（レン）」、「アニバーサリーバルーン '26（レン）」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增43個稱號。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:51:42Z",
+      "headline": "The \"25時、ナイトコードで。 Memories\" event was added, along with a new song, two Anniversary cards and HAPPY ANNIVERSARY gachas and lives for Kagamine Rin and Kagamine Len.",
+      "highlights": [
+        "The event \"25時、ナイトコードで。 Memories\" was added for December 21 to December 25, with a 20-episode event story.",
+        "The song \"キラー（REMIX）\", written by 夏代孝明, was added on December 21.",
+        "Two Anniversary cards named \"Happy Anniversary！！2026\" were added for Kagamine Len and Kagamine Rin on December 23.",
+        "Eight gachas were added, including \"25時、ナイトコードで。 Memoriesガチャ\" and HAPPY ANNIVERSARY gachas for Kagamine Rin and Kagamine Len.",
+        "The virtual lives \"HAPPY ANNIVERSARYライブ レン 2026\" and \"HAPPY ANNIVERSARYライブ リン 2026\" were added for December 25 to December 28."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "The event \"25時、ナイトコードで。 Memories\" was added, with dates December 21 to December 25."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "The event story \"25時、ナイトコードで。 Memories\" was added with 20 episodes."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Eight gachas were added in total, including \"25時、ナイトコードで。 Memoriesガチャ\", which had dates December 21 to December 26.",
+            "\"[鏡音レン]HAPPY ANNIVERSARYメモリーズガチャ\" and \"[鏡音レン]HAPPY ANNIVERSARY2026ガチャ\" were added for December 23 to December 29.",
+            "\"[鏡音リン]HAPPY ANNIVERSARYメモリーズガチャ\" and \"[鏡音リン]HAPPY ANNIVERSARY2026ガチャ\" were added for December 23 to December 29.",
+            "\"[25時、ナイトコードで。]★4メンバー確定ガチャ\" was added for December 21 to February 9, 2027.",
+            "\"[初心者応援]25時、ナイトコードで。 Memories グローアップギフトガチャ\" was added for December 21 to December 26.",
+            "\"[100回限定]25時、ナイトコードで。 Memories 育成応援プライズガチャ\" was added for December 21 to December 26."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "Two Anniversary cards named \"Happy Anniversary！！2026\" were added, one for Kagamine Len and one for Kagamine Rin, on December 23."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "The song \"キラー（REMIX）\", written by 夏代孝明, was added on December 21."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "Two virtual lives were added: \"HAPPY ANNIVERSARYライブ レン 2026\" and \"HAPPY ANNIVERSARYライブ リン 2026\", both for December 25 to December 28."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "Ten MySEKAI fixtures were added, with names including \"アニバーサリーアーチ '26（レン）\", \"アニバーサリーネームブロック '26（レン）\", \"アニバーサリーブーケ '26（レン）\" and \"アニバーサリーバルーン '26（レン）\"."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "43 honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:51:37Z",
+      "headline": "イベント「25時、ナイトコードで。 Memories」が12月21日から12月25日まで開催され、関連するガチャや楽曲、カードが追加されました。",
+      "highlights": [
+        "イベント「25時、ナイトコードで。 Memories」が12月21日から12月25日まで開催。",
+        "イベントストーリー「25時、ナイトコードで。 Memories」全20話が追加。",
+        "「25時、ナイトコードで。 Memoriesガチャ」をはじめ8件のガチャが追加。",
+        "楽曲「キラー（REMIX）」（制作：夏代孝明）が12月21日から追加。",
+        "カード「Happy Anniversary！！2026」が鏡音レンと鏡音リンで12月23日に追加。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "イベント「25時、ナイトコードで。 Memories」が12月21日から12月25日まで開催。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "イベントストーリー「25時、ナイトコードで。 Memories」全20話が追加されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "8件のガチャが追加されました。",
+            "「[鏡音レン]HAPPY ANNIVERSARYメモリーズガチャ」と「[鏡音レン]HAPPY ANNIVERSARY2026ガチャ」は12月23日から12月29日まで開催。",
+            "「[鏡音リン]HAPPY ANNIVERSARYメモリーズガチャ」と「[鏡音リン]HAPPY ANNIVERSARY2026ガチャ」は12月23日から12月29日まで開催。",
+            "「25時、ナイトコードで。 Memoriesガチャ」は12月21日から12月26日まで開催。",
+            "「[25時、ナイトコードで。]★4メンバー確定ガチャ」は12月21日から2027年2月9日まで開催。",
+            "「[初心者応援]25時、ナイトコードで。 Memories グローアップギフトガチャ」と「[100回限定]25時、ナイトコードで。 Memories 育成応援プライズガチャ」は12月21日から12月26日まで開催。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "カードが2枚追加されました。",
+            "「Happy Anniversary！！2026」（鏡音レン、アニバーサリー）が12月23日から追加。",
+            "「Happy Anniversary！！2026」（鏡音リン、アニバーサリー）が12月23日から追加。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲「キラー（REMIX）」が追加されました。制作は夏代孝明、12月21日からです。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "バーチャルライブが2件追加されました。",
+            "「HAPPY ANNIVERSARYライブ レン 2026」は12月25日から12月28日まで開催。",
+            "「HAPPY ANNIVERSARYライブ リン 2026」は12月25日から12月28日まで開催。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具が10件追加されました。",
+            "「アニバーサリーアーチ '26（レン）」、「アニバーサリーネームブロック '26（レン）」、「アニバーサリーブーケ '26（レン）」、「アニバーサリーバルーン '26（レン）」などが追加。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が43件追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:51:44Z",
+      "headline": "25時、ナイトコードで。 Memories 이벤트와 함께 렌·린의 애니버서리 가챠, 신곡이 추가됐습니다.",
+      "highlights": [
+        "\"25時、ナイトコードで。 Memories\" 이벤트가 12월 21일부터 12월 25일까지 열립니다.",
+        "같은 이벤트 스토리 \"25時、ナイトコードで。 Memories\"가 20화로 추가됐습니다.",
+        "\"25時、ナイトコードで。 Memoriesガチャ\"를 포함한 가챠 8종이 새로 열렸습니다.",
+        "\"Happy Anniversary！！2026\" 카드가 카가미네 렌, 카가미네 린 두 캐릭터로 추가됐습니다.",
+        "악곡 \"キラー（REMIX）\"가 12월 21일 추가됐습니다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "\"25時、ナイトコードで。 Memories\" 이벤트가 12월 21일부터 12월 25일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "\"25時、ナイトコードで。 Memories\" 스토리가 20화 분량으로 추가됐습니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"25時、ナイトコードで。 Memoriesガチャ\"가 12월 21일부터 12월 26일까지 열립니다.",
+            "\"[初心者応援]25時、ナイトコードで。 Memories グローアップギフトガチャ\"와 \"[100回限定]25時、ナイトコードで。 Memories 育成応援プライズガチャ\"가 12월 21일부터 12월 26일까지 열립니다.",
+            "\"[25時、ナイトコードで。]★4メンバー確定ガチャ\"가 12월 21일부터 2027년 2월 9일까지 열립니다.",
+            "\"[鏡音レン]HAPPY ANNIVERSARYメモリーズガチャ\", \"[鏡音レン]HAPPY ANNIVERSARY2026ガチャ\", \"[鏡音リン]HAPPY ANNIVERSARYメモリーズガチャ\", \"[鏡音リン]HAPPY ANNIVERSARY2026ガチャ\"가 12월 23일부터 12월 29일까지 열립니다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "카가미네 렌의 \"Happy Anniversary！！2026\" 카드가 애니버서리 등급으로 12월 23일 추가됐습니다.",
+            "카가미네 린의 \"Happy Anniversary！！2026\" 카드가 애니버서리 등급으로 12월 23일 추가됐습니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "\"キラー（REMIX）\"가 12월 21일 추가됐습니다. 작곡은 夏代孝明입니다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "\"HAPPY ANNIVERSARYライブ レン 2026\"가 12월 25일부터 12월 28일까지 열립니다.",
+            "\"HAPPY ANNIVERSARYライブ リン 2026\"가 12월 25일부터 12월 28일까지 열립니다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 10종이 추가됐습니다.",
+            "\"アニバーサリーアーチ '26（レン）\", \"アニバーサリーネームブロック '26（レン）\", \"アニバーサリーブーケ '26（レン）\", \"アニバーサリーバルーン '26（レン）\" 등이 새로 들어왔습니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 43종이 추가됐습니다."
+          ]
+        }
+      ]
+    }
+  }
+}
