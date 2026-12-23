@@ -1,0 +1,529 @@
+{
+  "server": "en",
+  "sha": "64c2b813a8ea823c1bf7e5bf7adb7c052484c60d",
+  "data_version": "6.0.1.0",
+  "committed_at": "2026-10-09T07:15:53Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:24:16Z",
+      "headline": "活动「Connected by a Heartbeat」与「Blending Together, Just Like Before」举办，生日扭蛋和「Happy Birthday! 2026」卡牌登场。",
+      "highlights": [
+        "活动「Connected by a Heartbeat」于10月11日至10月19日举办，「Blending Together, Just Like Before」于10月21日至10月29日举办。",
+        "「Honami Mochizuki Happy Birthday 2026 Gacha」与「Honami Mochizuki Happy Birthday Memories Gacha」于10月23日至10月29日开放。",
+        "「Happy Birthday! 2026」（望月穗波，生日）于10月23日登场。",
+        "歌曲「To be with you」由YUZY创作，于10月21日登场。",
+        "虚拟演唱会「Honami's Birthday Show 2026」于10月25日至10月29日举办。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "活动新增2场。",
+            "「Connected by a Heartbeat」于10月11日至10月19日举办。",
+            "「Blending Together, Just Like Before」于10月21日至10月29日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "活动剧情新增2篇。",
+            "「Blending Together, Just Like Before」为8话。",
+            "「Connected by a Heartbeat」为8话。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "扭蛋新增8个，另有1个扭蛋的日期调整。",
+            "「Happiness Package Gacha」于10月27日至11月5日开放。",
+            "「Honami Mochizuki Happy Birthday Memories Gacha」与「Honami Mochizuki Happy Birthday 2026 Gacha」于10月23日至10月29日开放。",
+            "「Flowers Reflected in Eyes Gacha」于10月21日至10月31日开放。",
+            "「Beginner's Memorial Select Gacha」的日期调整为2025年10月31日至10月11日。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "卡牌新增11张。",
+            "「Happy Birthday! 2026」（望月穗波，生日）于10月23日登场。",
+            "「Joint Warm-Up」（桐谷遥，★2）、「All-Out Training!」（花里实乃理，★3）与「A Special Cheer!」（MEIKO，★4）于10月21日登场。",
+            "「A Chilling Prank!」（桃井爱莉，★4）与「A Familiar Scene」（日野森雫，★4）于10月21日登场。",
+            "「Picking Up On Feelings!」（天马咲希，★2）与「Sensing A Depth Of Feeling」（MEIKO，★3）于10月11日登场。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "歌曲新增5首，另有8首歌曲有调整。",
+            "「Abelia」由Aliey:S创作，于10月27日登场。",
+            "「To be with you」由YUZY创作，于10月21日登场。",
+            "「Pamela」由Balloon创作，于10月15日登场。",
+            "「Kareshi No Jude」由syudou创作，于10月14日登场。",
+            "「Star」由Daibakuhasin创作，于10月19日登场。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "虚拟演唱会新增3场。",
+            "「Honami's Birthday Show 2026」于10月25日至10月29日举办。",
+            "「Blending Together, Just Like Before After Show」于10月21日至10月31日举办。",
+            "「Connected by a Heartbeat After Show」于10月11日至10月21日举办。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "贴纸新增2张。",
+            "包括「[Stamp] Shizuku: Come to where I am!」（日野森雫）与「[Stamp] Ichika: It feels like I'm dreaming」（星乃一歌）。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "3D服装新增1192件，包括「Cordial Color」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "MySEKAI家具新增5件，包括「Honami's Birthday Chair」、「Honami's Birthday Garland」、「Honami's Birthday Bouquet」与「Honami's Birthday Balloons」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号新增71个。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:24:25Z",
+      "headline": "本次更新新增活動、轉蛋、樂曲與卡片，望月穗波的生日轉蛋於10月23日開放，生日卡同日登場。",
+      "highlights": [
+        "活動「Connected by a Heartbeat」於10月11日至10月19日舉辦，「Blending Together, Just Like Before」於10月21日至10月29日舉辦。",
+        "望月穗波生日轉蛋「Honami Mochizuki Happy Birthday Memories Gacha」與「Honami Mochizuki Happy Birthday 2026 Gacha」於10月23日至10月29日開放。",
+        "樂曲「Abelia」由Aliey:S創作，於10月27日登場。",
+        "卡片「Happy Birthday! 2026」（望月穗波，生日）於10月23日登場。",
+        "虛擬演唱會「Honami's Birthday Show 2026」於10月25日至10月29日舉辦。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "活動新增2項。",
+            "「Blending Together, Just Like Before」於10月21日至10月29日舉辦。",
+            "「Connected by a Heartbeat」於10月11日至10月19日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "活動劇情新增2篇。",
+            "「Blending Together, Just Like Before」共8話。",
+            "「Connected by a Heartbeat」共8話。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "轉蛋新增8項，另有1項時程調整。",
+            "10月11日開放「Beginner's Memorial Select Gacha」與「Follow My Heart Gacha」；「Follow My Heart Gacha」開放至10月21日。",
+            "「Beginner's Memorial Select Gacha」時程調整為開始日2025年10月31日、結束日10月11日。",
+            "10月16日開放「[It's Back] What Awaits After the Battle Gacha」（至10月25日）；10月18日開放「COLORFUL STAGE! Championship 2025 Premium Gift Gacha」（至10月27日）。",
+            "10月21日開放「Flowers Reflected in Eyes Gacha」（至10月31日）。",
+            "10月23日開放「Honami Mochizuki Happy Birthday Memories Gacha」與「Honami Mochizuki Happy Birthday 2026 Gacha」（至10月29日）；10月27日開放「Happiness Package Gacha」（至11月5日）。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "卡片新增11張。",
+            "望月穗波的生日卡「Happy Birthday! 2026」（生日）於10月23日登場。",
+            "10月21日登場的有「Joint Warm-Up」（桐谷遙，★2）、「All-Out Training!」（花里實乃理，★3）、「A Special Cheer!」（MEIKO，★4）、「A Chilling Prank!」（桃井愛莉，★4）、「A Familiar Scene」（日野森雫，★4）。",
+            "10月11日登場的有「Picking Up On Feelings!」（天馬咲希，★2）、「Sensing A Depth Of Feeling」（MEIKO，★3）、「Daily Routine」（日野森志步，★4）、「How Does It Taste?」（望月穗波，★4）、「Waking To A Shock」（星乃一歌，★4）。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲新增5首，另有8首調整。",
+            "「Abelia」由Aliey:S創作，於10月27日登場。",
+            "「To be with you」由YUZY創作，於10月21日登場。",
+            "「Pamela」由Balloon創作，於10月15日登場。",
+            "「Kareshi No Jude」由syudou創作，於10月14日登場。",
+            "「Star」由Daibakuhasin創作，於10月19日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "虛擬演唱會新增3項。",
+            "「Honami's Birthday Show 2026」於10月25日至10月29日舉辦。",
+            "「Blending Together, Just Like Before After Show」於10月21日至10月31日舉辦。",
+            "「Connected by a Heartbeat After Show」於10月11日至10月21日舉辦。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "貼圖新增2項。",
+            "「[Stamp] Shizuku: Come to where I am!」（日野森雫）。",
+            "「[Stamp] Ichika: It feels like I'm dreaming」（星乃一歌）。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "3D服裝新增1192項。",
+            "「Cordial Color」為新增服裝。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "MySEKAI家具新增5項。",
+            "新增家具包括「Honami's Birthday Chair」、「Honami's Birthday Garland」、「Honami's Birthday Bouquet」與「Honami's Birthday Balloons」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "稱號新增71項。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:24:24Z",
+      "headline": "The update added new events, gachas, cards and songs, including birthday content for Honami Mochizuki.",
+      "highlights": [
+        "New events include \"Blending Together, Just Like Before\" and \"Connected by a Heartbeat\".",
+        "Birthday content for Honami Mochizuki includes \"Happy Birthday! 2026\", two birthday gachas and \"Honami's Birthday Show 2026\".",
+        "New songs include \"Abelia\" and \"To be with you\".",
+        "New cards include \"A Special Cheer!\" for MEIKO and \"A Chilling Prank!\" for Airi Momoi.",
+        "New gachas include \"Flowers Reflected in Eyes Gacha\" and \"Happiness Package Gacha\"."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "Added 2 events.",
+            "\"Blending Together, Just Like Before\" runs from October 21 to October 29.",
+            "\"Connected by a Heartbeat\" runs from October 11 to October 19."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "Added 2 event stories.",
+            "\"Blending Together, Just Like Before\" has 8 episodes.",
+            "\"Connected by a Heartbeat\" has 8 episodes."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Added 8 gachas and modified 1.",
+            "The October 23 birthday gachas are \"Honami Mochizuki Happy Birthday Memories Gacha\" and \"Honami Mochizuki Happy Birthday 2026 Gacha\", both running from October 23 to October 29.",
+            "New gachas include \"Happiness Package Gacha\" (October 27 to November 5), \"Flowers Reflected in Eyes Gacha\" (October 21 to October 31), and \"COLORFUL STAGE! Championship 2025 Premium Gift Gacha\" (October 18 to October 27).",
+            "Also added were \"[It's Back] What Awaits After the Battle Gacha\" (October 16 to October 25), \"Beginner's Memorial Select Gacha\" (from October 11), and \"Follow My Heart Gacha\" (October 11 to October 21).",
+            "The modified \"Beginner's Memorial Select Gacha\" was rescheduled to run from October 31, 2025 to October 11."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "Added 11 cards, including \"Happy Birthday! 2026\" for Honami Mochizuki, a Birthday rarity card available from October 23.",
+            "The October 21 cards are \"Joint Warm-Up\" for Haruka Kiritani (★2), \"All-Out Training!\" for Minori Hanasato (★3), \"A Special Cheer!\" for MEIKO (★4), \"A Chilling Prank!\" for Airi Momoi (★4), and \"A Familiar Scene\" for Shizuku Hinomori (★4).",
+            "The October 11 cards are \"Picking Up On Feelings!\" for Saki Tenma (★2), \"Sensing A Depth Of Feeling\" for MEIKO (★3), \"Daily Routine\" for Shiho Hinomori (★4), \"How Does It Taste?\" for Honami Mochizuki (★4), and \"Waking To A Shock\" for Ichika Hoshino (★4)."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "Added 5 songs and modified 8 songs.",
+            "\"Abelia\" was added, written by Aliey:S, available from October 27.",
+            "\"To be with you\" was added, written by YUZY, available from October 21.",
+            "\"Pamela\" was added, written by Balloon, available from October 15.",
+            "\"Kareshi No Jude\" was added, written by syudou, available from October 14.",
+            "\"Star\" was added, written by Daibakuhasin, available from October 19."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "Added 3 virtual lives.",
+            "\"Honami's Birthday Show 2026\" runs from October 25 to October 29.",
+            "\"Blending Together, Just Like Before After Show\" runs from October 21 to October 31.",
+            "\"Connected by a Heartbeat After Show\" runs from October 11 to October 21."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "Added 2 stamps: \"[Stamp] Shizuku: Come to where I am!\" for Shizuku Hinomori and \"[Stamp] Ichika: It feels like I'm dreaming\" for Ichika Hoshino."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "Added 1192 3D costumes, including \"Cordial Color\"."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "Added 5 MySEKAI fixtures, including \"Honami's Birthday Chair\", \"Honami's Birthday Garland\", \"Honami's Birthday Bouquet\", and \"Honami's Birthday Balloons\"."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "Added 71 honors."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:24:27Z",
+      "headline": "新イベント「Connected by a Heartbeat」と「Blending Together, Just Like Before」が追加され、カードやガチャ、楽曲も追加されました。",
+      "highlights": [
+        "「Connected by a Heartbeat」が10月11日から10月19日まで、「Blending Together, Just Like Before」が10月21日から10月29日まで開催のイベントとして追加されました。",
+        "「Blending Together, Just Like Before」と「Connected by a Heartbeat」のイベントストーリーが全8話で追加されました。",
+        "カードは「Happy Birthday! 2026」が追加されました。",
+        "ガチャは「Happiness Package Gacha」が追加されました。",
+        "楽曲は「Abelia」「To be with you」「Pamela」「Kareshi No Jude」「Star」が追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "イベントが2件追加されました。「Connected by a Heartbeat」は10月11日から10月19日まで、「Blending Together, Just Like Before」は10月21日から10月29日まで開催です。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "イベントストーリーが2件追加されました。「Blending Together, Just Like Before」と「Connected by a Heartbeat」はいずれも全8話です。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャが8件追加され、1件が変更されました。",
+            "「Happiness Package Gacha」は10月27日から11月5日まで、「Honami Mochizuki Happy Birthday Memories Gacha」と「Honami Mochizuki Happy Birthday 2026 Gacha」は10月23日から10月29日まで追加されました。",
+            "「Flowers Reflected in Eyes Gacha」は10月21日から10月31日まで、「COLORFUL STAGE! Championship 2025 Premium Gift Gacha」は10月18日から10月27日まで追加されました。",
+            "「[It's Back] What Awaits After the Battle Gacha」は10月16日から10月25日まで、「Follow My Heart Gacha」は10月11日から10月21日まで追加されました。",
+            "「Beginner's Memorial Select Gacha」は10月11日から追加されました。",
+            "「Beginner's Memorial Select Gacha」は2025年10月31日から10月11日までに変更されました。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "カードが11枚追加されました。",
+            "「Happy Birthday! 2026」は望月穂波、レアリティはバースデーで、10月23日から追加されました。",
+            "10月21日には「Joint Warm-Up」（桐谷遥、★2）、「All-Out Training!」（花里みのり、★3）、「A Special Cheer!」（MEIKO、★4）、「A Chilling Prank!」（桃井愛莉、★4）、「A Familiar Scene」（日野森雫、★4）が追加されました。",
+            "10月11日には「Picking Up On Feelings!」（天馬咲希、★2）、「Sensing A Depth Of Feeling」（MEIKO、★3）、「Daily Routine」（日野森志歩、★4）、「How Does It Taste?」（望月穂波、★4）、「Waking To A Shock」（星乃一歌、★4）が追加されました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲が5曲追加され、8曲が変更されました。",
+            "「Abelia」は制作 Aliey:S、10月27日から追加されました。",
+            "「To be with you」は制作 YUZY、10月21日から追加されました。",
+            "「Pamela」は制作 Balloon、10月15日から追加されました。",
+            "「Kareshi No Jude」は制作 syudou、10月14日から追加されました。",
+            "「Star」は制作 Daibakuhasin、10月19日から追加されました。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "バーチャルライブが3件追加されました。「Honami's Birthday Show 2026」は10月25日から10月29日まで、「Blending Together, Just Like Before After Show」は10月21日から10月31日まで、「Connected by a Heartbeat After Show」は10月11日から10月21日まで開催です。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "スタンプが2件追加されました。「[Stamp] Shizuku: Come to where I am!」は日野森雫、「[Stamp] Ichika: It feels like I'm dreaming」は星乃一歌です。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が1192件追加されました。「Cordial Color」が追加されました。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具が5件追加されました。追加されたものに「Honami's Birthday Chair」「Honami's Birthday Garland」「Honami's Birthday Bouquet」「Honami's Birthday Balloons」があります。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が71件追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:24:24Z",
+      "headline": "새 이벤트 2개와 호나미의 생일 카드, 신곡 5곡이 추가된 업데이트입니다.",
+      "highlights": [
+        "\"Blending Together, Just Like Before\"와 \"Connected by a Heartbeat\" 이벤트가 추가되고 각 8화 스토리가 열렸습니다.",
+        "생일 캐릭터 모치즈키 호나미의 \"Happy Birthday! 2026\" 카드를 포함해 카드 11종이 추가되었습니다.",
+        "\"Abelia\", \"To be with you\", \"Pamela\", \"Kareshi No Jude\", \"Star\" 5곡이 추가되었습니다.",
+        "가챠 8종이 새로 열렸고, \"Honami Mochizuki Happy Birthday 2026 Gacha\" 등이 포함됩니다.",
+        "버추얼 라이브 3종과 생일 가구 5종이 추가되었습니다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "\"Connected by a Heartbeat\"가 10월 11일부터 10월 19일까지 진행됩니다.",
+            "\"Blending Together, Just Like Before\"가 10월 21일부터 10월 29일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "\"Connected by a Heartbeat\" 스토리가 8화로 추가되었습니다.",
+            "\"Blending Together, Just Like Before\" 스토리가 8화로 추가되었습니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"Follow My Heart Gacha\"가 10월 11일부터 10월 21일까지 열립니다.",
+            "\"Beginner's Memorial Select Gacha\"가 10월 11일부터 시작됩니다.",
+            "\"[It's Back] What Awaits After the Battle Gacha\"가 10월 16일부터 10월 25일까지 열립니다.",
+            "\"COLORFUL STAGE! Championship 2025 Premium Gift Gacha\"가 10월 18일부터 10월 27일까지 열립니다.",
+            "\"Honami Mochizuki Happy Birthday 2026 Gacha\"와 \"Honami Mochizuki Happy Birthday Memories Gacha\"가 10월 23일부터 10월 29일까지 열립니다.",
+            "\"Flowers Reflected in Eyes Gacha\"가 10월 21일부터 10월 31일까지, \"Happiness Package Gacha\"가 10월 27일부터 11월 5일까지 열립니다.",
+            "\"Beginner's Memorial Select Gacha\"는 2025년 10월 31일부터 10월 11일까지로 일정이 변경되었습니다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "모치즈키 호나미의 생일 카드 \"Happy Birthday! 2026\"이 10월 23일에 추가되었습니다.",
+            "10월 11일에는 호시노 이치카의 \"Waking To A Shock\", 모치즈키 호나미의 \"How Does It Taste?\", 히노모리 시호의 \"Daily Routine\" ★4 카드가 추가되었습니다.",
+            "10월 11일에는 텐마 사키의 \"Picking Up On Feelings!\" ★2 카드와 MEIKO의 \"Sensing A Depth Of Feeling\" ★3 카드도 추가되었습니다.",
+            "10월 21일에는 모모이 아이리의 \"A Chilling Prank!\", 히노모리 시즈쿠의 \"A Familiar Scene\", MEIKO의 \"A Special Cheer!\" ★4 카드가 추가되었습니다.",
+            "10월 21일에는 키리타니 하루카의 \"Joint Warm-Up\" ★2 카드와 하나사토 미노리의 \"All-Out Training!\" ★3 카드가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "\"Kareshi No Jude\"가 10월 14일에 추가되었으며 작곡은 syudou입니다.",
+            "\"Pamela\"가 10월 15일에 추가되었으며 작곡은 Balloon입니다.",
+            "\"Star\"가 10월 19일에 추가되었으며 작곡은 Daibakuhasin입니다.",
+            "\"To be with you\"가 10월 21일에 추가되었으며 작곡은 YUZY입니다.",
+            "\"Abelia\"가 10월 27일에 추가되었으며 작곡은 Aliey:S입니다.",
+            "기존 악곡 8곡의 정보도 수정되었습니다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "\"Connected by a Heartbeat After Show\"가 10월 11일부터 10월 21일까지 진행됩니다.",
+            "\"Blending Together, Just Like Before After Show\"가 10월 21일부터 10월 31일까지 진행됩니다.",
+            "\"Honami's Birthday Show 2026\"이 10월 25일부터 10월 29일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "히노모리 시즈쿠의 \"[Stamp] Shizuku: Come to where I am!\" 스탬프가 추가되었습니다.",
+            "호시노 이치카의 \"[Stamp] Ichika: It feels like I'm dreaming\" 스탬프가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 1192종이 추가되었으며, \"Cordial Color\"가 포함됩니다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 5종이 추가되었으며, \"Honami's Birthday Chair\", \"Honami's Birthday Garland\", \"Honami's Birthday Bouquet\", \"Honami's Birthday Balloons\"가 포함됩니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 71종이 추가되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "server": "en",
+  "sha": "fdc2352479a0fd0d8726246c4207d680792f6981",
+  "data_version": "6.1.51.20",
+  "committed_at": "2026-12-17T07:16:07Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:12:22Z",
+      "headline": "「2026 Christmas Premium Gift Gacha」于12月19日至12月31日开放，3D服装与MySEKAI家具也有新增。",
+      "highlights": [
+        "「2026 Christmas Premium Gift Gacha」于12月19日至12月31日开放。",
+        "新增3D服装「Peppermint Mariner」。",
+        "MySEKAI新增家具包括「Christmas Lights」「Christmas Wreath」「Christmas Presents」「Christmas Sleigh」。",
+        "「3★ or Higher Guaranteed Ticket Gacha」的开放时间现为11月10日至2027年1月11日。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "本次新增1个扭蛋，另有1个扭蛋的开放时间更新。",
+            "「2026 Christmas Premium Gift Gacha」于12月19日至12月31日开放。",
+            "「3★ or Higher Guaranteed Ticket Gacha」的开放时间现为11月10日至2027年1月11日。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "115首歌曲的内容有更新。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "本次新增208件3D服装，另有9件3D服装有更新。",
+            "其中「Peppermint Mariner」是新增服装之一。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "本次新增5件MySEKAI家具，包括「Christmas Lights」「Christmas Wreath」「Christmas Presents」「Christmas Sleigh」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "本次新增1个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:12:01Z",
+      "headline": "「2026 Christmas Premium Gift Gacha」於12月19日開放，並新增208件3D服裝與聖誕主題的MySEKAI家具。",
+      "highlights": [
+        "「2026 Christmas Premium Gift Gacha」於12月19日開放，至12月31日結束。",
+        "「3★ or Higher Guaranteed Ticket Gacha」的開放期間為11月10日至2027年1月11日。",
+        "新增208件3D服裝，包含「Peppermint Mariner」。",
+        "新增5件MySEKAI家具，包含「Christmas Lights」與「Christmas Wreath」。",
+        "樂曲有115項調整，並新增1項稱號。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "「2026 Christmas Premium Gift Gacha」於12月19日開放，至12月31日結束。",
+            "「3★ or Higher Guaranteed Ticket Gacha」的開放期間為11月10日至2027年1月11日。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲有115項調整。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "新增208件3D服裝，包含「Peppermint Mariner」。",
+            "另有9件3D服裝調整。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增5件MySEKAI家具，包含「Christmas Lights」、「Christmas Wreath」、「Christmas Presents」與「Christmas Sleigh」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增1項稱號。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:54:21Z",
+      "headline": "The update added the \"2026 Christmas Premium Gift Gacha\", new 3D costumes and MySEKAI fixtures, and modified songs.",
+      "highlights": [
+        "The \"2026 Christmas Premium Gift Gacha\" was added and runs December 19 to December 31.",
+        "208 3D costumes were added, including \"Peppermint Mariner\".",
+        "5 MySEKAI fixtures were added, including \"Christmas Lights\", \"Christmas Wreath\", \"Christmas Presents\" and \"Christmas Sleigh\".",
+        "The \"3★ or Higher Guaranteed Ticket Gacha\" was rescheduled to November 10 to January 11, 2027.",
+        "115 songs were modified, and 1 honor was added."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "1 gacha was added and 1 was modified.",
+            "The new \"2026 Christmas Premium Gift Gacha\" runs December 19 to December 31.",
+            "The \"3★ or Higher Guaranteed Ticket Gacha\" was rescheduled to November 10 to January 11, 2027."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "115 songs were modified."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "208 3D costumes were added and 9 were modified, including \"Peppermint Mariner\"."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "5 MySEKAI fixtures were added, including \"Christmas Lights\", \"Christmas Wreath\", \"Christmas Presents\" and \"Christmas Sleigh\"."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "1 honor was added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:54:24Z",
+      "headline": "「2026 Christmas Premium Gift Gacha」が追加され、12月19日から12月31日まで開催されます。クリスマス関連の3D衣装とマイセカイ家具も追加されました。",
+      "highlights": [
+        "「2026 Christmas Premium Gift Gacha」が追加されました。",
+        "「3★ or Higher Guaranteed Ticket Gacha」の開催期間が11月10日から2027年1月11日までになりました。",
+        "3D衣装に「Peppermint Mariner」が追加されました。",
+        "マイセカイ家具に「Christmas Lights」「Christmas Wreath」「Christmas Presents」「Christmas Sleigh」が追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャは1件追加され、1件の開催期間が変更されました。",
+            "「2026 Christmas Premium Gift Gacha」が追加されました。12月19日から12月31日まで開催されます。",
+            "「3★ or Higher Guaranteed Ticket Gacha」の開催期間は11月10日から2027年1月11日までになりました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲は115件が変更されました。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が208件追加され、9件が変更されました。",
+            "追加された衣装には「Peppermint Mariner」があります。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具が5件追加されました。",
+            "追加されたものには「Christmas Lights」「Christmas Wreath」「Christmas Presents」「Christmas Sleigh」があります。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が1件追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:54:26Z",
+      "headline": "\"2026 Christmas Premium Gift Gacha\"가 추가되고 3D 의상과 마이세카이 가구가 새로 추가됐다.",
+      "highlights": [
+        "\"2026 Christmas Premium Gift Gacha\"가 12월 19일부터 12월 31일까지 진행된다.",
+        "\"Peppermint Mariner\"가 3D 의상에 추가됐다.",
+        "\"Christmas Lights\", \"Christmas Wreath\", \"Christmas Presents\", \"Christmas Sleigh\"가 마이세카이 가구로 추가됐다.",
+        "\"3★ or Higher Guaranteed Ticket Gacha\"가 11월 10일부터 2027년 1월 11일까지 진행된다.",
+        "새 칭호가 추가됐다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 1종이 추가되고 1종이 수정됐다.",
+            "\"2026 Christmas Premium Gift Gacha\"가 추가되어 12월 19일부터 12월 31일까지 진행된다.",
+            "\"3★ or Higher Guaranteed Ticket Gacha\"는 일정이 변경되어 11월 10일부터 2027년 1월 11일까지 진행된다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 115곡이 수정됐다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 208종이 추가되고 9종이 수정됐다.",
+            "\"Peppermint Mariner\"가 추가됐다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 5종이 추가됐다.",
+            "\"Christmas Lights\", \"Christmas Wreath\", \"Christmas Presents\", \"Christmas Sleigh\"가 추가됐다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 1종이 추가됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

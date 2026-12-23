@@ -1,0 +1,53 @@
+{
+  "server": "jp",
+  "sha": "abe58c061cc7eb6a373e2e7bd60c82bfe55291a9",
+  "data_version": "7.1.0.95",
+  "committed_at": "2026-11-28T02:32:24Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T06:56:34Z",
+      "headline": "本次更新只改动了版本信息，没有新的游戏内容。",
+      "highlights": [
+        "数据版本：7.1.0.95"
+      ],
+      "sections": []
+    },
+    "zh-TW": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T06:56:34Z",
+      "headline": "本次更新只變更了版本資訊，沒有新的遊戲內容。",
+      "highlights": [
+        "資料版本：7.1.0.95"
+      ],
+      "sections": []
+    },
+    "en-US": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T06:56:34Z",
+      "headline": "Only the version information changed; there is no new game content.",
+      "highlights": [
+        "Data version: 7.1.0.95"
+      ],
+      "sections": []
+    },
+    "ja-JP": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T06:56:34Z",
+      "headline": "バージョン情報のみの更新で、新しいゲーム内容はありません。",
+      "highlights": [
+        "データバージョン：7.1.0.95"
+      ],
+      "sections": []
+    },
+    "ko-KR": {
+      "source": "fallback",
+      "generated_at": "2026-12-23T06:56:34Z",
+      "headline": "버전 정보만 변경되었으며 새로운 게임 콘텐츠는 없습니다.",
+      "highlights": [
+        "데이터 버전: 7.1.0.95"
+      ],
+      "sections": []
+    }
+  }
+}

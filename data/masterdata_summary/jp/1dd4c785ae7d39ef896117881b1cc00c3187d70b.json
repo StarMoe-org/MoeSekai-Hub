@@ -1,0 +1,351 @@
+{
+  "server": "jp",
+  "sha": "1dd4c785ae7d39ef896117881b1cc00c3187d70b",
+  "data_version": "7.1.0.52",
+  "committed_at": "2026-11-06T02:30:43Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:20:07Z",
+      "headline": "东云彰人的生日内容集中登场，包括生日卡牌、两项生日招募、生日演唱会与歌曲。",
+      "highlights": [
+        "生日卡牌「Happy Birthday！！2026」（东云彰人，生日）于11月8日登场。",
+        "两项生日招募「[东云彰人]HAPPY BIRTHDAY Memories招募」与「[东云彰人]HAPPY BIRTHDAY 2026招募」于11月8日至11月14日开放。",
+        "「HAPPY BIRTHDAY演唱会 彰人 2026」于11月10日至11月13日举办。",
+        "歌曲「Psi」由r-906创作、「寻星之旅♭♭」由原口沙輔创作，分别于11月6日与11月8日登场。",
+        "活动「第3届欢乐嘉年华测试活动」于11月9日至11月10日举办。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "新增1项活动：「第3届欢乐嘉年华测试活动」于11月9日至11月10日举办。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增2项扭蛋：「[东云彰人]HAPPY BIRTHDAY Memories招募」与「[东云彰人]HAPPY BIRTHDAY 2026招募」，均于11月8日至11月14日开放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "新增1张卡牌：「Happy Birthday！！2026」，角色东云彰人，稀有度为生日，于11月8日登场。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "新增2首歌曲：「Psi」由r-906创作，于11月6日登场。",
+            "「寻星之旅♭♭」由原口沙輔创作，于11月8日登场。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "新增1场虚拟演唱会：「HAPPY BIRTHDAY演唱会 彰人 2026」于11月10日至11月13日举办。",
+            "另有1场虚拟演唱会的信息有调整。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增5件MySEKAI家具，包括「バースデーアーチ '26（彰人）」、「バースデーネームブロック '26（彰人）」、「バースデーブーケ '26（彰人）」与「バースデーバルーン '26（彰人）」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增5个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:20:11Z",
+      "headline": "「東雲彰人」的生日相關內容登場，包含轉蛋、卡片、虛擬演唱會與MySEKAI家具，另新增樂曲與活動。",
+      "highlights": [
+        "「[東雲彰人]HAPPY BIRTHDAYメモリーズガチャ」與「[東雲彰人]HAPPY BIRTHDAY2026ガチャ」於11月8日至11月14日開放。",
+        "卡片「Happy Birthday！！2026」（東雲彰人，稀有度生日）於11月8日登場。",
+        "樂曲「プシ」由r-906創作，於11月6日登場；「星を探して♭♭」由原口沙輔創作，於11月8日登場。",
+        "活動「第3回チアフルカーニバルイベントテストイベント」於11月9日至11月10日舉辦。",
+        "虛擬演唱會「HAPPY BIRTHDAYライブ 彰人 2026」於11月10日至11月13日舉辦。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "新增1個活動：「第3回チアフルカーニバルイベントテストイベント」於11月9日至11月10日舉辦。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "新增2個轉蛋。",
+            "「[東雲彰人]HAPPY BIRTHDAYメモリーズガチャ」於11月8日至11月14日開放。",
+            "「[東雲彰人]HAPPY BIRTHDAY2026ガチャ」於11月8日至11月14日開放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "新增1張卡片「Happy Birthday！！2026」，角色為東雲彰人，稀有度為生日，於11月8日登場。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "新增2首樂曲。",
+            "「プシ」由r-906創作，於11月6日登場。",
+            "「星を探して♭♭」由原口沙輔創作，於11月8日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "新增1場虛擬演唱會「HAPPY BIRTHDAYライブ 彰人 2026」，於11月10日至11月13日舉辦。",
+            "另有1場虛擬演唱會的舉辦日期有所變更。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增5件MySEKAI家具，包含「バースデーアーチ '26（彰人）」、「バースデーネームブロック '26（彰人）」、「バースデーブーケ '26（彰人）」、「バースデーバルーン '26（彰人）」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增5個稱號。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:02:25Z",
+      "headline": "Akito Shinonome's birthday brings a new card, two gachas and a virtual live, along with two new songs and a new event.",
+      "highlights": [
+        "A new Birthday card, \"Happy Birthday！！2026\" for Akito Shinonome, arrived on November 8.",
+        "Two birthday gachas for Akito Shinonome ran from November 8 to November 14.",
+        "Two new songs were added: \"プシ\" by r-906 and \"星を探して♭♭\" by 原口沙輔.",
+        "The virtual live \"HAPPY BIRTHDAYライブ 彰人 2026\" was added, running from November 10 to November 13.",
+        "One new event, \"第3回チアフルカーニバルイベントテストイベント\", was added for November 9 to November 10."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "One event was added: \"第3回チアフルカーニバルイベントテストイベント\", running from November 9 to November 10."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Two gachas were added, both running from November 8 to November 14.",
+            "They are \"[東雲彰人]HAPPY BIRTHDAYメモリーズガチャ\" and \"[東雲彰人]HAPPY BIRTHDAY2026ガチャ\"."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "One card was added: \"Happy Birthday！！2026\", a Birthday rarity card for Akito Shinonome, starting November 8."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "Two songs were added.",
+            "\"プシ\", written by r-906, was added on November 6.",
+            "\"星を探して♭♭\", written by 原口沙輔, was added on November 8."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "\"HAPPY BIRTHDAYライブ 彰人 2026\" was added and runs from November 10 to November 13.",
+            "One other virtual live was modified."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "Five MySEKAI fixtures were added, including \"バースデーアーチ '26（彰人）\" and \"バースデーネームブロック '26（彰人）\".",
+            "Also new are \"バースデーブーケ '26（彰人）\" and \"バースデーバルーン '26（彰人）\"."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "Five honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:02:26Z",
+      "headline": "東雲彰人の誕生日に合わせて、ガチャやカード、バーチャルライブなどが追加されました。",
+      "highlights": [
+        "「[東雲彰人]HAPPY BIRTHDAY2026ガチャ」と「[東雲彰人]HAPPY BIRTHDAYメモリーズガチャ」が11月8日から11月14日まで開催。",
+        "バースデーカード「Happy Birthday！！2026」（東雲彰人）が11月8日に追加。",
+        "バーチャルライブ「HAPPY BIRTHDAYライブ 彰人 2026」が11月10日から11月13日まで開催。",
+        "楽曲「プシ」と「星を探して♭♭」が追加。",
+        "イベント「第3回チアフルカーニバルイベントテストイベント」が11月9日から11月10日まで開催。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "「第3回チアフルカーニバルイベントテストイベント」が11月9日から11月10日まで開催されます。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「[東雲彰人]HAPPY BIRTHDAYメモリーズガチャ」が11月8日から11月14日まで開催されます。",
+            "「[東雲彰人]HAPPY BIRTHDAY2026ガチャ」が11月8日から11月14日まで開催されます。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "「Happy Birthday！！2026」が追加されました。キャラクターは東雲彰人、レアリティはバースデーで、11月8日からの登場です。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "「プシ」が追加されました。制作はr-906で、11月6日からの登場です。",
+            "「星を探して♭♭」が追加されました。制作は原口沙輔で、11月8日からの登場です。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "「HAPPY BIRTHDAYライブ 彰人 2026」が11月10日から11月13日まで開催されます。",
+            "バーチャルライブは1件が追加され、1件が変更されました。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具が5点追加されました。",
+            "「バースデーアーチ '26（彰人）」、「バースデーネームブロック '26（彰人）」、「バースデーブーケ '26（彰人）」、「バースデーバルーン '26（彰人）」などが追加されました。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が5点追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:02:34Z",
+      "headline": "시노노메 아키토의 생일 기념 카드와 가챠, 버추얼 라이브가 추가되고 신곡 두 곡이 새로 들어왔습니다.",
+      "highlights": [
+        "시노노메 아키토의 생일 카드 \"Happy Birthday！！2026\"가 11월 8일 추가되었습니다.",
+        "생일 기념 가챠 \"[東雲彰人]HAPPY BIRTHDAYメモリーズガチャ\"와 \"[東雲彰人]HAPPY BIRTHDAY2026ガチャ\"가 11월 8일부터 11월 14일까지 진행됩니다.",
+        "신곡 \"プシ\"(작곡 r-906)가 11월 6일, \"星を探して♭♭\"(작곡 原口沙輔)가 11월 8일 추가되었습니다.",
+        "\"HAPPY BIRTHDAYライブ 彰人 2026\" 버추얼 라이브가 11월 10일부터 11월 13일까지 열립니다.",
+        "\"第3回チアフルカーニバルイベントテストイベント\"가 11월 9일부터 11월 10일까지 진행됩니다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "\"第3回チアフルカーニバルイベントテストイベント\" 1종이 추가되었습니다.",
+            "진행 기간은 11월 9일부터 11월 10일까지입니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 2종이 추가되었습니다.",
+            "\"[東雲彰人]HAPPY BIRTHDAYメモリーズガチャ\"와 \"[東雲彰人]HAPPY BIRTHDAY2026ガチャ\"이며, 모두 11월 8일부터 11월 14일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "카드 1종이 추가되었습니다.",
+            "시노노메 아키토의 생일 등급 카드 \"Happy Birthday！！2026\"이며, 11월 8일부터 등장합니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 2종이 추가되었습니다.",
+            "\"プシ\"는 작곡 r-906, 11월 6일 추가되었습니다.",
+            "\"星を探して♭♭\"는 작곡 原口沙輔, 11월 8일 추가되었습니다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "버추얼 라이브 1종이 추가되고 1종이 변경되었습니다.",
+            "\"HAPPY BIRTHDAYライブ 彰人 2026\"가 11월 10일부터 11월 13일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 5종이 추가되었습니다.",
+            "\"バースデーアーチ '26（彰人）\", \"バースデーネームブロック '26（彰人）\", \"バースデーブーケ '26（彰人）\", \"バースデーバルーン '26（彰人）\"가 포함되었습니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 5종이 추가되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

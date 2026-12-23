@@ -1,0 +1,241 @@
+{
+  "server": "en",
+  "sha": "bae4d8966794379d3507fc8600659c38eb4ec35a",
+  "data_version": "6.1.50.50",
+  "committed_at": "2026-12-07T07:16:22Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:13:55Z",
+      "headline": "「5th Anniversary Premium Gift Gacha」开放，歌曲「Always With You」登场，并新增7张贴纸与208件3D服装。",
+      "highlights": [
+        "「5th Anniversary Premium Gift Gacha」于12月7日至12月18日开放。",
+        "歌曲「Always With You」由Crusher创作，于12月7日登场。",
+        "新增7张贴纸。",
+        "新增208件3D服装，其中有「VIRTUAL ROCK☆STAR」。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "「5th Anniversary Premium Gift Gacha」于12月7日至12月18日开放。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "歌曲「Always With You」由Crusher创作，于12月7日登场。",
+            "另有96首歌曲有更新。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "新增7张贴纸，其中有镜音连的「[Stamp] Len: Merry X'mas!」与镜音铃的「[Stamp] Rin: Let's sing together!」。",
+            "朝比奈真冬的「[Stamp] Mafuyu: It's cold...」。",
+            "凤笑梦的「[Stamp] Emu: Santa's here~ Ho Ho Ho」。",
+            "白石杏的「[Stamp] An: Wanna warm up?」。",
+            "桐谷遥的「[Stamp] Haruka: Have some cake♪」。",
+            "天马咲希的「[Stamp] Saki: This is for you!」。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增208件3D服装，其中有「VIRTUAL ROCK☆STAR」。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:14:07Z",
+      "headline": "轉蛋「5th Anniversary Premium Gift Gacha」於12月7日至12月18日開放，樂曲「Always With You」於12月7日登場，並新增貼圖與3D服裝。",
+      "highlights": [
+        "「5th Anniversary Premium Gift Gacha」於12月7日至12月18日開放。",
+        "樂曲「Always With You」由Crusher創作，於12月7日登場。",
+        "樂曲新增1首並修改96首。",
+        "新增7張貼圖，其中有「[Stamp] Len: Merry X'mas!」與「[Stamp] Rin: Let's sing together!」。",
+        "新增208件3D服裝，包含「VIRTUAL ROCK☆STAR」。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "新增1項轉蛋：「5th Anniversary Premium Gift Gacha」於12月7日至12月18日開放。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲新增1首，修改96首。",
+            "「Always With You」由Crusher創作，於12月7日登場。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "新增7張貼圖。",
+            "新增鏡音連的「[Stamp] Len: Merry X'mas!」、鏡音鈴的「[Stamp] Rin: Let's sing together!」、朝比奈真冬的「[Stamp] Mafuyu: It's cold...」、鳳笑夢的「[Stamp] Emu: Santa's here~ Ho Ho Ho」、白石杏的「[Stamp] An: Wanna warm up?」、桐谷遙的「[Stamp] Haruka: Have some cake♪」與天馬咲希的「[Stamp] Saki: This is for you!」。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "新增208件3D服裝，包含「VIRTUAL ROCK☆STAR」。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:55:06Z",
+      "headline": "The update added the \"5th Anniversary Premium Gift Gacha\" and the song \"Always With You\".",
+      "highlights": [
+        "The \"5th Anniversary Premium Gift Gacha\" runs from December 7 to December 18.",
+        "The song \"Always With You\", written by Crusher, was added starting December 7.",
+        "New stamps include \"[Stamp] Len: Merry X'mas!\" for Kagamine Len and \"[Stamp] Emu: Santa's here~ Ho Ho Ho\" for Emu Otori.",
+        "New 3D costumes include \"VIRTUAL ROCK☆STAR\"."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Added 1 gacha: the \"5th Anniversary Premium Gift Gacha\", running from December 7 to December 18."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "Added 1 song: \"Always With You\", written by Crusher, starting December 7.",
+            "Modified 96 songs."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "Added 7 stamps.",
+            "\"[Stamp] Len: Merry X'mas!\" for Kagamine Len and \"[Stamp] Rin: Let's sing together!\" for Kagamine Rin.",
+            "\"[Stamp] Mafuyu: It's cold...\" for Mafuyu Asahina and \"[Stamp] Emu: Santa's here~ Ho Ho Ho\" for Emu Otori.",
+            "\"[Stamp] An: Wanna warm up?\" for An Shiraishi.",
+            "\"[Stamp] Haruka: Have some cake♪\" for Haruka Kiritani.",
+            "\"[Stamp] Saki: This is for you!\" for Saki Tenma."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "Added 208 3D costumes, including \"VIRTUAL ROCK☆STAR\"."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:55:18Z",
+      "headline": "「5th Anniversary Premium Gift Gacha」が12月7日から12月18日まで開催され、楽曲「Always With You」、7種類のスタンプ、208種類の3D衣装が追加されました。",
+      "highlights": [
+        "「5th Anniversary Premium Gift Gacha」が12月7日から12月18日まで開催されます。",
+        "楽曲「Always With You」が追加されました。制作はCrusher、12月7日からです。",
+        "「[Stamp] Len: Merry X'mas!」を含む7種類のスタンプが追加されました。",
+        "「VIRTUAL ROCK☆STAR」を含む208種類の3D衣装が追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「5th Anniversary Premium Gift Gacha」が追加されました。12月7日から12月18日まで開催されます。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲が1曲追加され、96曲が変更されました。",
+            "追加された楽曲は「Always With You」で、制作はCrusher、12月7日からです。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "スタンプが7種類追加されました。",
+            "追加されたスタンプは「[Stamp] Len: Merry X'mas!」（鏡音レン）、「[Stamp] Rin: Let's sing together!」（鏡音リン）、「[Stamp] Mafuyu: It's cold...」（朝比奈まふゆ）、「[Stamp] Emu: Santa's here~ Ho Ho Ho」（鳳えむ）、「[Stamp] An: Wanna warm up?」（白石杏）、「[Stamp] Haruka: Have some cake♪」（桐谷遥）、「[Stamp] Saki: This is for you!」（天馬咲希）です。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が208種類追加されました。追加された衣装には「VIRTUAL ROCK☆STAR」があります。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:55:15Z",
+      "headline": "\"5th Anniversary Premium Gift Gacha\"가 12월 7일부터 12월 18일까지 진행되고, 신곡 \"Always With You\"와 스탬프 7종, 3D 의상 208종이 추가됐다.",
+      "highlights": [
+        "\"5th Anniversary Premium Gift Gacha\"가 12월 7일부터 12월 18일까지 진행된다.",
+        "신곡 \"Always With You\"가 추가됐고 작곡은 Crusher이며, 12월 7일부터다.",
+        "스탬프 7종이 새로 추가됐다.",
+        "3D 의상 208종이 추가됐으며 \"VIRTUAL ROCK☆STAR\"가 포함됐다.",
+        "악곡 96곡이 수정됐다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"5th Anniversary Premium Gift Gacha\"가 12월 7일부터 12월 18일까지 진행된다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "\"Always With You\"가 추가됐고 작곡은 Crusher이며, 12월 7일부터다.",
+            "악곡 96곡이 수정됐다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "\"카가미네 렌\"의 \"[Stamp] Len: Merry X'mas!\"와 \"카가미네 린\"의 \"[Stamp] Rin: Let's sing together!\"를 포함해 스탬프 7종이 추가됐다.",
+            "\"아사히나 마후유\"의 \"[Stamp] Mafuyu: It's cold...\"와 \"오오토리 에무\"의 \"[Stamp] Emu: Santa's here~ Ho Ho Ho\"가 추가됐다.",
+            "\"시라이시 안\"의 \"[Stamp] An: Wanna warm up?\"와 \"키리타니 하루카\"의 \"[Stamp] Haruka: Have some cake♪\"가 추가됐다.",
+            "\"텐마 사키\"의 \"[Stamp] Saki: This is for you!\"가 추가됐다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 208종이 추가됐다.",
+            "\"VIRTUAL ROCK☆STAR\" 의상이 추가됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

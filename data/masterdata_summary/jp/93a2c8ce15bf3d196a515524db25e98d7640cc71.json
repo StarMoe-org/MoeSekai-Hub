@@ -1,0 +1,185 @@
+{
+  "server": "jp",
+  "sha": "93a2c8ce15bf3d196a515524db25e98d7640cc71",
+  "data_version": "7.2.0.22",
+  "committed_at": "2026-12-18T02:30:50Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:11:47Z",
+      "headline": "「[FEEL Pure Harmony 举办纪念]高级礼物招募」将于12月19日至12月28日开放，同时新增208款3D服装与17件MySEKAI家具。",
+      "highlights": [
+        "新增扭蛋「[FEEL Pure Harmony 举办纪念]高级礼物招募」，于12月19日至12月28日开放。",
+        "新增208款3D服装，包括「Pure Glorious Melody（メンズ）」。",
+        "新增17件MySEKAI家具，包括「氷のブロック 2x2」「氷のブロック 1x1」等。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增1个扭蛋「[FEEL Pure Harmony 举办纪念]高级礼物招募」，于12月19日至12月28日开放。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增208款3D服装，其中包括「Pure Glorious Melody（メンズ）」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增17件MySEKAI家具，其中包括「氷のブロック 2x2」「氷のブロック 1x1」「アイスガーデンの氷のラグ」「アイスガーデンの氷水のラグ」。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:11:56Z",
+      "headline": "「[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ」於12月19日至12月28日開放，並新增3D服裝與MySEKAI家具。",
+      "highlights": [
+        "「[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ」於12月19日至12月28日開放。",
+        "3D服裝新增「Pure Glorious Melody（メンズ）」。",
+        "MySEKAI家具新增「氷のブロック 2x2」、「氷のブロック 1x1」、「アイスガーデンの氷のラグ」與「アイスガーデンの氷水のラグ」。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "轉蛋新增1個，「[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ」於12月19日至12月28日開放。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "3D服裝新增208件，包含「Pure Glorious Melody（メンズ）」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "MySEKAI家具新增17件，包含「氷のブロック 2x2」、「氷のブロック 1x1」、「アイスガーデンの氷のラグ」與「アイスガーデンの氷水のラグ」。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:51:57Z",
+      "headline": "A new premium present gacha and 208 new 3D costumes arrived, along with 17 new MySEKAI fixtures.",
+      "highlights": [
+        "A new gacha, \"[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ\", ran from December 19 to December 28.",
+        "208 3D costumes were added, including \"Pure Glorious Melody（メンズ）\".",
+        "17 MySEKAI fixtures were added, including \"氷のブロック 2x2\" and \"アイスガーデンの氷のラグ\"."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "\"[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ\" was added, running from December 19 to December 28."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "208 3D costumes were added.",
+            "\"Pure Glorious Melody（メンズ）\" is among the new costumes."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "17 MySEKAI fixtures were added.",
+            "The new fixtures include \"氷のブロック 2x2\" and \"氷のブロック 1x1\".",
+            "\"アイスガーデンの氷のラグ\" and \"アイスガーデンの氷水のラグ\" were also added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:52:13Z",
+      "headline": "「[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ」が12月19日から12月28日まで開催され、3D衣装とマイセカイ家具が追加されました。",
+      "highlights": [
+        "ガチャ「[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ」が12月19日から12月28日まで開催。",
+        "3D衣装「Pure Glorious Melody（メンズ）」が追加されました。",
+        "マイセカイ家具「氷のブロック 2x2」「氷のブロック 1x1」「アイスガーデンの氷のラグ」「アイスガーデンの氷水のラグ」が追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャが1件追加されました。「[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ」が12月19日から12月28日まで開催。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が208点追加されました。",
+            "「Pure Glorious Melody（メンズ）」が追加されました。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具が17点追加されました。",
+            "追加された家具には「氷のブロック 2x2」「氷のブロック 1x1」「アイスガーデンの氷のラグ」「アイスガーデンの氷水のラグ」が含まれました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:52:01Z",
+      "headline": "일본 서버에 3D 의상 208종과 마이세카이 가구 17종이 새로 추가되고, 가챠 1종이 열렸습니다.",
+      "highlights": [
+        "3D 의상 208종이 새로 추가되었습니다.",
+        "마이세카이 가구 17종이 새로 추가되었습니다.",
+        "\"[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ\"가 12월 19일부터 12월 28일까지 진행됩니다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ\"가 추가되어 12월 19일부터 12월 28일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 208종이 추가되었습니다.",
+            "\"Pure Glorious Melody（メンズ）\"가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 17종이 추가되었습니다.",
+            "\"氷のブロック 2x2\", \"氷のブロック 1x1\", \"アイスガーデンの氷のラグ\", \"アイスガーデンの氷水のラグ\" 등이 추가되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

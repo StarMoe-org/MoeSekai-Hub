@@ -1,0 +1,104 @@
+{
+  "server": "en",
+  "sha": "8171583bf8527378ddf734e95c2cf4fbb923df4f",
+  "data_version": "6.0.1.11",
+  "committed_at": "2026-10-15T10:44:27Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:23:16Z",
+      "headline": "本次更新对135首歌曲进行了调整。",
+      "highlights": [
+        "歌曲部分共有135首发生调整。",
+        "调整内容已随本次更新生效。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "歌曲部分共有135首发生调整。",
+            "调整后的内容已随本次更新生效。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:23:23Z",
+      "headline": "本次更新已調整樂曲資料共135項。",
+      "highlights": [
+        "調整範圍集中在樂曲資料。",
+        "樂曲分類內容出現調整。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲資料出現調整。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:06:07Z",
+      "headline": "The update modified 135 songs.",
+      "highlights": [
+        "135 songs were modified.",
+        "The affected group is Songs."
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "135 songs were modified."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:06:12Z",
+      "headline": "楽曲135件のデータが更新されました。",
+      "highlights": [
+        "楽曲グループの更新が反映されました。",
+        "更新の対象は楽曲情報です。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲に関するデータが更新されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:06:15Z",
+      "headline": "글로벌 서버에서 악곡 135개의 정보가 수정됐다.",
+      "highlights": [
+        "악곡 정보가 수정됐다.",
+        "수정된 악곡 정보가 게임에 반영됐다."
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 정보가 수정됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

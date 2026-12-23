@@ -1,0 +1,410 @@
+{
+  "server": "cn",
+  "sha": "625e6dec0038c30e0d7fed5dcac0e2c5b5f9c198",
+  "data_version": "6.4.1.4",
+  "committed_at": "2026-10-28T12:27:23Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:21:10Z",
+      "headline": "本次更新新增6首歌曲、208件3D服装和11件MySEKAI家具，并有12个新招募开放。",
+      "highlights": [
+        "新增6首歌曲，其中「ルマ」于11月3日登场，「ロケットサイダー」于11月11日登场。",
+        "新增208件3D服装和11件MySEKAI家具。",
+        "新增12个招募，包括「[侦探]服装特惠招募」与「[居家]服装特惠招募」。",
+        "「超越自我的主角」于11月10日至11月18日举办。",
+        "「缤纷月卡招募」调整至10月6日至11月3日开放。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "「超越自我的主角」于11月10日至11月18日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "活动剧情有1处调整。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "共新增12个招募、调整12个、移除5个。",
+            "「[Trick or treat]★4成员必出招募」于10月30日至11月22日开放，「欢乐礼物包招募」于10月30日至11月8日开放。",
+            "「[侦探]服装特惠招募」于11月14日至11月28日开放，「[居家]服装特惠招募」于11月28日至12月12日开放。",
+            "「[复刻]交错「世界」的梦幻祭招募」于11月7日至11月22日开放，「[复刻][初音未来：缤纷舞台×偶像梦幻祭2联动纪念]高级礼物招募」于11月7日至11月22日开放，「[复刻]新春·盛放的魅力之花招募」于11月7日至11月21日开放，「[复刻]奏响心愿的行进乐队巡游招募」于11月21日至12月5日开放。",
+            "「[镜音连]HAPPY ANNIVERSARY Memories招募」「[镜音连]HAPPY ANNIVERSARY 2026招募」「[镜音铃]HAPPY ANNIVERSARY Memories招募」「[镜音铃]HAPPY ANNIVERSARY 2026招募」均于12月23日至12月29日开放。",
+            "「缤纷月卡招募」调整至10月6日至11月3日开放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "卡牌有2处调整。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "共新增6首歌曲，另有40首歌曲调整。",
+            "「ルマ」由かいりきベア创作，于11月3日登场。",
+            "「ロケットサイダー」由ナユタン星人创作，于11月11日登场。",
+            "「金時計」由TakoyakiKZY创作，于11月14日登场。",
+            "「怪獣になりたい」由Sakuzyo创作，于11月21日登场，「IMAWANOKIWA」由いよわ创作，于11月22日登场，「0.0000034」由むさぬりゆ创作，于11月23日登场。",
+            "「ファイター」由jon-YAKITORY创作，调整至11月20日登场。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "虚拟演唱会有1处调整。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增208件3D服装。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "共新增11件MySEKAI家具。",
+            "新增家具包括「猫猫花箱座椅」「爱心樱花拱门」「爱心樱花树」「向阳午后的向日葵」。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:21:36Z",
+      "headline": "本次更新帶來新樂曲、新轉蛋、大量3D服裝與MySEKAI家具，並調整活動與轉蛋檔期。",
+      "highlights": [
+        "樂曲「0.0000034」、「金時計」、「怪獣になりたい」、「ロケットサイダー」、「ルマ」與「IMAWANOKIWA」登場。",
+        "轉蛋「[居家]服装特惠招募」與「[侦探]服装特惠招募」開放。",
+        "活動「超越自我的主角」調整為11月10日至11月18日舉辦。",
+        "MySEKAI家具新增「猫猫花箱座椅」、「爱心樱花拱门」、「爱心樱花树」與「向阳午后的向日葵」。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "活動有1項檔期調整：「超越自我的主角」調整為11月10日至11月18日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "活動劇情有1項調整。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "轉蛋新增12項、調整12項、移除5項。",
+            "「[居家]服装特惠招募」於11月28日至12月12日開放；「[侦探]服装特惠招募」於11月14日至11月28日開放。",
+            "「[Trick or treat]★4成员必出招募」於10月30日至11月22日開放；「[复刻]交错「世界」的梦幻祭招募」於11月7日至11月22日開放。",
+            "「[镜音连]HAPPY ANNIVERSARY Memories招募」與「[镜音连]HAPPY ANNIVERSARY 2026招募」於12月23日至12月29日開放。",
+            "「[镜音铃]HAPPY ANNIVERSARY Memories招募」與「[镜音铃]HAPPY ANNIVERSARY 2026招募」於12月23日至12月29日開放。",
+            "「欢乐礼物包招募」於10月30日至11月8日開放；「缤纷月卡招募」調整為10月6日至11月3日開放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "卡片有2項調整。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲新增6首、調整40首。",
+            "「0.0000034」由むさぬりゆ創作，於11月23日登場。",
+            "「金時計」由TakoyakiKZY創作，於11月14日登場。",
+            "「怪獣になりたい」由Sakuzyo創作，於11月21日登場。",
+            "「ロケットサイダー」由ナユタン星人創作，於11月11日登場；「ルマ」由かいりきベア創作，於11月3日登場。",
+            "「IMAWANOKIWA」由いよわ創作，於11月22日登場；「ファイター」由jon-YAKITORY創作，調整為11月20日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "虛擬演唱會有1項調整。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "3D服裝新增208件。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "MySEKAI家具新增11件。",
+            "「猫猫花箱座椅」、「爱心樱花拱门」、「爱心樱花树」與「向阳午后的向日葵」皆為新家具。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:21:48Z",
+      "headline": "New songs and gachas arrived, the event \"超越自我的主角\" was rescheduled, and new 3D costumes and MySEKAI fixtures were added.",
+      "highlights": [
+        "Six songs were added: \"0.0000034\", \"金時計\", \"怪獣になりたい\", \"ロケットサイダー\", \"ルマ\" and \"IMAWANOKIWA\".",
+        "New gachas were added, with names \"[居家]服装特惠招募\" and \"[侦探]服装特惠招募\".",
+        "The event \"超越自我的主角\" was rescheduled to November 10 through November 18.",
+        "New 3D costumes were added.",
+        "New MySEKAI fixtures were added, with names \"猫猫花箱座椅\" and \"爱心樱花拱门\"."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "The event \"超越自我的主角\" was rescheduled to November 10 through November 18."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "One event story was modified."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "The update added 12 gachas, modified 12 and removed 5.",
+            "Added gachas: \"[居家]服装特惠招募\" (November 28 to December 12), \"[侦探]服装特惠招募\" (November 14 to November 28), \"[Trick or treat]★4成员必出招募\" (October 30 to November 22), and \"[复刻]交错「世界」的梦幻祭招募\" (November 7 to November 22).",
+            "Added anniversary gachas: \"[镜音连]HAPPY ANNIVERSARY Memories招募\", \"[镜音连]HAPPY ANNIVERSARY 2026招募\", \"[镜音铃]HAPPY ANNIVERSARY Memories招募\" and \"[镜音铃]HAPPY ANNIVERSARY 2026招募\", all from December 23 to December 29.",
+            "Added gachas: \"欢乐礼物包招募\" (October 30 to November 8), \"[复刻]奏响心愿的行进乐队巡游招募\" (November 21 to December 5), \"[复刻][初音未来：缤纷舞台×偶像梦幻祭2联动纪念]高级礼物招募\" (November 7 to November 22), and \"[复刻]新春·盛放的魅力之花招募\" (November 7 to November 21).",
+            "\"缤纷月卡招募\" was rescheduled to October 6 through November 3."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "Two cards were modified."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "The update modified 40 songs.",
+            "\"0.0000034\" by むさぬりゆ was added on November 23, and \"金時計\" by TakoyakiKZY was added on November 14.",
+            "\"怪獣になりたい\" by Sakuzyo was added on November 21, and \"ロケットサイダー\" by ナユタン星人 was added on November 11.",
+            "\"ルマ\" by かいりきベア was added on November 3, and \"IMAWANOKIWA\" by いよわ was added on November 22.",
+            "\"ファイター\" by jon-YAKITORY was rescheduled to November 20."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "One virtual live was modified."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "208 3D costumes were added."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "The update added 11 MySEKAI fixtures.",
+            "New fixture names were \"猫猫花箱座椅\", \"爱心樱花拱门\", \"爱心樱花树\" and \"向阳午后的向日葵\"."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:44:27Z",
+      "headline": "楽曲6曲とガチャ12種類が追加され、イベント「超越自我的主角」の開催期間が11月10日から11月18日までに変更されました。",
+      "highlights": [
+        "「ルマ」「金時計」「IMAWANOKIWA」など楽曲6曲が追加されました。",
+        "ガチャ12種類が追加され、5種類が一覧から削除されました。",
+        "「超越自我的主角」は11月10日から11月18日まで開催されます。",
+        "3D衣装208点とマイセカイ家具11点が追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "「超越自我的主角」は11月10日から11月18日まで開催されます。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "イベントストーリー1件が更新されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャ12種類が追加されました。",
+            "「[居家]服装特惠招募」は11月28日から12月12日まで、「[侦探]服装特惠招募」は11月14日から11月28日まで開催されます。",
+            "「[Trick or treat]★4成员必出招募」は10月30日から11月22日まで、「欢乐礼物包招募」は10月30日から11月8日まで開催されます。",
+            "「[复刻]交错「世界」的梦幻祭招募」は11月7日から11月22日まで、「[复刻]奏响心愿的行进乐队巡游招募」は11月21日から12月5日まで、「[复刻][初音未来：缤纷舞台×偶像梦幻祭2联动纪念]高级礼物招募」は11月7日から11月22日まで、「[复刻]新春·盛放的魅力之花招募」は11月7日から11月21日まで開催されます。",
+            "「[镜音连]HAPPY ANNIVERSARY Memories招募」「[镜音连]HAPPY ANNIVERSARY 2026招募」「[镜音铃]HAPPY ANNIVERSARY Memories招募」「[镜音铃]HAPPY ANNIVERSARY 2026招募」は12月23日から12月29日まで開催されます。",
+            "「缤纷月卡招募」は10月6日から11月3日まで開催されます。5種類のガチャが一覧から削除されました。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "カード2件が更新されました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "「ルマ」（制作：かいりきベア）が11月3日から追加されました。",
+            "「ロケットサイダー」（制作：ナユタン星人）が11月11日から追加されました。",
+            "「金時計」（制作：TakoyakiKZY）が11月14日から、「怪獣になりたい」（制作：Sakuzyo）が11月21日から追加されました。",
+            "「IMAWANOKIWA」（制作：いよわ）が11月22日から追加されました。",
+            "「0.0000034」（制作：むさぬりゆ）が11月23日から追加されました。",
+            "「ファイター」（制作：jon-YAKITORY）は11月20日からの日程に変更されました。楽曲40件が更新されました。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "バーチャルライブ1件が更新されました。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装208点が追加されました。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具11点が追加されました。",
+            "「猫猫花箱座椅」「爱心樱花拱门」「爱心樱花树」「向阳午后的向日葵」などが追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:21:55Z",
+      "headline": "중국 서버에 새 가챠와 악곡이 추가되고 이벤트 \"超越自我的主角\" 일정이 변경됐다.",
+      "highlights": [
+        "새 가챠 \"[居家]服装特惠招募\", \"[侦探]服装特惠招募\", \"[Trick or treat]★4成员必出招募\"가 추가됐다.",
+        "신곡 \"0.0000034\", \"金時計\", \"怪獣になりたい\", \"ロケットサイダー\", \"ルマ\", \"IMAWANOKIWA\"가 추가됐다.",
+        "이벤트 \"超越自我的主角\" 일정이 11월 10일부터 11월 18일까지로 변경됐다.",
+        "3D 의상이 새로 추가됐다.",
+        "마이세카이 가구 \"猫猫花箱座椅\", \"爱心樱花拱门\", \"爱心樱花树\", \"向阳午后的向日葵\"가 추가됐다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "변경된 이벤트 1종은 \"超越自我的主角\"이며, 일정은 11월 10일부터 11월 18일까지이다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "이벤트 스토리 1종이 변경됐다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠는 12종이 추가되고 12종이 변경됐으며 5종이 제외됐다.",
+            "추가된 가챠에는 \"[居家]服装特惠招募\"(11월 28일~12월 12일), \"[侦探]服装特惠招募\"(11월 14일~11월 28일), \"[Trick or treat]★4成员必出招募\"(10월 30일~11월 22일), \"[复刻]交错「世界」的梦幻祭招募\"(11월 7일~11월 22일)가 있다.",
+            "추가된 가챠에는 \"[镜音连]HAPPY ANNIVERSARY Memories招募\"(12월 23일~12월 29일), \"[镜音连]HAPPY ANNIVERSARY 2026招募\"(12월 23일~12월 29일), \"[镜音铃]HAPPY ANNIVERSARY Memories招募\"(12월 23일~12월 29일), \"[镜音铃]HAPPY ANNIVERSARY 2026招募\"(12월 23일~12월 29일)가 있다.",
+            "추가된 가챠에는 \"欢乐礼物包招募\"(10월 30일~11월 8일), \"[复刻]奏响心愿的行进乐队巡游招募\"(11월 21일~12월 5일), \"[复刻][初音未来：缤纷舞台×偶像梦幻祭2联动纪念]高级礼物招募\"(11월 7일~11월 22일), \"[复刻]新春·盛放的魅力之花招募\"(11월 7일~11월 21일)가 있다.",
+            "\"缤纷月卡招募\" 일정은 10월 6일부터 11월 3일까지로 변경됐다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "카드 2종이 변경됐다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡은 6곡이 추가되고 40곡이 변경됐다.",
+            "추가된 곡은 \"0.0000034\"(작곡 むさぬりゆ, 11월 23일), \"金時計\"(작곡 TakoyakiKZY, 11월 14일), \"怪獣になりたい\"(작곡 Sakuzyo, 11월 21일), \"ロケットサイダー\"(작곡 ナユタン星人, 11월 11일), \"ルマ\"(작곡 かいりきベア, 11월 3일), \"IMAWANOKIWA\"(작곡 いよわ, 11월 22일)이다.",
+            "\"ファイター\" 일정은 11월 20일로 변경됐으며 작곡은 jon-YAKITORY이다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "버추얼 라이브 1종이 변경됐다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 208종이 추가됐다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 11종이 추가됐다.",
+            "추가된 가구에는 \"猫猫花箱座椅\", \"爱心樱花拱门\", \"爱心樱花树\", \"向阳午后的向日葵\"가 있다."
+          ]
+        }
+      ]
+    }
+  }
+}

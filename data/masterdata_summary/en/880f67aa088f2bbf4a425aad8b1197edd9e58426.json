@@ -1,0 +1,144 @@
+{
+  "server": "en",
+  "sha": "880f67aa088f2bbf4a425aad8b1197edd9e58426",
+  "data_version": "6.0.1.10",
+  "committed_at": "2026-10-13T07:15:44Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:23:37Z",
+      "headline": "「2026 Halloween Premium Gift Gacha」扭蛋于10月14日至11月6日开放，同时新增208件3D服装。",
+      "highlights": [
+        "新增「2026 Halloween Premium Gift Gacha」扭蛋，于10月14日至11月6日开放。",
+        "新增208件3D服装，其中包括「Dapper Devil」。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增「2026 Halloween Premium Gift Gacha」扭蛋，于10月14日至11月6日开放。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增208件3D服装，其中包括「Dapper Devil」。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:23:46Z",
+      "headline": "國際服新增「2026 Halloween Premium Gift Gacha」，3D服裝也新增了「Dapper Devil」。",
+      "highlights": [
+        "「2026 Halloween Premium Gift Gacha」於10月14日至11月6日開放。",
+        "3D服裝新增了「Dapper Devil」。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "轉蛋新增1項，「2026 Halloween Premium Gift Gacha」於10月14日至11月6日開放。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "3D服裝新增208件，包括「Dapper Devil」。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:06:46Z",
+      "headline": "A new gacha and 208 3D costumes arrived on the EN server.",
+      "highlights": [
+        "The \"2026 Halloween Premium Gift Gacha\" was added, running from October 14 to November 6.",
+        "208 3D costumes were added, including \"Dapper Devil\"."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "The \"2026 Halloween Premium Gift Gacha\" was added and runs from October 14 to November 6."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "208 3D costumes were added.",
+            "Among them is \"Dapper Devil\"."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:06:47Z",
+      "headline": "「2026 Halloween Premium Gift Gacha」が10月14日から11月6日まで開催され、3D衣装が208点追加されました。",
+      "highlights": [
+        "「2026 Halloween Premium Gift Gacha」が10月14日から11月6日まで開催。",
+        "3D衣装が208点追加されました。",
+        "追加された3D衣装の例として「Dapper Devil」があります。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「2026 Halloween Premium Gift Gacha」が追加されました。",
+            "「2026 Halloween Premium Gift Gacha」は10月14日から11月6日まで開催です。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が208点追加されました。",
+            "追加された衣装の例として「Dapper Devil」があります。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:06:57Z",
+      "headline": "\"2026 Halloween Premium Gift Gacha\"가 추가되고 새 3D 의상도 함께 추가됐다.",
+      "highlights": [
+        "\"2026 Halloween Premium Gift Gacha\"의 기간은 10월 14일부터 11월 6일까지다.",
+        "새 3D 의상에 \"Dapper Devil\"이 포함됐다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 1종이 추가됐다.",
+            "\"2026 Halloween Premium Gift Gacha\"의 기간은 10월 14일부터 11월 6일까지다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 208종이 추가됐다.",
+            "\"Dapper Devil\"이 새로 추가된 의상에 포함됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

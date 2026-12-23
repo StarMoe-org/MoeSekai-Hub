@@ -1,0 +1,193 @@
+{
+  "server": "en",
+  "sha": "bbe51a8c158ba8086b1e99f88e469d36f42da6a7",
+  "data_version": "6.0.1.30",
+  "committed_at": "2026-10-23T07:15:46Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:22:44Z",
+      "headline": "歌曲「Machine Love」于10月24日登场，MySEKAI新增18件家具，两项扭蛋的开放时间也已更新。",
+      "highlights": [
+        "歌曲「Machine Love」由Jamie Paige创作，于10月24日登场。",
+        "MySEKAI新增18件家具，包括「Romantic Garden Cypress」「Romantic Garden Tea」「Romantic Garden Archway」「Romantic Garden Chair」。",
+        "「3★ or Higher Guaranteed Ticket Gacha」于9月6日至11月10日开放。",
+        "「COLORFUL+ Gacha」于9月7日至12月7日开放。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "「3★ or Higher Guaranteed Ticket Gacha」于9月6日至11月10日开放。",
+            "「COLORFUL+ Gacha」于9月7日至12月7日开放。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "新增1首歌曲「Machine Love」，由Jamie Paige创作，于10月24日登场。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增18件MySEKAI家具，包括「Romantic Garden Cypress」「Romantic Garden Tea」「Romantic Garden Archway」「Romantic Garden Chair」。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:22:52Z",
+      "headline": "本次更新新增樂曲「Machine Love」與MySEKAI家具，並調整兩項轉蛋的開放時程。",
+      "highlights": [
+        "新增樂曲「Machine Love」，由Jamie Paige創作，於10月24日登場。",
+        "MySEKAI新增家具，包括「Romantic Garden Cypress」、「Romantic Garden Tea」、「Romantic Garden Archway」與「Romantic Garden Chair」。",
+        "「3★ or Higher Guaranteed Ticket Gacha」時程調整，於9月6日至11月10日開放。",
+        "「COLORFUL+ Gacha」時程調整，於9月7日至12月7日開放。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "「3★ or Higher Guaranteed Ticket Gacha」時程調整，於9月6日至11月10日開放。",
+            "「COLORFUL+ Gacha」時程調整，於9月7日至12月7日開放。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "新增1首樂曲「Machine Love」，由Jamie Paige創作，於10月24日登場。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增18件MySEKAI家具，包括「Romantic Garden Cypress」、「Romantic Garden Tea」、「Romantic Garden Archway」與「Romantic Garden Chair」。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:58:15Z",
+      "headline": "\"Machine Love\" was added as a new song, along with 18 new MySEKAI fixtures and two rescheduled gachas.",
+      "highlights": [
+        "\"Machine Love\" was added on October 24, written by Jamie Paige.",
+        "18 new MySEKAI fixtures were added, including \"Romantic Garden Cypress\", \"Romantic Garden Tea\", \"Romantic Garden Archway\" and \"Romantic Garden Chair\".",
+        "Two gachas were rescheduled: \"3★ or Higher Guaranteed Ticket Gacha\" now runs from September 6 to November 10, and \"COLORFUL+ Gacha\" from September 7 to December 7."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "\"3★ or Higher Guaranteed Ticket Gacha\" was rescheduled and now runs from September 6 to November 10.",
+            "\"COLORFUL+ Gacha\" was rescheduled and now runs from September 7 to December 7."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "\"Machine Love\" was added on October 24, written by Jamie Paige."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "18 new fixtures were added, including \"Romantic Garden Cypress\", \"Romantic Garden Tea\", \"Romantic Garden Archway\" and \"Romantic Garden Chair\"."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:58:32Z",
+      "headline": "「Machine Love」が追加され、マイセカイ家具も追加されて、ガチャは新しい期間で開催されます。",
+      "highlights": [
+        "「Machine Love」が追加されました。",
+        "マイセカイ家具に「Romantic Garden Cypress」などが追加されました。",
+        "「3★ or Higher Guaranteed Ticket Gacha」は9月6日から11月10日まで開催。",
+        "「COLORFUL+ Gacha」は9月7日から12月7日まで開催。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "2件のガチャが新しい開催期間になりました。",
+            "「3★ or Higher Guaranteed Ticket Gacha」は9月6日から11月10日まで開催。",
+            "「COLORFUL+ Gacha」は9月7日から12月7日まで開催。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲が1曲追加されました。",
+            "「Machine Love」の制作はJamie Paigeで、10月24日からです。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具が18件追加されました。",
+            "追加されたものには「Romantic Garden Cypress」「Romantic Garden Tea」「Romantic Garden Archway」「Romantic Garden Chair」があります。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:58:32Z",
+      "headline": "마이세카이 가구와 악곡 \"Machine Love\"가 추가되고 가챠 일정이 변경됐다.",
+      "highlights": [
+        "마이세카이 가구로 \"Romantic Garden Cypress\", \"Romantic Garden Tea\", \"Romantic Garden Archway\", \"Romantic Garden Chair\"가 추가됐다.",
+        "악곡 \"Machine Love\"가 10월 24일 추가됐다. 작곡은 Jamie Paige다.",
+        "\"3★ or Higher Guaranteed Ticket Gacha\"는 9월 6일부터 11월 10일까지, \"COLORFUL+ Gacha\"는 9월 7일부터 12월 7일까지로 일정이 변경됐다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 2종의 일정이 변경됐다.",
+            "\"3★ or Higher Guaranteed Ticket Gacha\"의 일정이 9월 6일부터 11월 10일까지로 변경됐다.",
+            "\"COLORFUL+ Gacha\"의 일정이 9월 7일부터 12월 7일까지로 변경됐다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 1종이 추가됐다.",
+            "\"Machine Love\"가 10월 24일 추가됐다.",
+            "작곡은 Jamie Paige다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 18종이 추가됐다.",
+            "\"Romantic Garden Cypress\", \"Romantic Garden Tea\", \"Romantic Garden Archway\", \"Romantic Garden Chair\"가 추가된 가구에 포함된다."
+          ]
+        }
+      ]
+    }
+  }
+}

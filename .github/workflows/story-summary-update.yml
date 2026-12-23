@@ -137,8 +137,15 @@ jobs:
           fi
 
           git commit -m "chore(data): daily story summary update [skip ci]"
-          git push
-          echo "changed=true" >> "$GITHUB_OUTPUT"
+          # 其他定时任务可能刚好也在推送
+          for attempt in 1 2 3; do
+            if git push; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git pull --rebase --autostash
+          done
+          exit 1
 
       # GITHUB_TOKEN 推送和 [skip ci] 都不会触发 push 工作流；显式派发 Deploy。
       - name: Trigger deploy

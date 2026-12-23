@@ -1,0 +1,489 @@
+{
+  "server": "jp",
+  "sha": "b98d3a33c05c579b6134e0a6728285e21b3c102d",
+  "data_version": "7.1.0.100",
+  "committed_at": "2026-11-29T12:20:12Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:14:55Z",
+      "headline": "活动「以心燃心」于11月30日至12月9日举办，新增6张卡牌，歌曲「拉普拉斯巧克力」于12月1日登场。",
+      "highlights": [
+        "活动「以心燃心」于11月30日至12月9日举办，新增活动剧情「以心燃心」，共8话。",
+        "新增6张卡牌，其中日野森雫的「Happy Birthday！！2026」为生日稀有度，于12月2日登场；其余5张于11月30日登场。",
+        "歌曲「拉普拉斯巧克力」由Kai创作，于12月1日登场。",
+        "新增4个扭蛋，包含「[日野森雫]HAPPY BIRTHDAY Memories招募」、「[日野森雫]HAPPY BIRTHDAY 2026招募」与「背靠背招募」，另有1个扭蛋调整时间。",
+        "新增2场虚拟演唱会，包括「HAPPY BIRTHDAY演唱会 雫 2026」与「以心燃心 后日谈·演唱会」，另有1场调整。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "新增活动「以心燃心」，于11月30日至12月9日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "新增活动剧情「以心燃心」，共8话。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增4个扭蛋，另有1个扭蛋调整时间。",
+            "「缤纷月卡招募」于12月7日开放。",
+            "「[日野森雫]HAPPY BIRTHDAY Memories招募」与「[日野森雫]HAPPY BIRTHDAY 2026招募」于12月2日至12月8日开放。",
+            "「背靠背招募」于11月30日至12月11日开放。",
+            "「缤纷月卡招募」的时间调整为11月2日至12月7日。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "新增6张卡牌。",
+            "「Happy Birthday！！2026」（日野森雫，生日）于12月2日登场。",
+            "「可靠的支持者」（小豆泽心羽，★2）与「溢出的安心」（镜音铃，★3）于11月30日登场。",
+            "「以挑衅还击挑衅」（东云彰人，★4）与「没法专心上课」（白石杏，★4）于11月30日登场。",
+            "「攥住这股有形的『热情』」（青柳冬弥，★4）于11月30日登场。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "新增歌曲「拉普拉斯巧克力」，由Kai创作，于12月1日登场。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "新增2场虚拟演唱会，另有1场调整。",
+            "「HAPPY BIRTHDAY演唱会 雫 2026」于12月4日至12月7日举办。",
+            "「以心燃心 后日谈·演唱会」于11月30日至12月11日举办。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "新增贴纸「[表情]冬弥：想在世界舞台上唱歌」（青柳冬弥）。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增479件3D服装，包括「White Xmas pullover」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增23件MySEKAI家具，包括「[リミテッドスタイル vol.5] リンのぬいぐるみ/L」、「[リミテッドスタイル vol.5] リンのぬいぐるみ/M」、「[リミテッドスタイル vol.5] リンのぬいぐるみ/S」和「[リミテッドスタイル vol.5] 絵名のぬいぐるみ/L」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增38个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:14:39Z",
+      "headline": "日服新增活動「Spark the Pulse」、6張卡片與4款轉蛋，並有期間限定樂曲「ラプラスショコラ」登場。",
+      "highlights": [
+        "活動「Spark the Pulse」於11月30日至12月9日舉辦，活動劇情「Spark the Pulse」共8話。",
+        "轉蛋新增4款，另有1款日程調整，「Back to Backガチャ」於11月30日至12月11日開放。",
+        "卡片新增6張，包含日野森雫的生日卡「Happy Birthday！！2026」與3張★4。",
+        "樂曲「ラプラスショコラ」由Kai創作，於12月1日登場。",
+        "虛擬演唱會新增2場，「HAPPY BIRTHDAYライブ 雫 2026」於12月4日至12月7日舉辦。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "活動「Spark the Pulse」於11月30日至12月9日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "活動劇情「Spark the Pulse」共8話。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "「Back to Backガチャ」於11月30日至12月11日開放。",
+            "「[日野森雫]HAPPY BIRTHDAYメモリーズガチャ」於12月2日至12月8日開放。",
+            "「[日野森雫]HAPPY BIRTHDAY2026ガチャ」於12月2日至12月8日開放。",
+            "「カラフルパスガチャ」於12月7日開放。",
+            "「カラフルパスガチャ」的開放期間為11月2日至12月7日。",
+            "轉蛋共新增4款，另有1款的日程調整。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "「Happy Birthday！！2026」為日野森雫的生日卡，於12月2日登場。",
+            "「頼りになる味方」為小豆澤心羽的★2卡，於11月30日登場。",
+            "「こぼれた安堵」為鏡音鈴的★3卡，於11月30日登場。",
+            "「挑発には挑発を」為東雲彰人的★4卡，於11月30日登場。",
+            "「集中できない授業」為白石杏的★4卡，於11月30日登場。",
+            "「『熱』の輪郭を手に」為青柳冬彌的★4卡，於11月30日登場。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲「ラプラスショコラ」由Kai創作，於12月1日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "「HAPPY BIRTHDAYライブ 雫 2026」於12月4日至12月7日舉辦。",
+            "「Spark the Pulse アフターライブ」於11月30日至12月11日舉辦。",
+            "虛擬演唱會新增2場，另有1場調整。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "貼圖「[スタンプ]冬弥：世界で歌いたい」登場，角色為青柳冬彌。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "3D服裝新增479款，例如「White Xmas pullover」。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "MySEKAI家具新增23款，包含「[リミテッドスタイル vol.5] リンのぬいぐるみ/L」、「[リミテッドスタイル vol.5] リンのぬいぐるみ/M」、「[リミテッドスタイル vol.5] リンのぬいぐるみ/S」與「[リミテッドスタイル vol.5] 絵名のぬいぐるみ/L」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "稱號新增38款。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:14:36Z",
+      "headline": "The \"Spark the Pulse\" event arrived with its story, a new song, and six new cards.",
+      "highlights": [
+        "\"Spark the Pulse\" runs from November 30 to December 9, with an 8-episode event story.",
+        "The song \"ラプラスショコラ\", written by Kai, was added on December 1.",
+        "Six cards were added, including the Birthday card \"Happy Birthday！！2026\" for Shizuku Hinomori.",
+        "Four gachas were added, among them \"Back to Backガチャ\" and the Shizuku Hinomori birthday gachas.",
+        "479 3D costumes were added, including \"White Xmas pullover\"."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "\"Spark the Pulse\" was added and runs from November 30 to December 9."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "The \"Spark the Pulse\" event story was added with 8 episodes."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Four gachas were added.",
+            "\"カラフルパスガチャ\" starts on December 7.",
+            "\"[日野森雫]HAPPY BIRTHDAYメモリーズガチャ\" and \"[日野森雫]HAPPY BIRTHDAY2026ガチャ\" both run from December 2 to December 8.",
+            "\"Back to Backガチャ\" runs from November 30 to December 11.",
+            "\"カラフルパスガチャ\" was rescheduled and is now dated November 2 to December 7."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "\"Happy Birthday！！2026\" for Shizuku Hinomori, a Birthday rarity card, was added on December 2.",
+            "\"頼りになる味方\" for Kohane Azusawa, ★2, was added on November 30.",
+            "\"こぼれた安堵\" for Kagamine Rin, ★3, was added on November 30.",
+            "\"挑発には挑発を\" for Akito Shinonome, ★4, was added on November 30.",
+            "\"集中できない授業\" for An Shiraishi, ★4, was added on November 30.",
+            "\"『熱』の輪郭を手に\" for Toya Aoyagi, ★4, was added on November 30."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "\"ラプラスショコラ\", written by Kai, was added on December 1."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "\"HAPPY BIRTHDAYライブ 雫 2026\" runs from December 4 to December 7.",
+            "\"Spark the Pulse アフターライブ\" runs from November 30 to December 11.",
+            "One Virtual Live was modified."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "The stamp \"[スタンプ]冬弥：世界で歌いたい\" for Toya Aoyagi was added."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "479 3D costumes were added, including \"White Xmas pullover\"."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "23 MySEKAI fixtures were added, including \"[リミテッドスタイル vol.5] リンのぬいぐるみ/L\", \"[リミテッドスタイル vol.5] リンのぬいぐるみ/M\", \"[リミテッドスタイル vol.5] リンのぬいぐるみ/S\" and \"[リミテッドスタイル vol.5] 絵名のぬいぐるみ/L\"."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "38 honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:14:59Z",
+      "headline": "イベント「Spark the Pulse」が11月30日から12月9日まで開催され、日野森雫のバースデー関連のガチャやカード、バーチャルライブも追加されました。",
+      "highlights": [
+        "新イベント「Spark the Pulse」が11月30日から12月9日まで開催され、イベントストーリー全8話が追加されました。",
+        "「[日野森雫]HAPPY BIRTHDAYメモリーズガチャ」と「[日野森雫]HAPPY BIRTHDAY2026ガチャ」が12月2日から12月8日まで開催。",
+        "日野森雫の「Happy Birthday！！2026」バースデーカードが12月2日に追加されました。",
+        "「HAPPY BIRTHDAYライブ 雫 2026」が12月4日から12月7日まで開催。",
+        "楽曲「ラプラスショコラ」が12月1日に追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "イベントが1件追加されました。「Spark the Pulse」が11月30日から12月9日まで開催。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "「Spark the Pulse」のイベントストーリーが全8話追加されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャが4件追加され、1件の開催期間が変更されました。",
+            "「[日野森雫]HAPPY BIRTHDAYメモリーズガチャ」が12月2日から12月8日まで開催。",
+            "「[日野森雫]HAPPY BIRTHDAY2026ガチャ」が12月2日から12月8日まで開催。",
+            "「Back to Backガチャ」が11月30日から12月11日まで開催。",
+            "「カラフルパスガチャ」が12月7日から開催。",
+            "「カラフルパスガチャ」は11月2日から12月7日まで開催となりました。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "カードが6枚追加されました。日野森雫の「Happy Birthday！！2026」（バースデー）が12月2日に追加されました。",
+            "「頼りになる味方」（小豆沢こはね、★2）が11月30日に追加されました。",
+            "「こぼれた安堵」（鏡音リン、★3）が11月30日に追加されました。",
+            "「挑発には挑発を」（東雲彰人、★4）が11月30日に追加されました。",
+            "「集中できない授業」（白石杏、★4）が11月30日に追加されました。",
+            "「『熱』の輪郭を手に」（青柳冬弥、★4）が11月30日に追加されました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲「ラプラスショコラ」（制作：Kai）が12月1日に追加されました。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "バーチャルライブが2件追加され、1件が変更されました。",
+            "「HAPPY BIRTHDAYライブ 雫 2026」が12月4日から12月7日まで開催。",
+            "「Spark the Pulse アフターライブ」が11月30日から12月11日まで開催。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "「[スタンプ]冬弥：世界で歌いたい」青柳冬弥のスタンプが追加されました。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が479点追加されました。追加された衣装には「White Xmas pullover」があります。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具が23点追加されました。「[リミテッドスタイル vol.5] リンのぬいぐるみ/L」「[リミテッドスタイル vol.5] リンのぬいぐるみ/M」「[リミテッドスタイル vol.5] リンのぬいぐるみ/S」「[リミテッドスタイル vol.5] 絵名のぬいぐるみ/L」が追加されました。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が38件追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:14:54Z",
+      "headline": "새 이벤트 \"Spark the Pulse\"와 카드 6장, 신곡 \"ラプラスショコラ\"가 추가됐습니다.",
+      "highlights": [
+        "새 이벤트 \"Spark the Pulse\"가 추가됐고, 기간은 11월 30일부터 12월 9일까지입니다.",
+        "이벤트 스토리 \"Spark the Pulse\"가 8화로 함께 추가됐습니다.",
+        "가챠 4종이 새로 추가됐습니다. \"Back to Backガチャ\"는 11월 30일부터 12월 11일까지, \"[日野森雫]HAPPY BIRTHDAY2026ガチャ\"와 \"[日野森雫]HAPPY BIRTHDAYメモリーズガチャ\"는 12월 2일부터 12월 8일까지입니다.",
+        "카드 6장이 추가됐습니다. 히노모리 시즈쿠의 생일 카드 \"Happy Birthday！！2026\"가 12월 2일에, ★4 카드 \"挑発には挑発を\" 등이 11월 30일에 추가됐습니다.",
+        "신곡 \"ラプラスショコラ\"가 12월 1일에 추가됐고, 작곡은 Kai입니다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "새 이벤트 \"Spark the Pulse\"가 추가됐습니다. 기간은 11월 30일부터 12월 9일까지입니다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "이벤트 스토리 \"Spark the Pulse\"가 8화로 추가됐습니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 4종이 새로 추가됐고, 1종의 일정이 변경됐습니다.",
+            "\"Back to Backガチャ\"가 추가됐습니다. 기간은 11월 30일부터 12월 11일까지입니다.",
+            "\"[日野森雫]HAPPY BIRTHDAYメモリーズガチャ\"와 \"[日野森雫]HAPPY BIRTHDAY2026ガチャ\"가 추가됐습니다. 기간은 12월 2일부터 12월 8일까지입니다.",
+            "\"カラフルパスガチャ\"가 추가돼 12월 7일에 시작하며, 이 가챠의 일정은 11월 2일부터 12월 7일까지로 변경됐습니다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "카드 6장이 추가됐습니다.",
+            "히노모리 시즈쿠의 생일 등급 카드 \"Happy Birthday！！2026\"가 12월 2일에 추가됐습니다.",
+            "11월 30일에는 ★4 카드 \"挑発には挑発を\"(시노노메 아키토), \"集中できない授業\"(시라이시 안), \"『熱』の輪郭を手に\"(아오야기 토야)가 추가됐습니다.",
+            "같은 날 ★3 카드 \"こぼれた安堵\"(카가미네 린)와 ★2 카드 \"頼りになる味方\"(아즈사와 코하네)도 추가됐습니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "신곡 \"ラプラスショコラ\"가 12월 1일에 추가됐습니다. 작곡은 Kai입니다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "버추얼 라이브 2종이 추가됐고, 1종이 변경됐습니다.",
+            "\"Spark the Pulse アフターライブ\"가 추가됐습니다. 기간은 11월 30일부터 12월 11일까지입니다.",
+            "\"HAPPY BIRTHDAYライブ 雫 2026\"가 추가됐습니다. 기간은 12월 4일부터 12월 7일까지입니다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "스탬프 \"[スタンプ]冬弥：世界で歌いたい\"(아오야기 토야)가 추가됐습니다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 479종이 추가됐습니다.",
+            "\"White Xmas pullover\"가 새로 추가된 의상 중 하나입니다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 23종이 추가됐습니다.",
+            "\"[リミテッドスタイル vol.5] リンのぬいぐるみ/L\", \"[リミテッドスタイル vol.5] リンのぬいぐるみ/M\", \"[リミテッドスタイル vol.5] リンのぬいぐるみ/S\"가 추가됐습니다.",
+            "\"[リミテッドスタイル vol.5] 絵名のぬいぐるみ/L\"도 추가됐습니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 38종이 추가됐습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "server": "cn",
+  "sha": "78c1180b86ab2a0e05adf74d4963773e6fb11416",
+  "data_version": "6.4.1.0",
+  "committed_at": "2026-09-30T07:37:30Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:51:33Z",
+      "headline": "本次更新调整了3个扭蛋，「[终章]连接世界活动支援招募」被移出扭蛋列表。",
+      "highlights": [
+        "3个扭蛋有调整。",
+        "「[终章]连接世界活动支援招募」被移出扭蛋列表。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "3个扭蛋有调整。",
+            "「[终章]连接世界活动支援招募」被移出扭蛋列表。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:51:44Z",
+      "headline": "簡中服本次轉蛋有3項調整、1項移出列表，其中「[终章]连接世界活动支援招募」已移出。",
+      "highlights": [
+        "「[终章]连接世界活动支援招募」已移出轉蛋列表。",
+        "轉蛋資料有所調整。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "「[终章]连接世界活动支援招募」已移出轉蛋列表。",
+            "轉蛋資料有所調整。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:51:32Z",
+      "headline": "Three gachas were modified, and \"[终章]连接世界活动支援招募\" was removed from the gacha listings.",
+      "highlights": [
+        "\"[终章]连接世界活动支援招募\" was removed from the gacha listings.",
+        "Three gachas were modified."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "\"[终章]连接世界活动支援招募\" was removed from the gacha listings.",
+            "Three gachas were modified."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:51:30Z",
+      "headline": "ガチャ3件が更新され、「[终章]连接世界活动支援招募」がゲーム内の一覧から外れました。",
+      "highlights": [
+        "ガチャ3件が更新されました。",
+        "「[终章]连接世界活动支援招募」がゲーム内の一覧から外れました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャ3件が更新されました。",
+            "「[终章]连接世界活动支援招募」がゲーム内の一覧から外れました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:51:48Z",
+      "headline": "중국 서버 6.4.1.0 업데이트에서 가챠 목록에 변동이 생겼다.",
+      "highlights": [
+        "가챠 1종이 목록에서 제외됐으며, \"[终章]连接世界活动支援招募\"가 해당한다.",
+        "가챠 3종이 변경됐다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"[终章]连接世界活动支援招募\"가 가챠 목록에서 제외됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

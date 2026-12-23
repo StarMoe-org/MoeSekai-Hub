@@ -1,0 +1,190 @@
+{
+  "server": "en",
+  "sha": "3fc4f4517db28d230b1b5c58e4f78928447eb282",
+  "data_version": "6.1.0.10",
+  "committed_at": "2026-11-01T09:00:44Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:20:25Z",
+      "headline": "贴纸新增3款，另有歌曲与虚拟演唱会信息调整。",
+      "highlights": [
+        "新增3款贴纸：「[Stamp] Ena & KAITO: Help me out a little」、「[Stamp] Honami & Kohane: You're so reliable, Honami」、「[Stamp] Saki & Kohane: Our dreams came true」。",
+        "歌曲有1项信息调整。",
+        "虚拟演唱会有7项信息调整。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "1首歌曲的信息有调整。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "7场虚拟演唱会的信息有调整。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "新增贴纸「[Stamp] Ena & KAITO: Help me out a little」，角色为东云绘名。",
+            "新增贴纸「[Stamp] Honami & Kohane: You're so reliable, Honami」，角色为望月穗波。",
+            "新增贴纸「[Stamp] Saki & Kohane: Our dreams came true」，角色为天马咲希。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:20:26Z",
+      "headline": "新增3款貼圖，另有1首樂曲與7場虛擬演唱會的內容經過調整。",
+      "highlights": [
+        "新增3款貼圖，分別是「[Stamp] Ena & KAITO: Help me out a little」、「[Stamp] Honami & Kohane: You're so reliable, Honami」與「[Stamp] Saki & Kohane: Our dreams came true」。",
+        "樂曲有1項內容調整。",
+        "虛擬演唱會有7項內容調整。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲共1項內容調整。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "虛擬演唱會共7項內容調整。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "新增「[Stamp] Ena & KAITO: Help me out a little」，角色為東雲繪名。",
+            "新增「[Stamp] Honami & Kohane: You're so reliable, Honami」，角色為望月穗波。",
+            "新增「[Stamp] Saki & Kohane: Our dreams came true」，角色為天馬咲希。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:03:07Z",
+      "headline": "Three new stamps were added to the EN server, and one song and seven virtual lives were updated.",
+      "highlights": [
+        "New stamps include \"[Stamp] Ena & KAITO: Help me out a little\" for Ena Shinonome, \"[Stamp] Honami & Kohane: You're so reliable, Honami\" for Honami Mochizuki and \"[Stamp] Saki & Kohane: Our dreams came true\" for Saki Tenma.",
+        "One song was modified.",
+        "Seven virtual lives were modified."
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "One song was modified."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "Seven virtual lives were modified."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "\"[Stamp] Ena & KAITO: Help me out a little\" was added for Ena Shinonome.",
+            "\"[Stamp] Honami & Kohane: You're so reliable, Honami\" was added for Honami Mochizuki.",
+            "\"[Stamp] Saki & Kohane: Our dreams came true\" was added for Saki Tenma."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:03:05Z",
+      "headline": "スタンプが3種類追加され、楽曲1件とバーチャルライブ7件が変更されました。",
+      "highlights": [
+        "スタンプが3種類追加されました。",
+        "「[Stamp] Ena & KAITO: Help me out a little」（東雲絵名）が追加されました。",
+        "「[Stamp] Honami & Kohane: You're so reliable, Honami」（望月穂波）が追加されました。",
+        "「[Stamp] Saki & Kohane: Our dreams came true」（天馬咲希）が追加されました。",
+        "楽曲1件とバーチャルライブ7件の内容が変更されました。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲1件が変更されました。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "バーチャルライブ7件が変更されました。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "「[Stamp] Ena & KAITO: Help me out a little」（東雲絵名）が追加されました。",
+            "「[Stamp] Honami & Kohane: You're so reliable, Honami」（望月穂波）が追加されました。",
+            "「[Stamp] Saki & Kohane: Our dreams came true」（天馬咲希）が追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:03:08Z",
+      "headline": "스탬프 3종이 새로 추가되고, 악곡 1곡과 버추얼 라이브 7개가 수정되었다.",
+      "highlights": [
+        "\"[Stamp] Ena & KAITO: Help me out a little\" 등 스탬프 3종이 추가되었다.",
+        "악곡 1곡이 수정되었다.",
+        "버추얼 라이브 7개가 수정되었다."
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 1곡이 수정되었다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "버추얼 라이브 7개가 수정되었다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "\"[Stamp] Ena & KAITO: Help me out a little\" 스탬프가 추가되었다. 캐릭터는 시노노메 에나.",
+            "\"[Stamp] Honami & Kohane: You're so reliable, Honami\" 스탬프가 추가되었다. 캐릭터는 모치즈키 호나미.",
+            "\"[Stamp] Saki & Kohane: Our dreams came true\" 스탬프가 추가되었다. 캐릭터는 텐마 사키."
+          ]
+        }
+      ]
+    }
+  }
+}

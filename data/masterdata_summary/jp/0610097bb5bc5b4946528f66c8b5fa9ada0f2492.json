@@ -1,0 +1,184 @@
+{
+  "server": "jp",
+  "sha": "0610097bb5bc5b4946528f66c8b5fa9ada0f2492",
+  "data_version": "7.1.0.110",
+  "committed_at": "2026-12-08T02:30:49Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:13:23Z",
+      "headline": "本次新增歌曲「PERFECT GREEN。」，由A4。创作，于12月9日登场，卡牌与虚拟演唱会也有调整。",
+      "highlights": [
+        "新增歌曲「PERFECT GREEN。」，由A4。创作，于12月9日登场。",
+        "卡牌内容有调整。",
+        "虚拟演唱会内容有调整。"
+      ],
+      "sections": [
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "卡牌共1项调整。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "新增1首歌曲「PERFECT GREEN。」，由A4。创作，于12月9日登场。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "虚拟演唱会共1项调整。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:13:26Z",
+      "headline": "樂曲「PERFECT GREEN。」由A4。創作，於12月9日登場。",
+      "highlights": [
+        "樂曲「PERFECT GREEN。」由A4。創作，於12月9日登場。",
+        "卡片與虛擬演唱會各有調整。"
+      ],
+      "sections": [
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "卡片有1項調整。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "新增1首樂曲：「PERFECT GREEN。」由A4。創作，於12月9日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "虛擬演唱會有1項調整。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:54:15Z",
+      "headline": "A new song, \"PERFECT GREEN。\", was added, along with updates to one card and one Virtual Live.",
+      "highlights": [
+        "\"PERFECT GREEN。\" was added, written by A4。, starting December 9.",
+        "One card was modified.",
+        "One Virtual Live was modified."
+      ],
+      "sections": [
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "One card was modified in this update."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "\"PERFECT GREEN。\" was added, written by A4。.",
+            "The song starts on December 9."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "One Virtual Live was modified in this update."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:54:16Z",
+      "headline": "楽曲「PERFECT GREEN。」が追加されました。",
+      "highlights": [
+        "「PERFECT GREEN。」が追加されました。制作はA4。です。",
+        "「PERFECT GREEN。」は12月9日からです。",
+        "カードが1件更新されました。",
+        "バーチャルライブが1件更新されました。"
+      ],
+      "sections": [
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "カードが1件更新されました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "「PERFECT GREEN。」が追加されました。",
+            "制作はA4。です。",
+            "12月9日からです。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "バーチャルライブが1件更新されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:54:25Z",
+      "headline": "새 악곡 \"PERFECT GREEN。\"가 추가되었으며 시작일은 12월 9일이다.",
+      "highlights": [
+        "새 악곡 \"PERFECT GREEN。\"가 추가되었다.",
+        "작곡은 A4。이다.",
+        "시작일은 12월 9일이다.",
+        "카드와 버추얼 라이브 정보가 변경되었다."
+      ],
+      "sections": [
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "카드 1장의 정보가 변경되었다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "새 악곡 \"PERFECT GREEN。\"가 추가되었다.",
+            "작곡은 A4。이다.",
+            "시작일은 12월 9일이다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "버추얼 라이브 1건의 정보가 변경되었다."
+          ]
+        }
+      ]
+    }
+  }
+}

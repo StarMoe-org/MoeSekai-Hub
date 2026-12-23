@@ -1,0 +1,281 @@
+{
+  "server": "jp",
+  "sha": "9c04b0c642ef24c81ac9391e6389fd9e69f003e6",
+  "data_version": "7.1.0.82",
+  "committed_at": "2026-11-24T02:30:51Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:16:33Z",
+      "headline": "活动「Leo/need Memories」于11月25日至11月29日举办，并新增20话活动剧情。",
+      "highlights": [
+        "活动「Leo/need Memories」于11月25日至11月29日举办。",
+        "活动剧情「Leo/need Memories」共20话新增。",
+        "新增5项扭蛋，包括「Leo/need Memories招募」与「世界服装招募 vol.7」。",
+        "新增208件3D服装，例如「Frosty Ensemble」。",
+        "新增33个称号。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "「Leo/need Memories」于11月25日至11月29日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "活动剧情「Leo/need Memories」共20话新增。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增5项扭蛋。",
+            "「[Leo/need]★4成员必出招募」于11月25日至2027年1月14日开放。",
+            "「Leo/need Memories招募」于11月25日至11月30日开放。",
+            "「[新手应援]Leo/need Memories 养成礼包招募」与「[100次限定]Leo/need Memories 养成应援Prize招募」于11月25日至11月30日开放。",
+            "「世界服装招募 vol.7」于11月24日至12月3日开放。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服装",
+          "items": [
+            "新增208件3D服装，例如「Frosty Ensemble」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增33个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:16:31Z",
+      "headline": "活動「Leo/need Memories」舉辦，並新增5個轉蛋、208件3D服裝與33個稱號。",
+      "highlights": [
+        "活動「Leo/need Memories」於11月25日至11月29日舉辦。",
+        "活動劇情「Leo/need Memories」新增，全20話。",
+        "「Leo/need Memoriesガチャ」等5個轉蛋開放。",
+        "新增208件3D服裝，包含「Frosty Ensemble」。",
+        "新增33個稱號。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "活動「Leo/need Memories」於11月25日至11月29日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "活動劇情「Leo/need Memories」新增，全20話。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "共新增5個轉蛋。",
+            "「Leo/need Memoriesガチャ」於11月25日至11月30日開放。",
+            "「[Leo/need]★4メンバー確定ガチャ」於11月25日至2027年1月14日開放。",
+            "「[初心者応援]Leo/need Memories グローアップギフトガチャ」於11月25日至11月30日開放。",
+            "「[100回限定]Leo/need Memories 育成応援プライズガチャ」於11月25日至11月30日開放。",
+            "「ワールドコスチュームガチャ vol.7」於11月24日至12月3日開放。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 服裝",
+          "items": [
+            "新增208件3D服裝，其中包含「Frosty Ensemble」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增33個稱號。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:58:07Z",
+      "headline": "The \"Leo/need Memories\" event and its story arrived, along with five new gachas and 208 new 3D costumes.",
+      "highlights": [
+        "A new event, \"Leo/need Memories\", ran from November 25 to November 29.",
+        "The \"Leo/need Memories\" event story was added with 20 episodes.",
+        "Five gachas were added, including \"Leo/need Memoriesガチャ\" and \"ワールドコスチュームガチャ vol.7\".",
+        "208 new 3D costumes were added, among them \"Frosty Ensemble\".",
+        "33 new honors were added."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "\"Leo/need Memories\" was added, running from November 25 to November 29."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "\"Leo/need Memories\" was added with 20 episodes."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "\"[Leo/need]★4メンバー確定ガチャ\" was added, running from November 25 to January 14, 2027.",
+            "\"[初心者応援]Leo/need Memories グローアップギフトガチャ\" was added, running from November 25 to November 30.",
+            "\"[100回限定]Leo/need Memories 育成応援プライズガチャ\" was added, running from November 25 to November 30.",
+            "\"Leo/need Memoriesガチャ\" was added, running from November 25 to November 30.",
+            "\"ワールドコスチュームガチャ vol.7\" was added, running from November 24 to December 3."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D Costumes",
+          "items": [
+            "208 new 3D costumes were added, including \"Frosty Ensemble\"."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "33 new honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:58:08Z",
+      "headline": "イベント「Leo/need Memories」が11月25日から11月29日まで開催され、関連するガチャやイベントストーリーも追加されました。",
+      "highlights": [
+        "イベント「Leo/need Memories」が11月25日から11月29日まで開催。",
+        "イベントストーリー「Leo/need Memories」が全20話で追加。",
+        "「Leo/need Memoriesガチャ」など5種類のガチャが追加。",
+        "3D衣装が208点追加、「Frosty Ensemble」などが含まれます。",
+        "称号が33点追加。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "イベント「Leo/need Memories」が11月25日から11月29日まで開催されます。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "イベントストーリー「Leo/need Memories」が全20話で追加されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「Leo/need Memoriesガチャ」が11月25日から11月30日まで開催されます。",
+            "「[初心者応援]Leo/need Memories グローアップギフトガチャ」が11月25日から11月30日まで開催されます。",
+            "「[100回限定]Leo/need Memories 育成応援プライズガチャ」が11月25日から11月30日まで開催されます。",
+            "「[Leo/need]★4メンバー確定ガチャ」が11月25日から2027年1月14日まで開催されます。",
+            "「ワールドコスチュームガチャ vol.7」が11月24日から12月3日まで開催されます。"
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D衣装",
+          "items": [
+            "3D衣装が208点追加され、「Frosty Ensemble」などが含まれます。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が33点追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:58:20Z",
+      "headline": "\"Leo/need Memories\" 이벤트와 이벤트 스토리 20화가 추가되었고, 가챠 5종도 추가되었습니다.",
+      "highlights": [
+        "\"Leo/need Memories\" 이벤트와 이벤트 스토리 20화가 추가되었습니다.",
+        "\"Leo/need Memoriesガチャ\" 등 가챠 5종이 추가되었습니다.",
+        "\"Frosty Ensemble\"을 포함해 3D 의상 208종이 추가되었고, 칭호 33종도 추가되었습니다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "이벤트 1종이 추가되었습니다.",
+            "\"Leo/need Memories\" 이벤트의 기간은 11월 25일부터 11월 29일까지입니다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "이벤트 스토리 1종이 추가되었습니다.",
+            "\"Leo/need Memories\" 이벤트 스토리는 20화입니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 5종이 추가되었습니다.",
+            "\"[Leo/need]★4メンバー確定ガチャ\"의 기간은 11월 25일부터 2027년 1월 14일까지입니다.",
+            "\"[初心者応援]Leo/need Memories グローアップギフトガチャ\"의 기간은 11월 25일부터 11월 30일까지입니다.",
+            "\"[100回限定]Leo/need Memories 育成応援プライズガチャ\"의 기간은 11월 25일부터 11월 30일까지입니다.",
+            "\"Leo/need Memoriesガチャ\"의 기간은 11월 25일부터 11월 30일까지입니다.",
+            "\"ワールドコスチュームガチャ vol.7\"의 기간은 11월 24일부터 12월 3일까지입니다."
+          ]
+        },
+        {
+          "category": "costumes",
+          "title": "3D 의상",
+          "items": [
+            "3D 의상 208종이 추가되었습니다.",
+            "\"Frosty Ensemble\" 의상도 추가되었습니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 33종이 추가되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

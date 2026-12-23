@@ -1,0 +1,142 @@
+{
+  "server": "en",
+  "sha": "b0abd391c950a2709408016f7fccdb509bbfb10e",
+  "data_version": "6.1.51.10",
+  "committed_at": "2026-12-11T07:15:51Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:12:54Z",
+      "headline": "「2026 Black Friday 10x Free Gacha」扭蛋开放，歌曲部分有调整。",
+      "highlights": [
+        "「2026 Black Friday 10x Free Gacha」于12月14日至12月18日开放。",
+        "99首歌曲有调整。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增1个扭蛋，开放时间为12月14日至12月18日。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "歌曲有调整。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:12:45Z",
+      "headline": "國際服新增轉蛋「2026 Black Friday 10x Free Gacha」，於12月14日至12月18日開放。",
+      "highlights": [
+        "轉蛋「2026 Black Friday 10x Free Gacha」於12月14日至12月18日開放。",
+        "樂曲有99項調整。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "新增轉蛋「2026 Black Friday 10x Free Gacha」，於12月14日至12月18日開放。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲有99項調整。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:53:13Z",
+      "headline": "The update added the \"2026 Black Friday 10x Free Gacha\" and modified 99 songs.",
+      "highlights": [
+        "The \"2026 Black Friday 10x Free Gacha\" was added, running from December 14 to December 18.",
+        "99 songs were modified."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "The \"2026 Black Friday 10x Free Gacha\" was added.",
+            "It runs from December 14 to December 18."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "99 songs were modified."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:53:13Z",
+      "headline": "「2026 Black Friday 10x Free Gacha」が12月14日から12月18日まで開催され、楽曲99曲の情報も更新されました。",
+      "highlights": [
+        "「2026 Black Friday 10x Free Gacha」が追加されました。",
+        "「2026 Black Friday 10x Free Gacha」は12月14日から12月18日まで開催されます。",
+        "楽曲99曲の情報が更新されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「2026 Black Friday 10x Free Gacha」が追加されました。",
+            "開催期間は12月14日から12月18日までです。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "99曲の情報が更新されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:53:17Z",
+      "headline": "\"2026 Black Friday 10x Free Gacha\"가 추가되었고, 악곡 99개가 수정되었습니다.",
+      "highlights": [
+        "\"2026 Black Friday 10x Free Gacha\"가 12월 14일부터 12월 18일까지 진행됩니다.",
+        "악곡 99개가 수정되었습니다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠에 \"2026 Black Friday 10x Free Gacha\"가 추가되었습니다.",
+            "진행 기간은 12월 14일부터 12월 18일까지입니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 99개가 수정되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}

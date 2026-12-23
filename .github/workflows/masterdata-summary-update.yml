@@ -1,0 +1,105 @@
+name: Masterdata Summary Update
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+    inputs:
+      sha:
+        description: "只处理指定提交（可只写开头几位）；留空则补齐缺少的摘要"
+        required: false
+        default: ""
+        type: string
+      force:
+        description: "强制重新生成（忽略已有输出）"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: masterdata-summary-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONUNBUFFERED: "1"
+      STORY_SUMMARY_API_KEY: ${{ secrets.STORY_SUMMARY_API_KEY }}
+      STORY_SUMMARY_BASE_URL: ${{ vars.STORY_SUMMARY_BASE_URL }}
+      STORY_SUMMARY_MODEL: ${{ vars.STORY_SUMMARY_MODEL }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+
+      - name: Setup uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Install dependencies
+        env:
+          UV_INDEX_URL: https://pypi.org/simple
+        run: uv sync
+
+      # 步骤级超时：超时或部分失败时，后面的提交步骤仍会保存已写入的摘要
+      - name: Generate missing summaries
+        timeout-minutes: 20
+        env:
+          INPUT_SHA: ${{ inputs.sha }}
+          INPUT_FORCE: ${{ inputs.force }}
+        run: |
+          args=()
+          if [ -n "$INPUT_SHA" ]; then
+            args+=(--sha "$INPUT_SHA")
+          fi
+          if [ "$INPUT_FORCE" = "true" ]; then
+            args+=(--force)
+          fi
+          uv run python -m src.cli update-masterdata-summary "${args[@]}"
+
+      - name: Commit and push if changed
+        id: commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ -d data/masterdata_summary ]; then
+            git add data/masterdata_summary/
+          fi
+
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git commit -m "chore(data): masterdata summary update [skip ci]"
+          # 其他定时任务可能刚好也在推送
+          for attempt in 1 2 3; do
+            if git push; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git pull --rebase --autostash
+          done
+          exit 1
+
+      # GITHUB_TOKEN 推送和 [skip ci] 都不会触发 push 工作流；显式派发 Deploy。
+      - name: Trigger deploy
+        if: always() && steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main --repo "$GITHUB_REPOSITORY"

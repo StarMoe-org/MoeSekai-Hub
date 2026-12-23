@@ -1,0 +1,497 @@
+{
+  "server": "en",
+  "sha": "ef1c276a5bd9cbdeb31df1e51db752d49e049745",
+  "data_version": "6.1.50.1",
+  "committed_at": "2026-11-20T12:00:38Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:16:44Z",
+      "headline": "国际服五周年内容登场，新增19个扭蛋、2个活动与5首歌曲。",
+      "highlights": [
+        "「5th Anniversary Free Gacha」于12月7日至2027年1月7日开放，五周年相关扭蛋共新增19个。",
+        "活动「The Sky That Night Was Empty」于11月30日至12月8日举办。",
+        "5首新歌曲登场，包括「FIGHTER」由jon-YAKITORY创作。",
+        "3场虚拟演唱会举办，另有1场虚拟演唱会更新。",
+        "新增38件MySEKAI家具与71个称号。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "共新增2个活动。",
+            "「The Sky That Night Was Empty」于11月30日至12月8日举办。",
+            "「Overcome One's Limits」于11月20日至11月28日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "共新增2个活动剧情。",
+            "「The Sky That Night Was Empty」新增8话活动剧情。",
+            "「Overcome One's Limits」新增8话活动剧情。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "共新增19个扭蛋。",
+            "「Returnee Gacha」于11月19日开放。",
+            "「5th Anniversary Free Gacha」于12月7日至2027年1月7日开放。",
+            "「5th Anniversary Bloom Festival Gacha Dream Pick」于12月7日至12月11日开放。",
+            "「5th Anniversary Memorial Select Gacha」与「5th Anniversary 1/3 Your Pick Gacha (Limited Edition)」于12月7日至12月18日开放。",
+            "「[It's Back] Connecting SEKAI with Ensemble Gacha」与「[It's Back] COLORFUL STAGE!×Ensemble Stars!! Music Crossover Premium Gift Gacha」于11月23日至12月7日开放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡牌",
+          "items": [
+            "共新增4张卡牌。",
+            "「I Suggest Soy Sauce Ramen」（日野森志步，★2）与「With You While You Doubt」（巡音流歌，★3）于11月30日登场。",
+            "「His Faith In Me」（青柳冬弥，★2）与「A Cheer And A Grin」（镜音连，★3）于11月20日登场。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "共新增5首歌曲，另有126首歌曲有更新。",
+            "「Flower Knot」由Kuriyama Yuri创作，于11月30日登场。",
+            "「FIGHTER」由jon-YAKITORY创作，于11月20日登场。",
+            "「Kaiju Ni Naritai」由Sakuzyo创作，于11月23日登场。",
+            "「IMAWANOKIWA」由Iyowa创作，于11月22日登场。",
+            "「0.0000034」由Musanuriyu创作，于11月24日登场。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虚拟演唱会",
+          "items": [
+            "共新增3场虚拟演唱会，另有1场虚拟演唱会更新。",
+            "「Shizuku's Birthday Show 2026」于12月4日至12月8日举办。",
+            "「The Sky That Night Was Empty After Show」于11月30日至12月10日举办。",
+            "「Overcome One's Limits After Show」于11月20日至11月30日举办。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "贴纸",
+          "items": [
+            "共新增2个贴纸。",
+            "「[Stamp] Saki: 100% full power♪」（天马咲希）。",
+            "「[Stamp] Akito: Let's show them what we've got」（东云彰人）。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "共新增38件MySEKAI家具。",
+            "包括「Limited Style #2 KAITO Plushie (L)」「Limited Style #2 KAITO Plushie (M)」「Limited Style #2 KAITO Plushie (S)」与「Limited Style #2 Kanade Plushie (L)」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "共新增71个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:16:56Z",
+      "headline": "5週年紀念系列轉蛋自12月7日起開放，並新增2個活動、5首樂曲與3場虛擬演唱會。",
+      "highlights": [
+        "5週年紀念系列轉蛋自12月7日起陸續開放，包含「5th Anniversary Free Gacha」與「5th Anniversary Bloom Festival Gacha Dream Pick」。",
+        "活動「Overcome One's Limits」於11月20日至11月28日舉辦，「The Sky That Night Was Empty」於11月30日至12月8日舉辦。",
+        "樂曲「FIGHTER」由jon-YAKITORY創作，於11月20日登場。",
+        "虛擬演唱會「Shizuku's Birthday Show 2026」於12月4日至12月8日舉辦。",
+        "卡片「I Suggest Soy Sauce Ramen」是日野森志步的★2卡片，於11月30日登場。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "「Overcome One's Limits」於11月20日至11月28日舉辦。",
+            "「The Sky That Night Was Empty」於11月30日至12月8日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "新增「Overcome One's Limits」活動劇情，共8話。",
+            "新增「The Sky That Night Was Empty」活動劇情，共8話。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "新增19個轉蛋，「Returnee Gacha」於11月19日開放。",
+            "「[It's Back] Connecting SEKAI with Ensemble Gacha」與「[It's Back] COLORFUL STAGE!×Ensemble Stars!! Music Crossover Premium Gift Gacha」於11月23日至12月7日開放。",
+            "「5th Anniversary Run-Up Nightcord at 25:00 Special Prize Gacha」、「5th Anniversary Run-Up Wonderlands×Showtime Special Prize Gacha」、「5th Anniversary Run-Up Vivid BAD SQUAD Special Prize Gacha」、「5th Anniversary Run-Up MORE MORE JUMP! Special Prize Gacha」、「5th Anniversary Run-Up Leo/need Special Prize Gacha」與「5th Anniversary Run-Up VIRTUAL SINGER Special Prize Gacha」於12月4日至12月7日開放。",
+            "「5th Anniversary Free Gacha」於12月7日至2027年1月7日開放。",
+            "「5th Anniversary Bloom Festival Gacha Dream Pick」於12月7日至12月11日開放，「5th Anniversary Memorial Select Gacha」與「5th Anniversary 1/3 Your Pick Gacha (Limited Edition)」於12月7日至12月18日開放。",
+            "「5th Anniversary Nightcord at 25:00 Premium Gift Gacha」、「5th Anniversary Wonderlands×Showtime Premium Gift Gacha」、「5th Anniversary Vivid BAD SQUAD Premium Gift Gacha」、「5th Anniversary MORE MORE JUMP! Premium Gift Gacha」、「5th Anniversary Leo/need Premium Gift Gacha」與「5th Anniversary VIRTUAL SINGER Premium Gift Gacha」於12月7日至12月18日開放。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "卡片",
+          "items": [
+            "「His Faith In Me」是青柳冬彌的★2卡片，於11月20日登場。",
+            "「A Cheer And A Grin」是鏡音連的★3卡片，於11月20日登場。",
+            "「I Suggest Soy Sauce Ramen」是日野森志步的★2卡片，於11月30日登場。",
+            "「With You While You Doubt」是巡音流歌的★3卡片，於11月30日登場。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "新增5首樂曲，另有126首樂曲更新。",
+            "「FIGHTER」由jon-YAKITORY創作，於11月20日登場。",
+            "「IMAWANOKIWA」由Iyowa創作，於11月22日登場。",
+            "「Kaiju Ni Naritai」由Sakuzyo創作，於11月23日登場。",
+            "「0.0000034」由Musanuriyu創作，於11月24日登場。",
+            "「Flower Knot」由Kuriyama Yuri創作，於11月30日登場。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "虛擬演唱會",
+          "items": [
+            "新增3場虛擬演唱會。",
+            "「Overcome One's Limits After Show」於11月20日至11月30日舉辦。",
+            "「The Sky That Night Was Empty After Show」於11月30日至12月10日舉辦。",
+            "「Shizuku's Birthday Show 2026」於12月4日至12月8日舉辦。",
+            "另有1場虛擬演唱會更新。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "貼圖",
+          "items": [
+            "新增2張貼圖。",
+            "「[Stamp] Saki: 100% full power♪」為天馬咲希的貼圖。",
+            "「[Stamp] Akito: Let's show them what we've got」為東雲彰人的貼圖。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增38件MySEKAI家具。",
+            "包含「Limited Style #2 KAITO Plushie (L)」、「Limited Style #2 KAITO Plushie (M)」、「Limited Style #2 KAITO Plushie (S)」與「Limited Style #2 Kanade Plushie (L)」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增71個稱號。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:16:40Z",
+      "headline": "The EN server update brought 19 gachas, including a large 5th Anniversary lineup, along with two new events and five new songs.",
+      "highlights": [
+        "Nineteen gachas were added, among them the 5th Anniversary Free Gacha running from December 7 to January 7, 2027.",
+        "The 5th Anniversary lineup includes Premium Gift Gachas for VIRTUAL SINGER, Leo/need, MORE MORE JUMP!, Vivid BAD SQUAD, Wonderlands×Showtime and Nightcord at 25:00, all from December 7 to December 18.",
+        "Two new events were added: \"Overcome One's Limits\" from November 20 to November 28 and \"The Sky That Night Was Empty\" from November 30 to December 8, each with an eight-episode event story.",
+        "Five songs were added, including \"FIGHTER\" by jon-YAKITORY and \"IMAWANOKIWA\" by Iyowa.",
+        "Four new cards were added, featuring Shiho Hinomori, Megurine Luka, Toya Aoyagi and Kagamine Len."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "Two events were added: \"Overcome One's Limits\" runs from November 20 to November 28, and \"The Sky That Night Was Empty\" runs from November 30 to December 8."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "Two event stories were added, each with 8 episodes.",
+            "\"Overcome One's Limits\" and \"The Sky That Night Was Empty\" are both available as 8-episode stories."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Nineteen gachas were added in total.",
+            "The 5th Anniversary Free Gacha runs from December 7 to January 7, 2027, and the 5th Anniversary Bloom Festival Gacha Dream Pick runs from December 7 to December 11.",
+            "The 5th Anniversary Memorial Select Gacha and the 5th Anniversary 1/3 Your Pick Gacha (Limited Edition) both run from December 7 to December 18.",
+            "Premium Gift Gachas for VIRTUAL SINGER, Leo/need, MORE MORE JUMP!, Vivid BAD SQUAD, Wonderlands×Showtime and Nightcord at 25:00 run from December 7 to December 18.",
+            "Run-Up Special Prize Gachas for the same six groups ran from December 4 to December 7.",
+            "\"Returnee Gacha\" started on November 19, and \"[It's Back] Connecting SEKAI with Ensemble Gacha\" and \"[It's Back] COLORFUL STAGE!×Ensemble Stars!! Music Crossover Premium Gift Gacha\" run from November 23 to December 7."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "Cards",
+          "items": [
+            "Four cards were added.",
+            "\"His Faith In Me\" is a ★2 Toya Aoyagi card available from November 20, and \"A Cheer And A Grin\" is a ★3 Kagamine Len card available from November 20.",
+            "\"I Suggest Soy Sauce Ramen\" is a ★2 Shiho Hinomori card available from November 30, and \"With You While You Doubt\" is a ★3 Megurine Luka card available from November 30."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "Five songs were added, and 126 songs were modified.",
+            "\"FIGHTER\" by jon-YAKITORY was added on November 20, and \"IMAWANOKIWA\" by Iyowa on November 22.",
+            "\"Kaiju Ni Naritai\" by Sakuzyo was added on November 23, and \"0.0000034\" by Musanuriyu on November 24.",
+            "\"Flower Knot\" by Kuriyama Yuri was added on November 30."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "Virtual Lives",
+          "items": [
+            "Three virtual lives were added, and one was modified.",
+            "\"Overcome One's Limits After Show\" runs from November 20 to November 30, and \"The Sky That Night Was Empty After Show\" runs from November 30 to December 10.",
+            "\"Shizuku's Birthday Show 2026\" runs from December 4 to December 8."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "Stamps",
+          "items": [
+            "Two stamps were added: \"[Stamp] Saki: 100% full power♪\" for Saki Tenma and \"[Stamp] Akito: Let's show them what we've got\" for Akito Shinonome."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "Thirty-eight MySEKAI fixtures were added, including the Limited Style #2 plushies for KAITO and Kanade in L, M and S sizes."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "Seventy-one honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:16:43Z",
+      "headline": "5周年記念のガチャが多数追加され、新しいイベントや楽曲も登場しました。",
+      "highlights": [
+        "5周年関連のガチャを含む19種のガチャが追加されました。",
+        "イベント「Overcome One's Limits」と「The Sky That Night Was Empty」の2つが追加されました。",
+        "楽曲が5曲追加され、カードが4枚追加されました。",
+        "バーチャルライブが3本追加されました。",
+        "マイセカイ家具が38点、称号が71点追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "「Overcome One's Limits」が11月20日から11月28日まで開催されます。",
+            "「The Sky That Night Was Empty」が11月30日から12月8日まで開催されます。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "「Overcome One's Limits」のイベントストーリー全8話が追加されました。",
+            "「The Sky That Night Was Empty」のイベントストーリー全8話が追加されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "5周年関連を含む19種のガチャが追加されました。",
+            "「5th Anniversary Free Gacha」は12月7日から2027年1月7日まで開催されます。",
+            "各ユニットの5th Anniversary Premium Gift Gachaは12月7日から12月18日まで開催されます。",
+            "各ユニットの5th Anniversary Run-Up Special Prize Gachaは12月4日から12月7日まで開催されます。",
+            "「5th Anniversary Bloom Festival Gacha Dream Pick」「5th Anniversary Memorial Select Gacha」「5th Anniversary 1/3 Your Pick Gacha (Limited Edition)」は12月7日から開催されます。",
+            "「Returnee Gacha」は11月19日から、「[It's Back] Connecting SEKAI with Ensemble Gacha」と「[It's Back] COLORFUL STAGE!×Ensemble Stars!! Music Crossover Premium Gift Gacha」は11月23日から12月7日まで開催されます。"
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "カード",
+          "items": [
+            "「His Faith In Me」青柳冬弥 ★2が11月20日から追加されました。",
+            "「A Cheer And A Grin」鏡音レン ★3が11月20日から追加されました。",
+            "「I Suggest Soy Sauce Ramen」日野森志歩 ★2が11月30日から追加されました。",
+            "「With You While You Doubt」巡音ルカ ★3が11月30日から追加されました。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "「FIGHTER」制作 jon-YAKITORYが11月20日から追加されました。",
+            "「IMAWANOKIWA」制作 Iyowaが11月22日から追加されました。",
+            "「Kaiju Ni Naritai」制作 Sakuzyoが11月23日から追加されました。",
+            "「0.0000034」制作 Musanuriyuが11月24日から追加されました。",
+            "「Flower Knot」制作 Kuriyama Yuriが11月30日から追加されました。",
+            "楽曲は5曲追加され、126曲が変更されました。"
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "バーチャルライブ",
+          "items": [
+            "「Overcome One's Limits After Show」が11月20日から11月30日まで開催されます。",
+            "「The Sky That Night Was Empty After Show」が11月30日から12月10日まで開催されます。",
+            "「Shizuku's Birthday Show 2026」が12月4日から12月8日まで開催されます。",
+            "バーチャルライブが3本追加され、1本が変更されました。"
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "スタンプ",
+          "items": [
+            "「[Stamp] Saki: 100% full power♪」天馬咲希のスタンプが追加されました。",
+            "「[Stamp] Akito: Let's show them what we've got」東雲彰人のスタンプが追加されました。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具が38点追加されました。",
+            "「Limited Style #2 KAITO Plushie (L)」「Limited Style #2 KAITO Plushie (M)」「Limited Style #2 KAITO Plushie (S)」「Limited Style #2 Kanade Plushie (L)」などが含まれます。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が71点追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:17:00Z",
+      "headline": "5주년 기념 가챠가 다수 추가되고 새 이벤트와 신곡, 카드도 함께 추가됐다.",
+      "highlights": [
+        "\"5th Anniversary Free Gacha\"가 12월 7일부터 2027년 1월 7일까지 진행된다.",
+        "새 이벤트 \"Overcome One's Limits\"와 \"The Sky That Night Was Empty\"가 추가됐다.",
+        "새 악곡 \"FIGHTER\"와 \"IMAWANOKIWA\"가 추가됐다.",
+        "새 카드 \"With You While You Doubt\"가 메구리네 루카의 ★3 카드로 추가됐다.",
+        "\"Shizuku's Birthday Show 2026\" 버추얼 라이브가 12월 4일부터 12월 8일까지 진행된다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "이벤트 2종이 추가됐다.",
+            "\"Overcome One's Limits\"가 11월 20일부터 11월 28일까지 진행된다.",
+            "\"The Sky That Night Was Empty\"가 11월 30일부터 12월 8일까지 진행된다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "이벤트 스토리 2종이 추가됐다.",
+            "\"Overcome One's Limits\"는 8화다.",
+            "\"The Sky That Night Was Empty\"는 8화다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 19종이 추가됐다.",
+            "\"Returnee Gacha\"가 11월 19일부터 진행된다.",
+            "\"5th Anniversary Run-Up VIRTUAL SINGER Special Prize Gacha\"가 12월 4일부터 12월 7일까지 진행된다.",
+            "\"5th Anniversary Free Gacha\"가 12월 7일부터 2027년 1월 7일까지 진행된다.",
+            "\"5th Anniversary Memorial Select Gacha\", \"5th Anniversary 1/3 Your Pick Gacha (Limited Edition)\", \"5th Anniversary Nightcord at 25:00 Premium Gift Gacha\"가 12월 7일부터 12월 18일까지 진행된다.",
+            "\"[It's Back] Connecting SEKAI with Ensemble Gacha\"와 \"[It's Back] COLORFUL STAGE!×Ensemble Stars!! Music Crossover Premium Gift Gacha\"가 11월 23일부터 12월 7일까지 진행된다."
+          ]
+        },
+        {
+          "category": "cards",
+          "title": "카드",
+          "items": [
+            "카드 4종이 추가됐다.",
+            "11월 20일에는 아오야기 토야의 ★2 \"His Faith In Me\"와 카가미네 렌의 ★3 \"A Cheer And A Grin\"이 추가됐다.",
+            "11월 30일에는 히노모리 시호의 ★2 \"I Suggest Soy Sauce Ramen\"과 메구리네 루카의 ★3 \"With You While You Doubt\"가 추가됐다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 5곡이 추가되고 126곡의 정보가 변경됐다.",
+            "\"FIGHTER\"는 jon-YAKITORY가 작곡했으며 11월 20일에 추가됐다.",
+            "\"IMAWANOKIWA\"는 Iyowa가 작곡했으며 11월 22일에 추가됐다.",
+            "\"Kaiju Ni Naritai\"는 Sakuzyo가 작곡했으며 11월 23일에 추가됐다.",
+            "\"0.0000034\"는 Musanuriyu가 작곡했으며 11월 24일에 추가됐다.",
+            "\"Flower Knot\"는 Kuriyama Yuri가 작곡했으며 11월 30일에 추가됐다."
+          ]
+        },
+        {
+          "category": "virtualLives",
+          "title": "버추얼 라이브",
+          "items": [
+            "버추얼 라이브 3종이 추가되고 1종의 정보가 변경됐다.",
+            "\"Overcome One's Limits After Show\"가 11월 20일부터 11월 30일까지 진행된다.",
+            "\"The Sky That Night Was Empty After Show\"가 11월 30일부터 12월 10일까지 진행된다.",
+            "\"Shizuku's Birthday Show 2026\"이 12월 4일부터 12월 8일까지 진행된다."
+          ]
+        },
+        {
+          "category": "stamps",
+          "title": "스탬프",
+          "items": [
+            "스탬프 2종이 추가됐다.",
+            "\"[Stamp] Saki: 100% full power♪\"는 텐마 사키의 스탬프다.",
+            "\"[Stamp] Akito: Let's show them what we've got\"는 시노노메 아키토의 스탬프다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 38종이 추가됐다.",
+            "\"Limited Style #2 KAITO Plushie (L)\", \"Limited Style #2 KAITO Plushie (M)\", \"Limited Style #2 KAITO Plushie (S)\", \"Limited Style #2 Kanade Plushie (L)\"가 추가됐다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 71종이 추가됐다."
+          ]
+        }
+      ]
+    }
+  }
+}

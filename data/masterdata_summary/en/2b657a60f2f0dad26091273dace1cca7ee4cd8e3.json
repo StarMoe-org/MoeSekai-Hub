@@ -1,0 +1,118 @@
+{
+  "server": "en",
+  "sha": "2b657a60f2f0dad26091273dace1cca7ee4cd8e3",
+  "data_version": "6.1.50.30",
+  "committed_at": "2026-11-26T07:15:48Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:15:19Z",
+      "headline": "本次更新新增了7个扭蛋，「2026 Black Friday Premium Gift Gacha」于11月27日至12月7日开放。",
+      "highlights": [
+        "「2026 Black Friday Premium Gift Gacha」于11月27日至12月7日开放。",
+        "「2026 Black Friday 10x Free Gacha」于11月27日、11月28日、11月29日、11月30日及12月1日开放。",
+        "「[Friend Invitation] 4★ Character Guaranteed Gacha」于12月6日至2027年1月31日开放。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "「2026 Black Friday Premium Gift Gacha」于11月27日至12月7日开放。",
+            "「2026 Black Friday 10x Free Gacha」于11月27日、11月28日、11月29日、11月30日及12月1日开放。",
+            "「[Friend Invitation] 4★ Character Guaranteed Gacha」于12月6日至2027年1月31日开放。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T07:15:15Z",
+      "headline": "國際服新增7項轉蛋，包括11月27日開放的「2026 Black Friday Premium Gift Gacha」及「2026 Black Friday 10x Free Gacha」。",
+      "highlights": [
+        "「2026 Black Friday Premium Gift Gacha」於11月27日開放，至12月7日。",
+        "「2026 Black Friday 10x Free Gacha」於11月27日、11月28日、11月29日、11月30日及12月1日開放。",
+        "「[Friend Invitation] 4★ Character Guaranteed Gacha」於12月6日開放，至2027年1月31日。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "「2026 Black Friday Premium Gift Gacha」於11月27日開放，至12月7日。",
+            "「2026 Black Friday 10x Free Gacha」於11月27日、11月28日、11月29日、11月30日及12月1日開放。",
+            "「[Friend Invitation] 4★ Character Guaranteed Gacha」於12月6日開放，至2027年1月31日。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:57:02Z",
+      "headline": "Seven gachas were added, including the \"2026 Black Friday Premium Gift Gacha\" and the \"2026 Black Friday 10x Free Gacha\".",
+      "highlights": [
+        "The \"2026 Black Friday Premium Gift Gacha\" was added for November 27 to December 7.",
+        "The \"2026 Black Friday 10x Free Gacha\" was added for November 27, November 28, November 29, November 30 and December 1.",
+        "The \"[Friend Invitation] 4★ Character Guaranteed Gacha\" was added for December 6 to January 31, 2027."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "The \"2026 Black Friday Premium Gift Gacha\" was added for November 27 to December 7.",
+            "The \"2026 Black Friday 10x Free Gacha\" was added for November 27, November 28, November 29, November 30 and December 1.",
+            "The \"[Friend Invitation] 4★ Character Guaranteed Gacha\" was added for December 6 to January 31, 2027."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:57:00Z",
+      "headline": "ガチャが7件追加されました。",
+      "highlights": [
+        "「2026 Black Friday Premium Gift Gacha」が11月27日から12月7日まで開催。",
+        "「2026 Black Friday 10x Free Gacha」が11月27日から12月1日まで開催。",
+        "「[Friend Invitation] 4★ Character Guaranteed Gacha」が12月6日から2027年1月31日まで開催。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「2026 Black Friday Premium Gift Gacha」が11月27日から12月7日まで開催。",
+            "「2026 Black Friday 10x Free Gacha」が11月27日から12月1日まで開催。",
+            "「[Friend Invitation] 4★ Character Guaranteed Gacha」が12月6日から2027年1月31日まで開催。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T06:57:13Z",
+      "headline": "가챠 7종이 새로 추가되었으며, \"2026 Black Friday Premium Gift Gacha\"와 \"2026 Black Friday 10x Free Gacha\", \"[Friend Invitation] 4★ Character Guaranteed Gacha\"가 포함되었습니다.",
+      "highlights": [
+        "\"2026 Black Friday Premium Gift Gacha\"가 11월 27일부터 12월 7일까지 추가되었습니다.",
+        "\"2026 Black Friday 10x Free Gacha\"가 11월 27일부터 12월 1일까지 날짜별로 추가되었습니다.",
+        "\"[Friend Invitation] 4★ Character Guaranteed Gacha\"가 12월 6일부터 2027년 1월 31일까지 추가되었습니다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"2026 Black Friday Premium Gift Gacha\"가 11월 27일부터 12월 7일까지 추가되었습니다.",
+            "\"2026 Black Friday 10x Free Gacha\"가 11월 27일, 11월 28일, 11월 29일, 11월 30일, 12월 1일에 각각 추가되었습니다.",
+            "\"[Friend Invitation] 4★ Character Guaranteed Gacha\"가 12월 6일부터 2027년 1월 31일까지 추가되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}
