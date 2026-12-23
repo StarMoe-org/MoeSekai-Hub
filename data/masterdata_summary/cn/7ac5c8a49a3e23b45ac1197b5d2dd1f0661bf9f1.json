@@ -1,0 +1,305 @@
+{
+  "server": "cn",
+  "sha": "7ac5c8a49a3e23b45ac1197b5d2dd1f0661bf9f1",
+  "data_version": "6.4.1.16",
+  "committed_at": "2026-12-23T08:14:22Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T15:53:37Z",
+      "headline": "本次更新新增9首歌曲、11个扭蛋、65件MySEKAI家具和5个称号，其中「ヤンキーボーイ・ヤンキーガール」于2027年1月1日登场。",
+      "highlights": [
+        "「ヤンキーボーイ・ヤンキーガール」由トーマ创作，于2027年1月1日登场。",
+        "「[复刻]在音乐响起的街角 招募」于2027年1月2日至2027年1月16日开放。",
+        "「Rabbit Kingdom♡招募」于2027年2月19日至2027年2月28日开放。",
+        "MySEKAI新增了「[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/L」和「[リミテッドスタイル vol.4] レンのぬいぐるみ/L」。"
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "活动剧情有1处调整。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增11个扭蛋，另有11个扭蛋有调整，6个扭蛋已从列表中移除。",
+            "「[复刻]在音乐响起的街角 招募」于2027年1月2日至2027年1月16日开放，「[复刻]Fly to the future!!招募」于2027年1月30日至2027年2月13日开放。",
+            "「[复刻]如梦似幻☆梦境般的乐园招募」于2027年1月16日至2027年1月30日开放，「[冬日]服装特惠招募」于2027年1月9日至2027年1月23日开放。",
+            "「[City Pop]服装特惠招募」于2027年1月23日至2027年2月6日开放，「转瞬间Sunny days招募」于2027年2月10日至2027年2月19日开放。",
+            "「[复刻]The Party Of Blast!!招募」于2027年2月12日至2027年2月21日开放，「[复刻]Night sweet meal招募」于2027年2月12日至2027年2月21日开放。",
+            "「[KAITO]HAPPY ANNIVERSARY Memories招募」于2027年2月13日至2027年2月19日开放，「[KAITO]HAPPY ANNIVERSARY 2027招募」于2027年2月13日至2027年2月19日开放，「Rabbit Kingdom♡招募」于2027年2月19日至2027年2月28日开放。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "新增9首歌曲，另有633首歌曲有调整。",
+            "「ヤンキーボーイ・ヤンキーガール」由トーマ创作，于2027年1月1日登场；「erase or zero」由HzEdge（クリスタルP）创作，于2027年1月2日登场。",
+            "「惑星ループ」由ナユタン星人创作，于2027年1月3日登场；「君が飛び降りるのならば」由Omoi创作，于2027年1月4日登场；「鎖の少女-Re Alive-」由のぼる↑创作，于2027年1月5日登场。",
+            "「Internet Junk Junkie」由Capchii创作，于2027年1月9日登场；「黒塗り世界宛て書簡」由フロクロ创作，于2027年1月14日登场。",
+            "「アリア」由なちぴ创作，于2027年1月26日登场；「幕を下ろそう、パレードへ」由海茶、多良レイト创作，于2027年1月30日登场。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增65件MySEKAI家具，另有70件有调整。",
+            "新增家具包括「[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/L」、「[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/M」、「[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/S」和「[リミテッドスタイル vol.4] レンのぬいぐるみ/L」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增5个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T15:53:38Z",
+      "headline": "本次更新新增了「ヤンキーボーイ・ヤンキーガール」等9首樂曲與「Rabbit Kingdom♡招募」等轉蛋，並加入65件MySEKAI家具和5個稱號。",
+      "highlights": [
+        "新樂曲包含由トーマ創作的「ヤンキーボーイ・ヤンキーガール」與由ナユタン星人創作的「惑星ループ」。",
+        "轉蛋新增了「Rabbit Kingdom♡招募」、「[KAITO]HAPPY ANNIVERSARY 2027招募」與「[复刻]Fly to the future!!招募」等。",
+        "MySEKAI家具新增「[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/L」等品項。",
+        "稱號新增5個；活動劇情有1則更新。"
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "活動劇情有1則更新。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "轉蛋新增11個、變更11個、移除6個。",
+            "新增的「[City Pop]服装特惠招募」於2027年1月23日開放至2027年2月6日，「[冬日]服装特惠招募」於2027年1月9日開放至2027年1月23日。",
+            "「Rabbit Kingdom♡招募」於2027年2月19日開放至2027年2月28日，「[KAITO]HAPPY ANNIVERSARY Memories招募」與「[KAITO]HAPPY ANNIVERSARY 2027招募」於2027年2月13日開放至2027年2月19日。",
+            "「[复刻]The Party Of Blast!!招募」與「[复刻]Night sweet meal招募」於2027年2月12日開放至2027年2月21日，「转瞬间Sunny days招募」於2027年2月10日開放至2027年2月19日。",
+            "「[复刻]在音乐响起的街角 招募」於2027年1月2日開放至2027年1月16日，「[复刻]Fly to the future!!招募」於2027年1月30日開放至2027年2月13日，「[复刻]如梦似幻☆梦境般的乐园招募」於2027年1月16日開放至2027年1月30日。",
+            "移除的轉蛋包含「[居家]服装特惠招募」、「[复刻]在「SEKAI」Hello♡美妙的邂逅 招募」、「[COLORFUL LIVE 5th 举办纪念]高级礼物招募」、「[復刻]晶莹的回忆 招募」、「Human×Tech招募」與「[复刻]妖物横行的京都招募」。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "樂曲新增9首、變更633首。",
+            "「ヤンキーボーイ・ヤンキーガール」由トーマ創作，於2027年1月1日登場；「erase or zero」由HzEdge（クリスタルP）創作，於2027年1月2日登場；「惑星ループ」由ナユタン星人創作，於2027年1月3日登場。",
+            "「君が飛び降りるのならば」由Omoi創作，於2027年1月4日登場；「鎖の少女-Re Alive-」由のぼる↑創作，於2027年1月5日登場；「Internet Junk Junkie」由Capchii創作，於2027年1月9日登場。",
+            "「黒塗り世界宛て書簡」由フロクロ創作，於2027年1月14日登場；「アリア」由なちぴ創作，於2027年1月26日登場；「幕を下ろそう、パレードへ」由海茶、多良レイト創作，於2027年1月30日登場。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "MySEKAI家具新增65件、變更70件。",
+            "新增的家具包含「[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/L」、「[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/M」、「[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/S」與「[リミテッドスタイル vol.4] レンのぬいぐるみ/L」。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "稱號新增5個。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T15:53:34Z",
+      "headline": "The update added 11 gachas, 9 songs, 65 MySEKAI fixtures and 5 honors.",
+      "highlights": [
+        "New gachas include \"[KAITO]HAPPY ANNIVERSARY 2027招募\" and \"Rabbit Kingdom♡招募\".",
+        "New songs include \"ヤンキーボーイ・ヤンキーガール\" by トーマ and \"アリア\" by なちぴ.",
+        "New MySEKAI fixtures include \"[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/L\".",
+        "New honors were also added."
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "One event story was modified."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "11 gachas were added, 11 were modified and 6 were removed.",
+            "Added gachas included \"[City Pop]服装特惠招募\" from January 23, 2027 to February 6, 2027 and \"[冬日]服装特惠招募\" from January 9, 2027 to January 23, 2027.",
+            "The added lineup also included \"[KAITO]HAPPY ANNIVERSARY Memories招募\" and \"[KAITO]HAPPY ANNIVERSARY 2027招募\", both from February 13, 2027 to February 19, 2027.",
+            "Other additions were \"[复刻]The Party Of Blast!!招募\" and \"[复刻]Night sweet meal招募\", both from February 12, 2027 to February 21, 2027, and \"转瞬间Sunny days招募\" from February 10, 2027 to February 19, 2027.",
+            "\"[复刻]在音乐响起的街角 招募\" was added with dates from January 2, 2027 to January 16, 2027, and \"[复刻]Fly to the future!!招募\" from January 30, 2027 to February 13, 2027.",
+            "\"[复刻]如梦似幻☆梦境般的乐园招募\" was added with dates from January 16, 2027 to January 30, 2027. Removed gachas included \"[居家]服装特惠招募\", \"[復刻]晶莹的回忆 招募\" and \"Human×Tech招募\"."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "9 songs were added and 633 were modified.",
+            "\"ヤンキーボーイ・ヤンキーガール\" by トーマ was added with a start date of January 1, 2027, and \"erase or zero\" by HzEdge（クリスタルP） with a start date of January 2, 2027.",
+            "\"惑星ループ\" by ナユタン星人 was added with a start date of January 3, 2027, and \"君が飛び降りるのならば\" by Omoi with a start date of January 4, 2027.",
+            "\"鎖の少女-Re Alive-\" by のぼる↑ was added with a start date of January 5, 2027, and \"Internet Junk Junkie\" by Capchii with a start date of January 9, 2027.",
+            "\"黒塗り世界宛て書簡\" by フロクロ was added with a start date of January 14, 2027, and \"アリア\" by なちぴ with a start date of January 26, 2027.",
+            "\"幕を下ろそう、パレードへ\" by 海茶、多良レイト was added with a start date of January 30, 2027."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "65 MySEKAI fixtures were added and 70 were modified.",
+            "Added fixtures included \"[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/L\", \"[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/M\", \"[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/S\" and \"[リミテッドスタイル vol.4] レンのぬいぐるみ/L\"."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "Five honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T15:53:18Z",
+      "headline": "9曲の楽曲と11種のガチャが追加され、マイセカイ家具も65種増えました。",
+      "highlights": [
+        "「ヤンキーボーイ・ヤンキーガール」など9曲の楽曲が追加されました。",
+        "ガチャが11種追加され、2027年1月から2月にかけて順次開催されます。",
+        "「[KAITO]HAPPY ANNIVERSARY 2027招募」などKAITOのガチャも追加されました。",
+        "マイセカイ家具が65種追加されました。",
+        "称号が5種追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "イベントストーリーが1件変更されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャは11種が追加され、11種が変更され、「[居家]服装特惠招募」など6種が一覧から削除されました。",
+            "「[复刻]在音乐响起的街角 招募」が2027年1月2日から2027年1月16日まで、「[冬日]服装特惠招募」が2027年1月9日から2027年1月23日まで開催されます。",
+            "「[复刻]如梦似幻☆梦境般的乐园招募」が2027年1月16日から2027年1月30日まで、「[City Pop]服装特惠招募」が2027年1月23日から2027年2月6日まで、「[复刻]Fly to the future!!招募」が2027年1月30日から2027年2月13日まで開催されます。",
+            "「转瞬间Sunny days招募」が2027年2月10日から2027年2月19日まで、「[复刻]The Party Of Blast!!招募」と「[复刻]Night sweet meal招募」が2027年2月12日から2027年2月21日まで開催されます。",
+            "「[KAITO]HAPPY ANNIVERSARY Memories招募」と「[KAITO]HAPPY ANNIVERSARY 2027招募」が2027年2月13日から2027年2月19日まで開催されます。",
+            "「Rabbit Kingdom♡招募」が2027年2月19日から2027年2月28日まで開催されます。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲は9曲が追加され、633曲が変更されました。",
+            "「ヤンキーボーイ・ヤンキーガール」（制作：トーマ）が2027年1月1日、「erase or zero」（制作：HzEdge（クリスタルP））が2027年1月2日、「惑星ループ」（制作：ナユタン星人）が2027年1月3日、「君が飛び降りるのならば」（制作：Omoi）が2027年1月4日、「鎖の少女-Re Alive-」（制作：のぼる↑）が2027年1月5日に追加されました。",
+            "「Internet Junk Junkie」（制作：Capchii）が2027年1月9日、「黒塗り世界宛て書簡」（制作：フロクロ）が2027年1月14日、「アリア」（制作：なちぴ）が2027年1月26日、「幕を下ろそう、パレードへ」（制作：海茶、多良レイト）が2027年1月30日に追加されました。"
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "マイセカイ家具は65種が追加され、70種が変更されました。",
+            "「[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/L」「[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/M」「[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/S」が追加されました。",
+            "「[リミテッドスタイル vol.4] レンのぬいぐるみ/L」も追加されました。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が5種追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-23T15:53:31Z",
+      "headline": "악곡 9곡과 가챠 11개가 새로 추가되고, 마이세카이 가구 65종이 늘어났습니다.",
+      "highlights": [
+        "새 악곡 9곡이 2027년 1월 1일부터 1월 30일 사이에 차례로 추가되었습니다.",
+        "가챠 11개가 새로 추가되었고, 11개가 변경되었습니다.",
+        "마이세카이 가구 65종이 추가되고 70종이 변경되었습니다.",
+        "칭호 5개가 새로 추가되었습니다."
+      ],
+      "sections": [
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "이벤트 스토리 1개가 변경되었습니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 11개가 추가되었고, 11개가 변경되었으며, 6개가 목록에서 빠졌습니다.",
+            "\"转瞬间Sunny days招募\"가 2027년 2월 10일부터 2월 19일까지 진행됩니다.",
+            "\"[KAITO]HAPPY ANNIVERSARY 2027招募\"와 \"[KAITO]HAPPY ANNIVERSARY Memories招募\"가 2027년 2월 13일부터 2월 19일까지 진행됩니다.",
+            "\"[复刻]The Party Of Blast!!招募\"와 \"[复刻]Night sweet meal招募\"가 2027년 2월 12일부터 2월 21일까지 진행됩니다.",
+            "\"Rabbit Kingdom♡招募\"가 2027년 2월 19일부터 2월 28일까지 진행됩니다.",
+            "\"[City Pop]服装特惠招募\"가 2027년 1월 23일부터 2월 6일까지, \"[冬日]服装特惠招募\"가 2027년 1월 9일부터 1월 23일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "악곡 9곡이 추가되었고 633곡이 변경되었습니다.",
+            "\"ヤンキーボーイ・ヤンキーガール\"이 2027년 1월 1일, \"erase or zero\"가 2027년 1월 2일에 추가되었습니다. 작곡은 각각 トーマ, HzEdge（クリスタルP）입니다.",
+            "\"惑星ループ\"가 2027년 1월 3일, \"君が飛び降りるのならば\"가 2027년 1월 4일에 추가되었습니다. 작곡은 각각 ナユタン星人, Omoi입니다.",
+            "\"鎖の少女-Re Alive-\"가 2027년 1월 5일, \"Internet Junk Junkie\"가 2027년 1월 9일에 추가되었습니다. 작곡은 각각 のぼる↑, Capchii입니다.",
+            "\"黒塗り世界宛て書簡\"이 2027년 1월 14일, \"アリア\"가 2027년 1월 26일에 추가되었습니다. 작곡은 각각 フロクロ, なちぴ입니다.",
+            "\"幕を下ろそう、パレードへ\"가 2027년 1월 30일에 추가되었습니다. 작곡은 海茶、多良レイト입니다."
+          ]
+        },
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 65종이 추가되었고 70종이 변경되었습니다.",
+            "\"[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/L\", \"[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/M\", \"[リミテッドスタイル vol.4] MEIKOのぬいぐるみ/S\"가 추가되었습니다.",
+            "\"[リミテッドスタイル vol.4] レンのぬいぐるみ/L\"가 추가되었습니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 5개가 새로 추가되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}
