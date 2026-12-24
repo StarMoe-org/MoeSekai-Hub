@@ -1,0 +1,114 @@
+{
+  "server": "en",
+  "sha": "14a00dab364e5c8d01646146e29f64833fd896b1",
+  "data_version": "6.2.0.10",
+  "committed_at": "2026-12-24T07:15:53Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-24T10:43:10Z",
+      "headline": "歌曲「Radiant Revival」将于12月25日登场。",
+      "highlights": [
+        "新增歌曲「Radiant Revival」，由Jamie Paige创作。",
+        "「Radiant Revival」于12月25日登场。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "新增歌曲「Radiant Revival」，由Jamie Paige创作。",
+            "「Radiant Revival」于12月25日登场。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-24T10:43:15Z",
+      "headline": "新增1首樂曲「Radiant Revival」，由Jamie Paige創作，於12月25日登場。",
+      "highlights": [
+        "本次新增的樂曲為「Radiant Revival」。",
+        "由Jamie Paige創作。",
+        "於12月25日登場。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "「Radiant Revival」由Jamie Paige創作，於12月25日登場。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-24T10:43:11Z",
+      "headline": "The update added the song \"Radiant Revival\", starting December 25.",
+      "highlights": [
+        "The song \"Radiant Revival\" was added.",
+        "It was written by Jamie Paige.",
+        "It starts on December 25."
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "The song \"Radiant Revival\" was added.",
+            "It was written by Jamie Paige.",
+            "It starts on December 25."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-24T10:43:15Z",
+      "headline": "楽曲「Radiant Revival」が12月25日から追加されました。",
+      "highlights": [
+        "楽曲「Radiant Revival」が追加されました。",
+        "制作はJamie Paigeです。",
+        "12月25日からです。"
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "楽曲「Radiant Revival」が追加されました。",
+            "制作はJamie Paigeです。",
+            "12月25日からです。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-24T10:43:17Z",
+      "headline": "글로벌 서버에 신곡 \"Radiant Revival\"이 추가되어 12월 25일부터 만나볼 수 있습니다.",
+      "highlights": [
+        "신곡 \"Radiant Revival\"이 추가되었습니다.",
+        "추가된 악곡은 총 1곡입니다.",
+        "\"Radiant Revival\"은 12월 25일부터 등장하며 작곡은 Jamie Paige입니다."
+      ],
+      "sections": [
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "신곡 \"Radiant Revival\"이 추가되었습니다.",
+            "\"Radiant Revival\"은 12월 25일부터 등장합니다.",
+            "작곡은 Jamie Paige입니다."
+          ]
+        }
+      ]
+    }
+  }
+}
