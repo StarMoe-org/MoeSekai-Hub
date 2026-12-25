@@ -1,0 +1,283 @@
+{
+  "server": "jp",
+  "sha": "0a4b7f976c86e0592e5d2f3f8a0517c6e09e6cf9",
+  "data_version": "7.2.0.40",
+  "committed_at": "2026-12-25T02:30:56Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-25T03:14:24Z",
+      "headline": "「バーチャル・シンガー Memories」活动与相关扭蛋开放，并新增两首歌曲。",
+      "highlights": [
+        "活动「バーチャル・シンガー Memories」于12月26日至12月30日举办，活动剧情共20话。",
+        "「バーチャル・シンガー Memoriesガチャ」等5个扭蛋开放，其中「行く年来る年スペシャルプライズガチャ」于12月28日至12月31日开放。",
+        "歌曲「まるで二重振り子のセカイ！」由霧四面体创作，于12月26日登场。",
+        "歌曲「BOSS」由NIL创作，于12月29日登场。",
+        "新增33个称号。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活动",
+          "items": [
+            "活动「バーチャル・シンガー Memories」于12月26日至12月30日举办。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活动剧情",
+          "items": [
+            "活动剧情「バーチャル・シンガー Memories」共20话。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "「バーチャル・シンガー Memoriesガチャ」于12月26日至12月31日开放。",
+            "「[初心者応援]バーチャル・シンガー Memories グローアップギフトガチャ」于12月26日至12月31日开放。",
+            "「[100回限定]バーチャル・シンガー Memories 育成応援プライズガチャ」于12月26日至12月31日开放。",
+            "「[バーチャル・シンガー]★4メンバー確定ガチャ」于12月26日至2027年2月14日开放。",
+            "「行く年来る年スペシャルプライズガチャ」于12月28日至12月31日开放。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "歌曲",
+          "items": [
+            "「まるで二重振り子のセカイ！」，由霧四面体创作，于12月26日登场。",
+            "「BOSS」，由NIL创作，于12月29日登场。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "新增33个称号。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-25T03:14:33Z",
+      "headline": "「バーチャル・シンガー Memories」活動於12月26日舉辦，並開放5個轉蛋、新增2首樂曲。",
+      "highlights": [
+        "活動「バーチャル・シンガー Memories」於12月26日至12月30日舉辦，活動劇情全20話。",
+        "5個轉蛋開放，包含「バーチャル・シンガー Memoriesガチャ」與「行く年来る年スペシャルプライズガチャ」。",
+        "樂曲「BOSS」與「まるで二重振り子のセカイ！」登場。",
+        "新增33個稱號。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "活動",
+          "items": [
+            "活動「バーチャル・シンガー Memories」於12月26日至12月30日舉辦。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "活動劇情",
+          "items": [
+            "新增活動劇情「バーチャル・シンガー Memories」，全20話。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "「バーチャル・シンガー Memoriesガチャ」於12月26日至12月31日開放。",
+            "「行く年来る年スペシャルプライズガチャ」於12月28日至12月31日開放。",
+            "「[バーチャル・シンガー]★4メンバー確定ガチャ」於12月26日至2027年2月14日開放。",
+            "「[初心者応援]バーチャル・シンガー Memories グローアップギフトガチャ」於12月26日至12月31日開放。",
+            "「[100回限定]バーチャル・シンガー Memories 育成応援プライズガチャ」於12月26日至12月31日開放。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "樂曲",
+          "items": [
+            "「まるで二重振り子のセカイ！」由霧四面体創作，於12月26日登場。",
+            "「BOSS」由NIL創作，於12月29日登場。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "稱號",
+          "items": [
+            "新增33個稱號。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-25T03:14:43Z",
+      "headline": "The \"バーチャル・シンガー Memories\" event and its story were added, along with new gachas and songs.",
+      "highlights": [
+        "The \"バーチャル・シンガー Memories\" event is set to run from December 26 to December 30.",
+        "The event story \"バーチャル・シンガー Memories\" has 20 episodes.",
+        "New gachas include \"バーチャル・シンガー Memoriesガチャ\" and \"[バーチャル・シンガー]★4メンバー確定ガチャ\".",
+        "The songs \"まるで二重振り子のセカイ！\" and \"BOSS\" were added."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "Events",
+          "items": [
+            "The event \"バーチャル・シンガー Memories\" was added and is set to run from December 26 to December 30."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "Event Stories",
+          "items": [
+            "The event story \"バーチャル・シンガー Memories\" was added with 20 episodes."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "Five gachas were added.",
+            "\"行く年来る年スペシャルプライズガチャ\" was added and is set to run from December 28 to December 31.",
+            "\"[バーチャル・シンガー]★4メンバー確定ガチャ\" was added and is set to run from December 26 to February 14, 2027.",
+            "\"[初心者応援]バーチャル・シンガー Memories グローアップギフトガチャ\" was added and is set to run from December 26 to December 31.",
+            "\"[100回限定]バーチャル・シンガー Memories 育成応援プライズガチャ\" was added and is set to run from December 26 to December 31.",
+            "\"バーチャル・シンガー Memoriesガチャ\" was added and is set to run from December 26 to December 31."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "Songs",
+          "items": [
+            "Two songs were added.",
+            "\"BOSS\" was added on December 29, with NIL as songwriter.",
+            "\"まるで二重振り子のセカイ！\" was added on December 26, with 霧四面体 as songwriter."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "Honors",
+          "items": [
+            "33 honors were added."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-25T03:14:27Z",
+      "headline": "「バーチャル・シンガー Memories」のイベントとイベントストーリー、関連するガチャ5種と楽曲2曲、称号33種が追加されました。",
+      "highlights": [
+        "イベント「バーチャル・シンガー Memories」が12月26日から12月30日まで開催。",
+        "イベントストーリー「バーチャル・シンガー Memories」が全20話で追加。",
+        "ガチャが5種追加され、「バーチャル・シンガー Memoriesガチャ」は12月26日から12月31日まで。",
+        "楽曲「まるで二重振り子のセカイ！」が12月26日、「BOSS」が12月29日に追加。",
+        "称号が33種追加。"
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "イベント",
+          "items": [
+            "イベント「バーチャル・シンガー Memories」が追加され、12月26日から12月30日まで開催。"
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "イベントストーリー",
+          "items": [
+            "イベントストーリー「バーチャル・シンガー Memories」が全20話で追加されました。"
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「バーチャル・シンガー Memoriesガチャ」が12月26日から12月31日まで開催。",
+            "「[初心者応援]バーチャル・シンガー Memories グローアップギフトガチャ」が12月26日から12月31日まで開催。",
+            "「[100回限定]バーチャル・シンガー Memories 育成応援プライズガチャ」が12月26日から12月31日まで開催。",
+            "「行く年来る年スペシャルプライズガチャ」が12月28日から12月31日まで開催。",
+            "「[バーチャル・シンガー]★4メンバー確定ガチャ」が12月26日から2027年2月14日まで開催。"
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "楽曲",
+          "items": [
+            "「まるで二重振り子のセカイ！」が追加されました。制作は霧四面体、12月26日からです。",
+            "「BOSS」が追加されました。制作はNIL、12月29日からです。"
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "称号",
+          "items": [
+            "称号が33種追加されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-25T03:14:30Z",
+      "headline": "이벤트 \"バーチャル・シンガー Memories\"와 관련 가챠 5종, 신곡 2곡이 추가되었습니다.",
+      "highlights": [
+        "이벤트 \"バーチャル・シンガー Memories\"가 12월 26일부터 12월 30일까지 열립니다.",
+        "이벤트 스토리 \"バーチャル・シンガー Memories\"가 20화로 추가되었습니다.",
+        "가챠 5종이 새로 추가되었으며, 그중 \"バーチャル・シンガー Memoriesガチャ\"는 12월 26일부터 12월 31일까지입니다.",
+        "신곡 \"まるで二重振り子のセカイ！\"(작곡 霧四面体)가 12월 26일에, \"BOSS\"(작곡 NIL)가 12월 29일에 추가되었습니다.",
+        "칭호 33종이 추가되었습니다."
+      ],
+      "sections": [
+        {
+          "category": "events",
+          "title": "이벤트",
+          "items": [
+            "\"バーチャル・シンガー Memories\" 이벤트가 12월 26일부터 12월 30일까지 진행됩니다."
+          ]
+        },
+        {
+          "category": "stories",
+          "title": "이벤트 스토리",
+          "items": [
+            "\"バーチャル・シンガー Memories\" 이벤트 스토리가 20화 분량으로 추가되었습니다."
+          ]
+        },
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"バーチャル・シンガー Memoriesガチャ\"가 12월 26일부터 12월 31일까지 열립니다.",
+            "\"[バーチャル・シンガー]★4メンバー確定ガチャ\"가 12월 26일부터 2027년 2월 14일까지 열립니다.",
+            "\"[初心者応援]バーチャル・シンガー Memories グローアップギフトガチャ\"가 12월 26일부터 12월 31일까지 열립니다.",
+            "\"[100回限定]バーチャル・シンガー Memories 育成応援プライズガチャ\"가 12월 26일부터 12월 31일까지 열립니다.",
+            "\"行く年来る年スペシャルプライズガチャ\"가 12월 28일부터 12월 31일까지 열립니다."
+          ]
+        },
+        {
+          "category": "musics",
+          "title": "악곡",
+          "items": [
+            "\"まるで二重振り子のセカイ！\"(작곡 霧四面体)가 12월 26일에 추가되었습니다.",
+            "\"BOSS\"(작곡 NIL)가 12월 29일에 추가되었습니다."
+          ]
+        },
+        {
+          "category": "honors",
+          "title": "칭호",
+          "items": [
+            "칭호 33종이 새로 추가되었습니다."
+          ]
+        }
+      ]
+    }
+  }
+}
