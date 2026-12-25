@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:44:08Z",
+  "generated_at": "2026-12-25T04:26:43Z",
   "source": {
     "musics": "https://raw.githubusercontent.com/Team-Haruki/haruki-sekai-master/refs/heads/main/master/musics.json",
     "alias_api": "https://neo-api.haruki.seiunx.com/api/bot/v2/pjsk/alias/music/{music_id}"
@@ -17566,6 +17566,11 @@
       "aliases": []
     },
     {
+      "music_id": 827,
+      "title": "まるで二重振り子のセカイ！",
+      "aliases": []
+    },
+    {
       "music_id": 828,
       "title": "プレデター",
       "aliases": []
@@ -17583,6 +17588,11 @@
     {
       "music_id": 841,
       "title": "ダンサーインザバニー",
+      "aliases": []
+    },
+    {
+      "music_id": 856,
+      "title": "BOSS",
       "aliases": []
     }
   ]

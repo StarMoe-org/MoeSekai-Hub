@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 04:44:16",
+  "generated_at": "2026-12-25 04:26:54",
   "songs": [
     {
       "music_id": 1,
@@ -17697,6 +17697,38 @@
       ]
     },
     {
+      "music_id": 827,
+      "title": "まるで二重振り子のセカイ！",
+      "source": "jp",
+      "bpm": 273.15,
+      "bpms": [
+        273.15,
+        240.0,
+        273.15
+      ],
+      "bpm_count": 3,
+      "bpm_segments": [
+        {
+          "bpm": 273.15,
+          "start_bar": 0.0,
+          "end_bar": 83.75,
+          "duration_sec": 73.59
+        },
+        {
+          "bpm": 240.0,
+          "start_bar": 83.75,
+          "end_bar": 93.625,
+          "duration_sec": 9.88
+        },
+        {
+          "bpm": 273.15,
+          "start_bar": 93.625,
+          "end_bar": 155.0,
+          "duration_sec": 53.93
+        }
+      ]
+    },
+    {
       "music_id": 828,
       "title": "プレデター",
       "source": "jp",
@@ -17783,6 +17815,42 @@
           "start_bar": 0.0,
           "end_bar": 58.0,
           "duration_sec": 110.48
+        }
+      ]
+    },
+    {
+      "music_id": 843,
+      "title": "Radiant Revival",
+      "source": "en",
+      "bpm": 124.0,
+      "bpms": [
+        124.0
+      ],
+      "bpm_count": 1,
+      "bpm_segments": [
+        {
+          "bpm": 124.0,
+          "start_bar": 0.0,
+          "end_bar": 60.0,
+          "duration_sec": 116.13
+        }
+      ]
+    },
+    {
+      "music_id": 856,
+      "title": "BOSS",
+      "source": "jp",
+      "bpm": 150.0,
+      "bpms": [
+        150.0
+      ],
+      "bpm_count": 1,
+      "bpm_segments": [
+        {
+          "bpm": 150.0,
+          "start_bar": 0.0,
+          "end_bar": 65.0,
+          "duration_sec": 104.0
         }
       ]
     },
