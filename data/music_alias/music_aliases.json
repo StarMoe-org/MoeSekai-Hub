@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:24:51Z",
+  "generated_at": "2026-12-27T04:02:45Z",
   "source": {
     "musics": "https://raw.githubusercontent.com/Team-Haruki/haruki-sekai-master/refs/heads/main/master/musics.json",
     "alias_api": "https://neo-api.haruki.seiunx.com/api/bot/v2/pjsk/alias/music/{music_id}"
@@ -14205,9 +14205,11 @@
         "ダメ人間",
         "哒咩人间",
         "天呐这简直就是我",
+        "废柴人类",
         "我8",
         "指數",
         "无用之人",
+        "无用人类",
         "根本我",
         "没用",
         "没用的",
@@ -15128,6 +15130,7 @@
       "music_id": 536,
       "title": "Fire◎Flower (Rerec)",
       "aliases": [
+        "ff2",
         "fireflower",
         "你游男的吃的最好的一次",
         "火花3",
@@ -15851,6 +15854,7 @@
         "qoh",
         "queen of heart",
         "queenofheart",
+        "奏音69",
         "女王之心",
         "红心皇后",
         "红桃皇后"
@@ -16793,7 +16797,9 @@
     {
       "music_id": 693,
       "title": "erase or zero",
-      "aliases": []
+      "aliases": [
+        "冰蕉2"
+      ]
     },
     {
       "music_id": 695,
@@ -16936,7 +16942,8 @@
       "music_id": 712,
       "title": "比較症候群",
       "aliases": [
-        "比较"
+        "比较",
+        "比较综合症"
       ]
     },
     {
@@ -17017,7 +17024,8 @@
       "aliases": [
         "lavie",
         "拉薇",
-        "拉薇之吻"
+        "拉薇之吻",
+        "给你一拳"
       ]
     },
     {
@@ -17177,13 +17185,16 @@
       "aliases": [
         "2212212222",
         "Deemo招牌曲",
+        "anm",
         "阿尼玛"
       ]
     },
     {
       "music_id": 746,
       "title": "Masquerade",
-      "aliases": []
+      "aliases": [
+        "m2u"
+      ]
     },
     {
       "music_id": 747,
@@ -17378,13 +17389,21 @@
       "music_id": 777,
       "title": "レグルス（REMIX）",
       "aliases": [
-        "hnm4remix"
+        "hnm4remix",
+        "regulus2",
+        "remix1",
+        "レグルス2"
       ]
     },
     {
       "music_id": 778,
       "title": "キラー（REMIX）",
-      "aliases": []
+      "aliases": [
+        "airi5remix",
+        "killerremix",
+        "remix2",
+        "杀手remix"
+      ]
     },
     {
       "music_id": 782,
@@ -17433,7 +17452,8 @@
       "title": "シティライツ",
       "aliases": [
         "city lights",
-        "citylights"
+        "citylights",
+        "城市之光"
       ]
     },
     {
@@ -17475,7 +17495,9 @@
     {
       "music_id": 797,
       "title": "ラプラスショコラ",
-      "aliases": []
+      "aliases": [
+        "拉普拉斯巧克力"
+      ]
     },
     {
       "music_id": 802,
@@ -17488,6 +17510,7 @@
       "music_id": 803,
       "title": "空に免じて",
       "aliases": [
+        "26mm",
         "念及长空",
         "看在天空的份上",
         "空免",
@@ -17583,7 +17606,9 @@
     {
       "music_id": 837,
       "title": "ミューテーション",
-      "aliases": []
+      "aliases": [
+        "mutation"
+      ]
     },
     {
       "music_id": 841,
