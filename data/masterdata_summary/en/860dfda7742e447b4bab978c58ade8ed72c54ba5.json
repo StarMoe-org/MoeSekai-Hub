@@ -1,0 +1,110 @@
+{
+  "server": "en",
+  "sha": "860dfda7742e447b4bab978c58ade8ed72c54ba5",
+  "data_version": "6.2.0.20",
+  "committed_at": "2026-12-28T07:15:52Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-28T10:01:09Z",
+      "headline": "国际服 MySEKAI 家具新增2件，分别为「Kagami Mochi」与「Kadomatsu」。",
+      "highlights": [
+        "新增 MySEKAI 家具「Kagami Mochi」。",
+        "新增 MySEKAI 家具「Kadomatsu」。"
+      ],
+      "sections": [
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "新增「Kagami Mochi」。",
+            "新增「Kadomatsu」。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-28T10:01:08Z",
+      "headline": "MySEKAI 家具新增了「Kagami Mochi」與「Kadomatsu」兩款新品。",
+      "highlights": [
+        "MySEKAI 家具共新增2款。",
+        "新增的兩款家具為「Kagami Mochi」與「Kadomatsu」。"
+      ],
+      "sections": [
+        {
+          "category": "mysekai",
+          "title": "MySEKAI 家具",
+          "items": [
+            "MySEKAI 家具新增2款，分別是「Kagami Mochi」與「Kadomatsu」。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-28T10:01:08Z",
+      "headline": "Two new fixtures were added to MySEKAI.",
+      "highlights": [
+        "\"Kagami Mochi\" was added as a MySEKAI fixture.",
+        "\"Kadomatsu\" was added as a MySEKAI fixture."
+      ],
+      "sections": [
+        {
+          "category": "mysekai",
+          "title": "MySEKAI Fixtures",
+          "items": [
+            "The added fixtures are \"Kagami Mochi\" and \"Kadomatsu\"."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-28T10:01:07Z",
+      "headline": "マイセカイ家具に「Kagami Mochi」と「Kadomatsu」が追加されました。",
+      "highlights": [
+        "マイセカイ家具が2点追加されました。",
+        "「Kagami Mochi」が追加されました。",
+        "「Kadomatsu」が追加されました。"
+      ],
+      "sections": [
+        {
+          "category": "mysekai",
+          "title": "マイセカイ家具",
+          "items": [
+            "「Kagami Mochi」が追加されました。",
+            "「Kadomatsu」が追加されました。",
+            "追加されたマイセカイ家具は2点です。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-28T10:01:10Z",
+      "headline": "마이세카이 가구에 \"Kagami Mochi\"와 \"Kadomatsu\"가 새로 추가됐습니다.",
+      "highlights": [
+        "마이세카이 가구 2종이 새로 추가됐습니다.",
+        "\"Kagami Mochi\"가 추가됐습니다.",
+        "\"Kadomatsu\"가 추가됐습니다."
+      ],
+      "sections": [
+        {
+          "category": "mysekai",
+          "title": "마이세카이 가구",
+          "items": [
+            "마이세카이 가구 2종이 새로 추가됐습니다.",
+            "\"Kagami Mochi\"가 추가됐습니다.",
+            "\"Kadomatsu\"가 추가됐습니다."
+          ]
+        }
+      ]
+    }
+  }
+}
