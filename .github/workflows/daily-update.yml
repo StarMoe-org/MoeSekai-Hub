@@ -44,6 +44,11 @@ jobs:
           BILIBILI_COOKIE: ${{ secrets.BILIBILI_COOKIE }}
         run: uv run python -m src.cli update-manga
 
+      - name: Update manga originals
+        id: manga_originals
+        continue-on-error: true
+        run: uv run python -m src.cli update-manga-originals
+
       - name: Update music aliases
         id: alias
         continue-on-error: true
@@ -70,7 +75,7 @@ jobs:
         run: uv run python -m src.cli update-music-bpm
 
       - name: Fail if all tasks failed
-        if: ${{ steps.event.outcome == 'failure' && steps.manga.outcome == 'failure' && steps.alias.outcome == 'failure' && steps.b30.outcome == 'failure' && steps.music_meta.outcome == 'failure' && steps.bgm_duration.outcome == 'failure' && steps.music_bpm.outcome == 'failure' }}
+        if: ${{ steps.event.outcome == 'failure' && steps.manga.outcome == 'failure' && steps.manga_originals.outcome == 'failure' && steps.alias.outcome == 'failure' && steps.b30.outcome == 'failure' && steps.music_meta.outcome == 'failure' && steps.bgm_duration.outcome == 'failure' && steps.music_bpm.outcome == 'failure' }}
         run: |
           echo "All update tasks failed."
           exit 1
@@ -95,8 +100,8 @@ jobs:
           if [ -d data/music_bpm ]; then
             find data/music_bpm -maxdepth 1 -type f -name '*.json' -print0 | xargs -0r git add --
           fi
-          git add mangas/mangas.json
-          find mangas -maxdepth 1 -type f -name '*.webp' -print0 | xargs -0r git add --
+          git add mangas/mangas.json mangas/originals.json
+          find mangas -maxdepth 2 -type f -name '*.webp' -print0 | xargs -0r git add --
 
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"

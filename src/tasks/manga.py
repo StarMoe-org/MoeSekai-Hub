@@ -22,11 +22,45 @@ MANGA_API_TEMPLATE = (
 )
 
 MANGA_TAGS = {"#SEKAI四格漫画#", "#SEKAI四格漫畫#"}
-TITLE_PATTERN = re.compile(r"第\s*(?P<number>\d+)\s*话(?:[：:\s「『\"]+)?(?P<title>[^」』\"\n#]+)")
+# "第391话「千姿百态」", "第285话联动特别篇「魔法与科学」", "第43话「#生日 #跟朋友一起 」". A number without a quoted
+# title is a notice about a strip ("第145话将推迟至明天发布"), not the strip.
+TITLE_PATTERN = re.compile(r"第\s*(?P<number>\d+)\s*话[^「『\"\n#]{0,8}[「『\"](?P<title>[^」』\"\n]+)[」』\"]")
 CONTRIBUTOR_PATTERN = re.compile(r"(?P<role>[^\s：:#]{1,12})\s*[：:]\s*(?P<name>[^：:\n#]+)")
 DOWNLOAD_CONCURRENCY = 16
 PAGE_UPPER_BOUND = 500
 NO_PROGRESS_PAGE_LIMIT = 8
+
+# The first five strips were posted as "第一话"…, most of them without the tag.
+POST_OVERRIDES: dict[str, dict[str, Any]] = {
+    "440789139224781876": {
+        "id": 1,
+        "title": "姐姐诞生？",
+        # the post itself has the strip cut in two; this is the whole one from the group's year-end collection
+        "manga": "https://i0.hdslb.com/bfs/article/975e4fffaddb2e03745a5122ea4169de8611e86c.jpg",
+    },
+    "441496657778216734": {"id": 2, "title": "偶像练习 谈话篇"},
+    "441786993269411460": {"id": 3, "title": "我们能做到的事"},
+    "442135804741796083": {"id": 4, "title": "无法地带"},
+    "442514715352266125": {"id": 5, "title": "感受孤独"},
+}
+
+# Tagged strips with a numbering of their own; they live in mangas/specials.json.
+NOT_NUMBERED_POSTS = frozenset(
+    {
+        # the 2019 pre-launch strips drawn by KEI, 1-6
+        "564669748528878649",
+        "565720666896303123",
+        "567624686023532235",
+        "575091456602869281",
+        "575800568589445653",
+        "575902952019572251",
+        # the Ora2 collaboration, 1-4
+        "822306286668349570",
+        "823032819027542019",
+        "841396999692484608",
+        "841404726337601844",
+    }
+)
 
 MANGA_IMAGE_FORMAT = "webp"
 WEBP_QUALITY = 90
@@ -73,6 +107,10 @@ def parse_contributors(content: str) -> dict[str, str]:
     return contributors
 
 
+def _post_id(item: dict[str, Any], jump_url: str) -> str:
+    return str(item.get("id_str") or "") or jump_url.rstrip("/").rsplit("/", 1)[-1]
+
+
 def normalize_bilibili_url(url: str) -> str:
     if not url:
         return url
@@ -85,10 +123,15 @@ def parse_manga_item(item: dict[str, Any]) -> dict[str, Any] | None:
     try:
         opus = item["modules"]["module_dynamic"]["major"]["opus"]
         content = opus["summary"]["text"]
-        if not isinstance(content, str) or not _is_manga_post(content):
+        jump_url = normalize_bilibili_url(str(opus.get("jump_url", "")))
+        post_id = _post_id(item, jump_url)
+        override = POST_OVERRIDES.get(post_id)
+        if not isinstance(content, str) or post_id in NOT_NUMBERED_POSTS:
+            return None
+        if override is None and not _is_manga_post(content):
             return None
 
-        parsed = parse_title_and_number(content)
+        parsed = (int(override["id"]), str(override["title"])) if override else parse_title_and_number(content)
         if parsed is None:
             return None
         number, title = parsed
@@ -96,11 +139,10 @@ def parse_manga_item(item: dict[str, Any]) -> dict[str, Any] | None:
         pictures = opus.get("pics") or []
         if not pictures or not isinstance(pictures[0], dict):
             return None
-        image_url = normalize_bilibili_url(str(pictures[0].get("url", "")))
+        image_url = normalize_bilibili_url(str((override or {}).get("manga") or pictures[0].get("url", "")))
         if not image_url:
             return None
 
-        jump_url = normalize_bilibili_url(str(opus.get("jump_url", "")))
         publish_ts = int(item["modules"]["module_author"]["pub_ts"])
     except (KeyError, IndexError, TypeError, ValueError):
         return None
@@ -141,8 +183,10 @@ async def fetch_manga_metadata(cookie: str = "") -> dict[str, dict[str, Any]]:
                     continue
                 manga_id = manga["id"]
                 max_seen_number = max(max_seen_number, manga_id)
-                mangas[str(manga_id)] = manga
                 new_count += 1
+                rival = mangas.get(str(manga_id))
+                if rival is None or manga["date"] > rival["date"]:
+                    mangas[str(manga_id)] = manga
 
             if max_seen_number > 0 and len(mangas) >= max_seen_number:
                 break
@@ -256,35 +300,39 @@ async def download_manga_images(
     )
 
 
+def merge_with_previous(
+    metadata: dict[str, dict[str, Any]],
+    previous_metadata: dict[str, Any],
+) -> dict[str, dict[str, Any]]:
+    """Keep strips the feed search leaves out this time; it does not return every post on every run."""
+    known = {key: item for key, item in previous_metadata.items() if isinstance(item, dict)}
+    return dict(sorted({**known, **metadata}.items(), key=lambda item: int(item[0]), reverse=True))
+
+
 def build_metadata_to_persist(
     metadata: dict[str, dict[str, Any]],
     previous_metadata: dict[str, Any],
     failed_changed_url_ids: set[int],
 ) -> dict[str, dict[str, Any]]:
-    if not failed_changed_url_ids:
-        return metadata
-
+    """Carry `rev` along and raise it when a picture was replaced: the CDN keeps a picture's address for a year."""
     output: dict[str, dict[str, Any]] = {}
     for key, item in metadata.items():
-        manga_id = int(key)
-        if manga_id not in failed_changed_url_ids:
-            output[key] = item
-            continue
+        merged_item = dict(item)
+        output[key] = merged_item
 
         previous_item = previous_metadata.get(key)
         if not isinstance(previous_item, dict):
-            output[key] = item
             continue
-
+        rev = int(previous_item.get("rev", 0))
         previous_url = previous_item.get("manga")
-        if not isinstance(previous_url, str) or not previous_url:
-            output[key] = item
-            continue
-
-        merged_item = dict(item)
-        # Keep old image URL when changed-url download failed; this guarantees retry next run.
-        merged_item["manga"] = previous_url
-        output[key] = merged_item
+        if isinstance(previous_url, str) and previous_url and previous_url != item.get("manga"):
+            if int(key) in failed_changed_url_ids:
+                # Keep old image URL when changed-url download failed; this guarantees retry next run.
+                merged_item["manga"] = previous_url
+            else:
+                rev += 1
+        if rev:
+            merged_item["rev"] = rev
     return output
 
 
@@ -297,9 +345,14 @@ async def update_manga(
     previous_metadata_raw = read_json(metadata_path, default={})
     previous_metadata = previous_metadata_raw if isinstance(previous_metadata_raw, dict) else {}
 
-    metadata = await fetch_manga_metadata(cookie=resolved_cookie)
+    metadata = merge_with_previous(await fetch_manga_metadata(cookie=resolved_cookie), previous_metadata)
     download_stats, failed_changed_url_ids = await download_manga_images(metadata, previous_metadata, output_dir)
     metadata_to_persist = build_metadata_to_persist(metadata, previous_metadata, failed_changed_url_ids)
+    for key, item in metadata_to_persist.items():
+        item.pop("missing", None)
+        # The post can outlive its picture; readers then have the original to fall back on.
+        if not (output_dir / f"{key}.{MANGA_IMAGE_FORMAT}").exists():
+            item["missing"] = True
     write_json(metadata_path, metadata_to_persist)
     return {
         "metadata_total": len(metadata_to_persist),
