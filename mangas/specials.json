@@ -1,0 +1,379 @@
+[
+  {
+    "id": "prelaunch-1",
+    "series": "prelaunch",
+    "number": 1,
+    "jp": {
+      "title": "ようこそセカイへ！",
+      "date": 1576465432,
+      "url": "https://x.com/pj_sekai/status/1206409578843267073",
+      "image": "https://pbs.twimg.com/media/EL4HHU0U4AAdbXx?format=jpg&name=orig"
+    },
+    "cn": {
+      "title": "欢迎来到SEKAI！",
+      "date": 1630310821,
+      "url": "https://www.bilibili.com/opus/564669748528878649",
+      "manga": "https://i0.hdslb.com/bfs/album/4a712307c40141acdfff3758f9a089363ba678d1.png",
+      "contributors": {
+        "翻译": "匿名 校对",
+        "嵌字": "桑叶@桑叶叶叶叶叶叶"
+      }
+    }
+  },
+  {
+    "id": "prelaunch-2",
+    "series": "prelaunch",
+    "number": 2,
+    "jp": {
+      "title": "レオニの温度",
+      "date": 1576638195,
+      "url": "https://x.com/pj_sekai/status/1207134201922768896",
+      "image": "https://pbs.twimg.com/media/EMCaJ45U4AEG2Om?format=jpg&name=orig"
+    },
+    "cn": {
+      "title": "Leo/need的温度",
+      "date": 1630555507,
+      "url": "https://www.bilibili.com/opus/565720666896303123",
+      "manga": "https://i0.hdslb.com/bfs/album/135f793a4ac93cb0c01d6bfa847dc101aca22887.jpg",
+      "contributors": {
+        "翻译": "匿名 校对",
+        "嵌字": "伦琴@伦琴猫"
+      }
+    }
+  },
+  {
+    "id": "prelaunch-3",
+    "series": "prelaunch",
+    "number": 3,
+    "jp": {
+      "title": "先生たち",
+      "date": 1576810852,
+      "url": "https://x.com/pj_sekai/status/1207858374995349504",
+      "image": "https://pbs.twimg.com/media/EMMsyY4U0AEBRQ_?format=jpg&name=orig"
+    },
+    "cn": {
+      "title": "老师们",
+      "date": 1630998821,
+      "url": "https://www.bilibili.com/opus/567624686023532235",
+      "manga": "https://i0.hdslb.com/bfs/album/96b65a401cad2bb3a475bb318b7c34552e1e3494.jpg",
+      "contributors": {
+        "翻译": "匿名 校对",
+        "嵌字": "伦琴@伦琴猫"
+      }
+    }
+  },
+  {
+    "id": "prelaunch-4",
+    "series": "prelaunch",
+    "number": 4,
+    "jp": {
+      "title": "常連感",
+      "date": 1576983626,
+      "url": "https://x.com/pj_sekai/status/1208583044631629824",
+      "image": "https://pbs.twimg.com/media/EMW_3uGU0AEwLKc?format=jpg&name=orig"
+    },
+    "cn": {
+      "title": "熟客的感觉",
+      "date": 1632737314,
+      "url": "https://www.bilibili.com/opus/575091456602869281",
+      "manga": "https://i0.hdslb.com/bfs/album/93f1ce36280c5699726597a3a4c56605aaf2884e.jpg",
+      "contributors": {
+        "翻译": "匿名 校对",
+        "嵌字": "伦琴@伦琴猫"
+      }
+    }
+  },
+  {
+    "id": "prelaunch-5",
+    "series": "prelaunch",
+    "number": 5,
+    "jp": {
+      "title": "人気者の条件",
+      "date": 1577156503,
+      "url": "https://x.com/pj_sekai/status/1209308142737080321",
+      "image": "https://pbs.twimg.com/media/EMhTV5uVAAAqAsM?format=jpg&name=orig"
+    },
+    "cn": {
+      "title": "受欢迎者的条件",
+      "date": 1632902417,
+      "url": "https://www.bilibili.com/opus/575800568589445653",
+      "manga": "https://i0.hdslb.com/bfs/album/1da3829da76a8e3d5501fd596a1687abffa75b1d.jpg",
+      "contributors": {
+        "翻译": "匿名 校对",
+        "嵌字": "伦琴@伦琴猫"
+      }
+    }
+  },
+  {
+    "id": "prelaunch-6",
+    "series": "prelaunch",
+    "number": 6,
+    "jp": {
+      "title": "怒髪天の歌",
+      "date": 1577329391,
+      "url": "https://x.com/pj_sekai/status/1210033286703022080",
+      "image": "https://pbs.twimg.com/media/EMrm2meU8AAcO2M?format=jpg&name=orig"
+    },
+    "cn": {
+      "title": "怒发冲冠之歌",
+      "date": 1632926255,
+      "url": "https://www.bilibili.com/opus/575902952019572251",
+      "manga": "https://i0.hdslb.com/bfs/album/72ee70f317a88450d1cda1ac3b24fc67cf91d14e.jpg",
+      "contributors": {
+        "翻译": "匿名 校对",
+        "嵌字": "L"
+      }
+    }
+  },
+  {
+    "id": "pocari-1",
+    "series": "pocari",
+    "number": 1,
+    "jp": {
+      "title": "タイミング？",
+      "date": 1626059623,
+      "url": "https://x.com/pj_sekai/status/1414422693038805003",
+      "image": "https://pbs.twimg.com/media/E6EIyiEUcAUwOZU?format=jpg&name=orig"
+    },
+    "cn": {
+      "title": "时机？",
+      "date": 1626159621,
+      "url": "https://www.bilibili.com/opus/546840480286065646",
+      "manga": "https://i0.hdslb.com/bfs/album/22c192f514306ee38d61c05e5d52d079cf5d2d41.png",
+      "contributors": {
+        "翻译": "Mizora @孤門Mizora_Nexusty  校对",
+        "嵌字": "CHKO @Chko08022003"
+      }
+    }
+  },
+  {
+    "id": "pocari-2",
+    "series": "pocari",
+    "number": 2,
+    "jp": {
+      "title": "ポカリの秘密",
+      "date": null,
+      "url": null,
+      "image": "https://static.wikitide.net/projectsekaiwiki/2/2e/SEKAI_no_4koma_Pocari_Sweat_Collab_Special_2.jpg"
+    },
+    "cn": {
+      "title": "宝矿力的秘密",
+      "date": 1626249142,
+      "url": "https://www.bilibili.com/opus/547224970057421916",
+      "manga": "https://i0.hdslb.com/bfs/album/5fdcf51372264f77118252559b0bcda113a2f318.png",
+      "contributors": {
+        "翻译": "Mizora @孤門Mizora_Nexusty  校对",
+        "嵌字": "CHKO @Chko08022003"
+      }
+    }
+  },
+  {
+    "id": "cupnoodle-1",
+    "series": "cupnoodle",
+    "number": 1,
+    "jp": {
+      "title": "超集中モード",
+      "date": 1643858792,
+      "url": "https://x.com/pj_sekai/status/1489077819741446149",
+      "image": "https://pbs.twimg.com/media/FKpESE4agAIYP4G?format=jpg&name=orig"
+    },
+    "cn": null
+  },
+  {
+    "id": "ora2-1",
+    "series": "ora2",
+    "number": 1,
+    "jp": {
+      "title": "くちもとからハッピーオーラ篇",
+      "date": null,
+      "url": null,
+      "image": "https://static.wikitide.net/projectsekaiwiki/e/e5/SEKAI_no_4koma_Ora%C2%B2_Collab_Special_1.jpg"
+    },
+    "cn": {
+      "title": "从嘴里放出的快乐气息篇",
+      "date": 1690296502,
+      "url": "https://www.bilibili.com/opus/822306286668349570",
+      "manga": "https://i0.hdslb.com/bfs/new_dyn/401bdde22392040307b9c5888313611713148307.png",
+      "contributors": {
+        "翻译": "玛丽@音乐剧玛丽",
+        "校对": "薰衣草破壳@pokemonch",
+        "嵌字": "鼓鼓@大智若鱼鱼鱼鱼鱼"
+      }
+    }
+  },
+  {
+    "id": "ora2-2",
+    "series": "ora2",
+    "number": 2,
+    "jp": {
+      "title": "ポータブルって何!?篇",
+      "date": null,
+      "url": null,
+      "image": "https://static.wikitide.net/projectsekaiwiki/0/01/SEKAI_no_4koma_Ora%C2%B2_Collab_Special_2.jpg"
+    },
+    "cn": {
+      "title": "便携装是什么！？篇",
+      "date": 1690465661,
+      "url": "https://www.bilibili.com/opus/823032819027542019",
+      "manga": "https://album.biliimg.com/bfs/new_dyn/3aaf79f8a1e6fb0d9e1024a5fa4445f113148307.png",
+      "contributors": {
+        "翻译": "玛丽@音乐剧玛丽",
+        "校对": "便携破壳@pokemonch",
+        "嵌字": "鼓鼓@大智若鱼鱼鱼鱼鱼"
+      }
+    }
+  },
+  {
+    "id": "ora2-3",
+    "series": "ora2",
+    "number": 3,
+    "jp": {
+      "title": "好きなフレーバー篇",
+      "date": null,
+      "url": null,
+      "image": "https://static.wikitide.net/projectsekaiwiki/9/93/SEKAI_no_4koma_Ora%C2%B2_Collab_Special_3.jpg"
+    },
+    "cn": {
+      "title": "喜欢的口味篇",
+      "date": 1694741405,
+      "url": "https://www.bilibili.com/opus/841396999692484608",
+      "manga": "https://i0.hdslb.com/bfs/new_dyn/f5086c7b330a4ff9a45e58c9ce02ff5513148307.png",
+      "contributors": {
+        "翻译": "玛丽@音乐剧玛丽",
+        "校对": "乌冬味破壳@pokemonch",
+        "嵌字": "鼓鼓@大智若鱼鱼鱼鱼鱼"
+      }
+    }
+  },
+  {
+    "id": "ora2-4",
+    "series": "ora2",
+    "number": 4,
+    "jp": {
+      "title": "シュッと気分リフレッシュ篇",
+      "date": null,
+      "url": null,
+      "image": "https://static.wikitide.net/projectsekaiwiki/f/f5/SEKAI_no_4koma_Ora%C2%B2_Collab_Special_4.jpg"
+    },
+    "cn": {
+      "title": "「咻」地让心情清新篇",
+      "date": 1694743204,
+      "url": "https://www.bilibili.com/opus/841404726337601844",
+      "manga": "https://i0.hdslb.com/bfs/new_dyn/3d46d9d9a39aca328df193beb0fb1c5913148307.png",
+      "contributors": {
+        "翻译": "玛丽@音乐剧玛丽",
+        "校对": "喷雾破壳@pokemonch",
+        "嵌字": "鼓鼓@大智若鱼鱼鱼鱼鱼"
+      }
+    }
+  },
+  {
+    "id": "mikuday2024-1",
+    "series": "mikuday2024",
+    "number": 1,
+    "jp": {
+      "title": "先輩シチュエーション",
+      "date": 1709946000,
+      "url": "https://x.com/pj_sekai/status/1766267662148260109",
+      "image": "https://pbs.twimg.com/media/GIIRj3TaYAAFUuH?format=jpg&name=orig"
+    },
+    "cn": {
+      "title": "前辈的立场",
+      "date": 1709981739,
+      "url": "https://www.bilibili.com/opus/906853735790018580",
+      "manga": "http://i0.hdslb.com/bfs/new_dyn/9bfae0a3fa039dafb77b86254b6a952913148307.jpg",
+      "contributors": {
+        "翻译": "玛丽@音乐剧玛丽",
+        "校对": "暗中观察的观星未穹@未穹_Mizora39",
+        "嵌字": "伦琴@伦琴猫"
+      }
+    }
+  },
+  {
+    "id": "mikuday2024-2",
+    "series": "mikuday2024",
+    "number": 2,
+    "jp": {
+      "title": "セカイのチャンネル",
+      "date": 1709953200,
+      "url": "https://x.com/pj_sekai/status/1766297860268605519",
+      "image": "https://pbs.twimg.com/media/GIIR6t3bQAAUSKc?format=jpg&name=orig"
+    },
+    "cn": {
+      "title": "SEKAI频道",
+      "date": 1709987900,
+      "url": "https://www.bilibili.com/opus/906880197098209301",
+      "manga": "http://i0.hdslb.com/bfs/new_dyn/b7799508f9d6567f2f69dff84cce5aa213148307.png",
+      "contributors": {
+        "翻译": "阿柠@阿柠在秋天",
+        "校对": "偶像未穹24小时@未穹_Mizora39",
+        "嵌字": "廃人@伪瞳君0w0"
+      }
+    }
+  },
+  {
+    "id": "mikuday2024-3",
+    "series": "mikuday2024",
+    "number": 3,
+    "jp": {
+      "title": "実践あるのみ！",
+      "date": 1709960400,
+      "url": "https://x.com/pj_sekai/status/1766328058246832468",
+      "image": "https://pbs.twimg.com/media/GIISMplbUAAgbHV?format=jpg&name=orig"
+    },
+    "cn": {
+      "title": "实践出真知！",
+      "date": 1709994323,
+      "url": "https://www.bilibili.com/opus/906907783679443001",
+      "manga": "http://i0.hdslb.com/bfs/new_dyn/b723bdd7e944394deefb6dcbd4bfc15d13148307.jpg",
+      "contributors": {
+        "翻译": "街角未穹～浇～给～@未穹_Mizora39",
+        "校对": "MOwlU",
+        "嵌字": "豆子@歌う豆子"
+      }
+    }
+  },
+  {
+    "id": "mikuday2024-4",
+    "series": "mikuday2024",
+    "number": 4,
+    "jp": {
+      "title": "ふかふかモコモコ",
+      "date": 1709967600,
+      "url": "https://x.com/pj_sekai/status/1766358257726099528",
+      "image": "https://pbs.twimg.com/media/GIISaAeaAAABGcN?format=jpg&name=orig"
+    },
+    "cn": {
+      "title": "软软绵绵蓬蓬松松",
+      "date": 1709997361,
+      "url": "https://www.bilibili.com/opus/906920831787991062",
+      "manga": "http://i0.hdslb.com/bfs/new_dyn/e7d9645ddd7e4e9add572303ca54b0cc13148307.jpg",
+      "contributors": {
+        "翻译": "未穹喵被fufu淹没@未穹_Mizora39",
+        "校对&嵌字": "鼓鼓@天马妈妈妈妈妈"
+      }
+    }
+  },
+  {
+    "id": "mikuday2024-5",
+    "series": "mikuday2024",
+    "number": 5,
+    "jp": {
+      "title": "できないあやとり",
+      "date": 1709974802,
+      "url": "https://x.com/pj_sekai/status/1766388462519718304",
+      "image": "https://pbs.twimg.com/media/GIISvPea8AATyiv?format=jpg&name=orig"
+    },
+    "cn": {
+      "title": "做不到的花绳玩法",
+      "date": 1709999956,
+      "url": "https://www.bilibili.com/opus/906931977195618322",
+      "manga": "http://i0.hdslb.com/bfs/new_dyn/3a2adfb91c96b03a8249f70cf5bd3b8e13148307.jpg",
+      "contributors": {
+        "翻译": "そら@優木そら",
+        "校对": "异色未穹试图翻出东京铁塔@未穹_Mizora39",
+        "嵌字": "鼓鼓@天马妈妈妈妈妈"
+      }
+    }
+  }
+]
