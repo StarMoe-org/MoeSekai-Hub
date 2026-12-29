@@ -1,0 +1,133 @@
+{
+  "server": "cn",
+  "sha": "789df2a0dae2208f6b60832a3d74ee6712f03dd5",
+  "data_version": "6.4.1.17",
+  "committed_at": "2026-12-29T09:12:29Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-29T12:50:51Z",
+      "headline": "本次更新新增3个扭蛋，另有2个扭蛋从招募列表中移除。",
+      "highlights": [
+        "新增「[小豆泽心羽]HAPPY BIRTHDAY Memories招募」，于2027年2月26日至2027年3月4日开放。",
+        "新增「[小豆泽心羽]HAPPY BIRTHDAY 2027招募」，于2027年2月26日至2027年3月4日开放。",
+        "新增「自选清单招募」，于2027年2月23日至2027年3月4日开放。",
+        "「[夹克]服装特惠招募」与「[感谢有你的「世界」]免费招募」已从招募列表中移除。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "「[小豆泽心羽]HAPPY BIRTHDAY Memories招募」于2027年2月26日至2027年3月4日开放。",
+            "「[小豆泽心羽]HAPPY BIRTHDAY 2027招募」于2027年2月26日至2027年3月4日开放。",
+            "「自选清单招募」于2027年2月23日至2027年3月4日开放。",
+            "「[夹克]服装特惠招募」已从招募列表中移除。",
+            "「[感谢有你的「世界」]免费招募」已从招募列表中移除。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-29T12:50:42Z",
+      "headline": "簡中服新增3個轉蛋，包含「[小豆泽心羽]HAPPY BIRTHDAY Memories招募」與「[小豆泽心羽]HAPPY BIRTHDAY 2027招募」，另有2個轉蛋已從列表中移除。",
+      "highlights": [
+        "「[小豆泽心羽]HAPPY BIRTHDAY Memories招募」於2027年2月26日開放，至2027年3月4日。",
+        "「[小豆泽心羽]HAPPY BIRTHDAY 2027招募」於2027年2月26日開放，至2027年3月4日。",
+        "「自选清单招募」於2027年2月23日開放，至2027年3月4日。",
+        "「[夹克]服装特惠招募」與「[感谢有你的「世界」]免费招募」已從轉蛋列表中移除。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "「[小豆泽心羽]HAPPY BIRTHDAY Memories招募」於2027年2月26日開放，至2027年3月4日。",
+            "「[小豆泽心羽]HAPPY BIRTHDAY 2027招募」於2027年2月26日開放，至2027年3月4日。",
+            "「自选清单招募」於2027年2月23日開放，至2027年3月4日。",
+            "「[夹克]服装特惠招募」已從轉蛋列表中移除。",
+            "「[感谢有你的「世界」]免费招募」已從轉蛋列表中移除。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-29T12:50:49Z",
+      "headline": "Three gachas were added, including \"[小豆泽心羽]HAPPY BIRTHDAY Memories招募\" and \"[小豆泽心羽]HAPPY BIRTHDAY 2027招募\", and two were removed from the listings.",
+      "highlights": [
+        "\"[小豆泽心羽]HAPPY BIRTHDAY Memories招募\" was added with dates February 26, 2027 to March 4, 2027.",
+        "\"[小豆泽心羽]HAPPY BIRTHDAY 2027招募\" was added with dates February 26, 2027 to March 4, 2027.",
+        "\"自选清单招募\" was added with dates February 23, 2027 to March 4, 2027.",
+        "\"[夹克]服装特惠招募\" and \"[感谢有你的「世界」]免费招募\" were removed from the listings."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "\"[小豆泽心羽]HAPPY BIRTHDAY Memories招募\" was added with dates February 26, 2027 to March 4, 2027.",
+            "\"[小豆泽心羽]HAPPY BIRTHDAY 2027招募\" was added with dates February 26, 2027 to March 4, 2027.",
+            "\"自选清单招募\" was added with dates February 23, 2027 to March 4, 2027.",
+            "\"[夹克]服装特惠招募\" was removed from the listings.",
+            "\"[感谢有你的「世界」]免费招募\" was removed from the listings."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-29T12:50:53Z",
+      "headline": "「[小豆泽心羽]HAPPY BIRTHDAY Memories招募」と「[小豆泽心羽]HAPPY BIRTHDAY 2027招募」が追加されました。",
+      "highlights": [
+        "「[小豆泽心羽]HAPPY BIRTHDAY Memories招募」が追加されました。2027年2月26日から2027年3月4日まで開催されます。",
+        "「[小豆泽心羽]HAPPY BIRTHDAY 2027招募」が追加されました。2027年2月26日から2027年3月4日まで開催されます。",
+        "「自选清单招募」が追加されました。2027年2月23日から2027年3月4日まで開催されます。",
+        "「[夹克]服装特惠招募」と「[感谢有你的「世界」]免费招募」が一覧から削除されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャは3件が追加され、2件が削除されました。",
+            "「[小豆泽心羽]HAPPY BIRTHDAY Memories招募」が追加されました。2027年2月26日から2027年3月4日まで開催されます。",
+            "「[小豆泽心羽]HAPPY BIRTHDAY 2027招募」が追加されました。2027年2月26日から2027年3月4日まで開催されます。",
+            "「自选清单招募」が追加されました。2027年2月23日から2027年3月4日まで開催されます。",
+            "「[夹克]服装特惠招募」が一覧から削除されました。",
+            "「[感谢有你的「世界」]免费招募」が一覧から削除されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-29T12:50:53Z",
+      "headline": "가챠 3종이 새로 추가되고 2종이 목록에서 빠졌다.",
+      "highlights": [
+        "\"小豆泽心羽\"의 생일 관련 가챠인 \"[小豆泽心羽]HAPPY BIRTHDAY Memories招募\"와 \"[小豆泽心羽]HAPPY BIRTHDAY 2027招募\"가 추가됐으며, 기간은 2027년 2월 26일부터 2027년 3월 4일까지다.",
+        "\"自选清单招募\"가 추가됐으며, 기간은 2027년 2월 23일부터 2027년 3월 4일까지다.",
+        "\"[夹克]服装特惠招募\"와 \"[感谢有你的「世界」]免费招募\"는 목록에서 빠졌다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"[小豆泽心羽]HAPPY BIRTHDAY Memories招募\"가 추가됐으며, 기간은 2027년 2월 26일부터 2027년 3월 4일까지다.",
+            "\"[小豆泽心羽]HAPPY BIRTHDAY 2027招募\"가 추가됐으며, 기간은 2027년 2월 26일부터 2027년 3월 4일까지다.",
+            "\"自选清单招募\"가 추가됐으며, 기간은 2027년 2월 23일부터 2027년 3월 4일까지다.",
+            "\"[夹克]服装特惠招募\"가 목록에서 빠졌다.",
+            "\"[感谢有你的「世界」]免费招募\"가 목록에서 빠졌다."
+          ]
+        }
+      ]
+    }
+  }
+}
