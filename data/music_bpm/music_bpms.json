@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 05:46:05",
+  "generated_at": "2026-12-30 04:47:11",
   "songs": [
     {
       "music_id": 1,
@@ -16329,6 +16329,59 @@
       ]
     },
     {
+      "music_id": 768,
+      "title": "骸骨楽団とリリア",
+      "source": "jp",
+      "bpm": 260.0,
+      "bpms": [
+        260.0,
+        300.0,
+        280.0,
+        260.0,
+        280.0,
+        260.0
+      ],
+      "bpm_count": 6,
+      "bpm_segments": [
+        {
+          "bpm": 260.0,
+          "start_bar": 0.0,
+          "end_bar": 72.5,
+          "duration_sec": 66.92
+        },
+        {
+          "bpm": 300.0,
+          "start_bar": 72.5,
+          "end_bar": 74.375,
+          "duration_sec": 1.5
+        },
+        {
+          "bpm": 280.0,
+          "start_bar": 74.375,
+          "end_bar": 74.875,
+          "duration_sec": 0.43
+        },
+        {
+          "bpm": 260.0,
+          "start_bar": 74.875,
+          "end_bar": 80.375,
+          "duration_sec": 5.08
+        },
+        {
+          "bpm": 280.0,
+          "start_bar": 80.375,
+          "end_bar": 80.875,
+          "duration_sec": 0.43
+        },
+        {
+          "bpm": 260.0,
+          "start_bar": 80.875,
+          "end_bar": 137.0,
+          "duration_sec": 51.81
+        }
+      ]
+    },
+    {
       "music_id": 769,
       "title": "PERFECT GREEN。",
       "source": "jp",
@@ -16343,6 +16396,24 @@
           "start_bar": 0.0,
           "end_bar": 49.0,
           "duration_sec": 93.33
+        }
+      ]
+    },
+    {
+      "music_id": 771,
+      "title": "クローバー♧クラブ -C♧C-",
+      "source": "jp",
+      "bpm": 172.0,
+      "bpms": [
+        172.0
+      ],
+      "bpm_count": 1,
+      "bpm_segments": [
+        {
+          "bpm": 172.0,
+          "start_bar": 0.0,
+          "end_bar": 86.0,
+          "duration_sec": 120.0
         }
       ]
     },
@@ -17440,6 +17511,24 @@
       ]
     },
     {
+      "music_id": 806,
+      "title": "テレパシ",
+      "source": "jp",
+      "bpm": 205.0,
+      "bpms": [
+        205.0
+      ],
+      "bpm_count": 1,
+      "bpm_segments": [
+        {
+          "bpm": 205.0,
+          "start_bar": 0.0,
+          "end_bar": 109.0,
+          "duration_sec": 127.61
+        }
+      ]
+    },
+    {
       "music_id": 807,
       "title": "Giddy!",
       "source": "en",
@@ -17643,6 +17732,81 @@
       ]
     },
     {
+      "music_id": 821,
+      "title": "デイバイデイズ",
+      "source": "jp",
+      "bpm": 163.0,
+      "bpms": [
+        163.0,
+        88.0,
+        103.0,
+        163.0
+      ],
+      "bpm_count": 4,
+      "bpm_segments": [
+        {
+          "bpm": 163.0,
+          "start_bar": 0.0,
+          "end_bar": 68.0,
+          "duration_sec": 100.12
+        },
+        {
+          "bpm": 88.0,
+          "start_bar": 68.0,
+          "end_bar": 68.25,
+          "duration_sec": 0.68
+        },
+        {
+          "bpm": 103.0,
+          "start_bar": 68.25,
+          "end_bar": 69.0,
+          "duration_sec": 1.75
+        },
+        {
+          "bpm": 163.0,
+          "start_bar": 69.0,
+          "end_bar": 86.0,
+          "duration_sec": 25.03
+        }
+      ]
+    },
+    {
+      "music_id": 822,
+      "title": "今はいいんだよ。",
+      "source": "jp",
+      "bpm": 85.0,
+      "bpms": [
+        85.0
+      ],
+      "bpm_count": 1,
+      "bpm_segments": [
+        {
+          "bpm": 85.0,
+          "start_bar": 0.0,
+          "end_bar": 39.0,
+          "duration_sec": 110.12
+        }
+      ]
+    },
+    {
+      "music_id": 823,
+      "title": "メンタルチェンソー",
+      "source": "jp",
+      "bpm": 188.0,
+      "bpms": [
+        188.0
+      ],
+      "bpm_count": 1,
+      "bpm_segments": [
+        {
+          "bpm": 188.0,
+          "start_bar": 0.0,
+          "end_bar": 97.0,
+          "duration_sec": 123.83
+        }
+      ]
+    },
+    {
       "music_id": 824,
       "title": "Palette",
       "source": "jp",
@@ -17761,6 +17925,24 @@
           "start_bar": 0.0,
           "end_bar": 69.0,
           "duration_sec": 120.88
+        }
+      ]
+    },
+    {
+      "music_id": 832,
+      "title": "アイラ",
+      "source": "jp",
+      "bpm": 190.0,
+      "bpms": [
+        190.0
+      ],
+      "bpm_count": 1,
+      "bpm_segments": [
+        {
+          "bpm": 190.0,
+          "start_bar": 0.0,
+          "end_bar": 94.0,
+          "duration_sec": 118.74
         }
       ]
     },

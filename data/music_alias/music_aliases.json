@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:45:54Z",
+  "generated_at": "2026-12-30T04:46:59Z",
   "source": {
     "musics": "https://raw.githubusercontent.com/Team-Haruki/haruki-sekai-master/refs/heads/main/master/musics.json",
     "alias_api": "https://neo-api.haruki.seiunx.com/api/bot/v2/pjsk/alias/music/{music_id}"
@@ -17353,8 +17353,18 @@
       "aliases": []
     },
     {
+      "music_id": 768,
+      "title": "骸骨楽団とリリア",
+      "aliases": []
+    },
+    {
       "music_id": 769,
       "title": "PERFECT GREEN。",
+      "aliases": []
+    },
+    {
+      "music_id": 771,
+      "title": "クローバー♧クラブ -C♧C-",
       "aliases": []
     },
     {
@@ -17530,6 +17540,11 @@
       "aliases": []
     },
     {
+      "music_id": 806,
+      "title": "テレパシ",
+      "aliases": []
+    },
+    {
       "music_id": 809,
       "title": "敗走",
       "aliases": [
@@ -17574,6 +17589,21 @@
       ]
     },
     {
+      "music_id": 821,
+      "title": "デイバイデイズ",
+      "aliases": []
+    },
+    {
+      "music_id": 822,
+      "title": "今はいいんだよ。",
+      "aliases": []
+    },
+    {
+      "music_id": 823,
+      "title": "メンタルチェンソー",
+      "aliases": []
+    },
+    {
       "music_id": 824,
       "title": "Palette",
       "aliases": []
@@ -17601,6 +17631,11 @@
     {
       "music_id": 830,
       "title": "再会",
+      "aliases": []
+    },
+    {
+      "music_id": 832,
+      "title": "アイラ",
       "aliases": []
     },
     {
