@@ -4,7 +4,7 @@
 
 **日常维护**：
 1. `eventID -> 哔哩哔哩链接` 映射
-2. 资讯站汉化四格漫画元数据与图片
+2. 四格漫画：资讯站汉化版与官方日文原版的元数据与图片
 3. Haruki 音乐别名库（全量歌曲 ID）
 4. PJSK B30 JP/CN CSV 与合并表
 5. PJSK BGM / MySekai BGM 时长索引
@@ -15,7 +15,8 @@
 
 - `src/cli.py`：统一命令入口
 - `src/tasks/event_bvid.py`：活动 B 站链接抓取与 eventID 映射
-- `src/tasks/manga.py`：四格漫画元数据抓取与图片增量下载
+- `src/tasks/manga.py`：四格漫画（汉化版）元数据抓取与图片增量下载
+- `src/tasks/manga_originals.py`：四格漫画日文原版，从官方账号的推文增量收录
 - `src/tasks/music_alias.py`：Haruki 音乐别名抓取
 - `src/tasks/b30_csv.py`：B30 JP/CN CSV 抓取与合并
 - `src/tasks/bgm_duration.py`：BGM / MySekai BGM 时长增量索引
@@ -29,7 +30,10 @@
 - `data/pjskb30/jp_chart.csv`：B30 日服原表
 - `data/pjskb30/cn_chart.csv`：B30 国服原表
 - `data/pjskb30/merged_chart.csv`：B30 合并表（不附加 `server` 字段）
-- `mangas/mangas.json`、`mangas/*.webp`：四格漫画历史数据与图片（WebP 格式，由 `src/tasks/manga.py` 下载时实时转码）
+- `mangas/mangas.json`、`mangas/*.webp`：四格漫画汉化版（WebP 格式，下载时实时转码），编号与官方话数一致
+- `mangas/originals.json`、`mangas/jp/*.webp`：同一编号的日文原版；尚无汉化的话数只在这里出现
+- `mangas/specials.json`：没有正式话数的四格（开服前的宣传四格、联动与特别篇），两种语言的图片同样放在 `mangas/` 与 `mangas/jp/`，文件名为条目的 `id`
+- 以上条目的 `rev` 表示图片替换过几次，CDN 按地址缓存一年，取图时带上 `?v={rev}`
 - `story/detail/event_*.json`：活动剧情摘要（中文总结）
 - `data/masterdata_summary/{jp,en,cn}/<commit sha>.json`：主数据更新摘要
 - `guides/guides-index.json`：攻略文章索引
@@ -41,6 +45,7 @@
 uv sync
 uv run python -m src.cli update-event-bvid
 uv run python -m src.cli update-manga
+uv run python -m src.cli update-manga-originals
 uv run python -m src.cli update-music-alias
 uv run python -m src.cli update-b30-csv
 uv run python -m src.cli update-music-meta

@@ -11,6 +11,7 @@ from src.tasks.b30_csv import update_b30_csv
 from src.tasks.bgm_duration import update_bgm_duration
 from src.tasks.event_bvid import update_event_bvid
 from src.tasks.manga import update_manga
+from src.tasks.manga_originals import update_manga_originals
 from src.tasks.masterdata_summary import SERVERS as MASTERDATA_SERVERS
 from src.tasks.masterdata_summary import MasterdataSummaryError, update_masterdata_summary
 from src.tasks.music_alias import update_music_aliases
@@ -128,6 +129,7 @@ async def _run_all() -> int:
     pipeline: list[tuple[str, TaskFunc]] = [
         ("update-event-bvid", update_event_bvid),
         ("update-manga", update_manga),
+        ("update-manga-originals", update_manga_originals),
         ("update-music-alias", update_music_aliases),
         ("update-b30-csv", update_b30_csv),
         ("update-music-meta", update_music_meta),
@@ -159,6 +161,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     subparsers.add_parser("update-event-bvid")
     subparsers.add_parser("update-manga")
+    subparsers.add_parser("update-manga-originals")
     subparsers.add_parser("update-music-alias")
     subparsers.add_parser("update-b30-csv")
     subparsers.add_parser("update-music-meta")
@@ -248,6 +251,8 @@ def main() -> int:
         return asyncio.run(_run_single("update-event-bvid", update_event_bvid))
     if args.command == "update-manga":
         return asyncio.run(_run_single("update-manga", update_manga))
+    if args.command == "update-manga-originals":
+        return asyncio.run(_run_single("update-manga-originals", update_manga_originals))
     if args.command == "update-music-alias":
         return asyncio.run(_run_single("update-music-alias", update_music_aliases))
     if args.command == "update-b30-csv":
