@@ -1,0 +1,104 @@
+{
+  "server": "cn",
+  "sha": "09222991c5fefcf6a6462ef75259f74cb264be00",
+  "data_version": "6.4.1.21",
+  "committed_at": "2026-12-31T08:05:18Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T15:30:36Z",
+      "headline": "本次更新对1个扭蛋进行了调整。",
+      "highlights": [
+        "本次更新涉及1个扭蛋的调整。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "本次更新共有1个扭蛋发生调整。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T15:30:35Z",
+      "headline": "本次更新調整了1項轉蛋。",
+      "highlights": [
+        "轉蛋共有1項調整。",
+        "調整對象為既有轉蛋。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "共1項轉蛋有調整。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T15:30:43Z",
+      "headline": "One gacha was modified on the CN server in the latest data update.",
+      "highlights": [
+        "The modified gacha was not named in the update details.",
+        "The change is listed under Gachas."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "A gacha received modifications; its name was not included."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T15:30:38Z",
+      "headline": "ガチャ1件の情報が変更されました。",
+      "highlights": [
+        "ガチャが1件変更されました。",
+        "変更されたガチャの名前や変更点の詳細は今回示されていません。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "変更されたガチャは1件です。",
+            "変更点の詳細は示されていません。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T15:30:41Z",
+      "headline": "중국 서버 업데이트에서 가챠 1종이 변경됐다.",
+      "highlights": [
+        "가챠 1종이 변경됐다.",
+        "변경된 가챠의 이름과 상세 내용은 이번 업데이트 정보에 포함되지 않았다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 1종이 변경됐다.",
+            "변경된 가챠의 이름과 상세 내용은 제공되지 않았다."
+          ]
+        }
+      ]
+    }
+  }
+}
