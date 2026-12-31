@@ -1,0 +1,123 @@
+{
+  "server": "cn",
+  "sha": "73f17bd8c188b71022aaa0d9690e049614e6ccb2",
+  "data_version": "6.4.1.18",
+  "committed_at": "2026-12-31T03:29:18Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T06:55:27Z",
+      "headline": "国服新增「Lunatic doll in the box招募」，同时有4个扭蛋从列表中移除。",
+      "highlights": [
+        "新增扭蛋「Lunatic doll in the box招募」，于2027年2月28日至2027年3月10日开放。",
+        "「[镜音连]HAPPY ANNIVERSARY Memories招募」已从列表中移除。",
+        "「[镜音连]HAPPY ANNIVERSARY 2026招募」已从列表中移除。",
+        "「[镜音铃]HAPPY ANNIVERSARY Memories招募」与「[镜音铃]HAPPY ANNIVERSARY 2026招募」已从列表中移除。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "新增1个扭蛋：「Lunatic doll in the box招募」，于2027年2月28日至2027年3月10日开放。",
+            "「[镜音连]HAPPY ANNIVERSARY Memories招募」已从列表中移除。",
+            "「[镜音连]HAPPY ANNIVERSARY 2026招募」已从列表中移除。",
+            "「[镜音铃]HAPPY ANNIVERSARY Memories招募」已从列表中移除。",
+            "「[镜音铃]HAPPY ANNIVERSARY 2026招募」已从列表中移除。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T06:55:27Z",
+      "headline": "簡中服新增「Lunatic doll in the box招募」，並有4個轉蛋從列表中移除。",
+      "highlights": [
+        "「Lunatic doll in the box招募」於2027年2月28日開放，至2027年3月10日。",
+        "共有4個轉蛋從列表中移除，包括「[镜音连]HAPPY ANNIVERSARY Memories招募」與「[镜音铃]HAPPY ANNIVERSARY Memories招募」。",
+        "同時移除的還有「[镜音连]HAPPY ANNIVERSARY 2026招募」與「[镜音铃]HAPPY ANNIVERSARY 2026招募」。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "「Lunatic doll in the box招募」於2027年2月28日開放，至2027年3月10日。",
+            "「[镜音连]HAPPY ANNIVERSARY Memories招募」已從列表中移除。",
+            "「[镜音连]HAPPY ANNIVERSARY 2026招募」已從列表中移除。",
+            "「[镜音铃]HAPPY ANNIVERSARY Memories招募」已從列表中移除。",
+            "「[镜音铃]HAPPY ANNIVERSARY 2026招募」已從列表中移除。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T06:55:45Z",
+      "headline": "The \"Lunatic doll in the box招募\" gacha was added to the game.",
+      "highlights": [
+        "The \"Lunatic doll in the box招募\" gacha was added.",
+        "It runs from February 28, 2027 to March 10, 2027.",
+        "The removed gachas were anniversary gachas for 镜音连 and 镜音铃."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "The update added 1 gacha and removed 4.",
+            "The added gacha is \"Lunatic doll in the box招募\", running from February 28, 2027 to March 10, 2027.",
+            "The removed gachas are \"[镜音连]HAPPY ANNIVERSARY Memories招募\", \"[镜音连]HAPPY ANNIVERSARY 2026招募\", \"[镜音铃]HAPPY ANNIVERSARY Memories招募\" and \"[镜音铃]HAPPY ANNIVERSARY 2026招募\"."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T06:55:36Z",
+      "headline": "「Lunatic doll in the box招募」が追加され、2027年2月28日から2027年3月10日まで開催されます。",
+      "highlights": [
+        "「Lunatic doll in the box招募」が追加されました。",
+        "「[镜音连]HAPPY ANNIVERSARY Memories招募」が一覧から削除されました。",
+        "「[镜音连]HAPPY ANNIVERSARY 2026招募」が一覧から削除されました。",
+        "「[镜音铃]HAPPY ANNIVERSARY Memories招募」が一覧から削除されました。",
+        "「[镜音铃]HAPPY ANNIVERSARY 2026招募」が一覧から削除されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "ガチャは1件が追加され、4件が削除されました。",
+            "「Lunatic doll in the box招募」は2027年2月28日から2027年3月10日まで開催です。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T06:55:34Z",
+      "headline": "새 가챠 \"Lunatic doll in the box招募\"이 2027년 2월 28일부터 2027년 3월 10일까지 열리고, 가챠 4개가 목록에서 빠졌습니다.",
+      "highlights": [
+        "\"Lunatic doll in the box招募\"이 추가되었습니다. 기간은 2027년 2월 28일부터 2027년 3월 10일까지입니다.",
+        "가챠 4개가 게임 내 목록에서 빠졌습니다.",
+        "빠진 가챠에는 [镜音连]과 [镜音铃]의 HAPPY ANNIVERSARY Memories, HAPPY ANNIVERSARY 2026 가챠가 포함됩니다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "\"Lunatic doll in the box招募\"이 추가되었습니다. 기간은 2027년 2월 28일부터 2027년 3월 10일까지입니다.",
+            "가챠 4개가 목록에서 빠졌습니다: \"[镜音连]HAPPY ANNIVERSARY Memories招募\", \"[镜音连]HAPPY ANNIVERSARY 2026招募\", \"[镜音铃]HAPPY ANNIVERSARY Memories招募\", \"[镜音铃]HAPPY ANNIVERSARY 2026招募\"."
+          ]
+        }
+      ]
+    }
+  }
+}

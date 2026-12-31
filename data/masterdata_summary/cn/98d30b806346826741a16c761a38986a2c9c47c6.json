@@ -1,0 +1,108 @@
+{
+  "server": "cn",
+  "sha": "98d30b806346826741a16c761a38986a2c9c47c6",
+  "data_version": "6.4.1.18",
+  "committed_at": "2026-12-31T06:38:20Z",
+  "summaries": {
+    "zh-CN": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T06:55:18Z",
+      "headline": "扭蛋列表更新：移除1个扭蛋，另有1个扭蛋已调整。",
+      "highlights": [
+        "「The Light We Found招募」已从扭蛋列表中移除。",
+        "另有1个扭蛋有调整。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "扭蛋",
+          "items": [
+            "本次共移除1个扭蛋，「The Light We Found招募」已从扭蛋列表中移除。",
+            "本次共调整1个扭蛋。"
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T06:55:17Z",
+      "headline": "「The Light We Found招募」已從轉蛋列表中移除，另有1項轉蛋資訊有所調整。",
+      "highlights": [
+        "「The Light We Found招募」已從轉蛋列表中移除。",
+        "本次共有1項轉蛋資訊調整。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "轉蛋",
+          "items": [
+            "「The Light We Found招募」已從轉蛋列表中移除。",
+            "本次共有1項轉蛋資訊調整。"
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T06:55:17Z",
+      "headline": "One gacha was modified and the gacha \"The Light We Found招募\" was removed from the listings in this update.",
+      "highlights": [
+        "The gacha \"The Light We Found招募\" was removed from the listings.",
+        "One gacha was modified."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "Gachas",
+          "items": [
+            "The gacha \"The Light We Found招募\" was removed from the listings.",
+            "One gacha was modified."
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T06:55:19Z",
+      "headline": "ガチャのラインナップが更新され、「The Light We Found招募」が一覧から外れ、1件のガチャが変更されました。",
+      "highlights": [
+        "「The Light We Found招募」が一覧から外れました。",
+        "1件のガチャが変更されました。"
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "ガチャ",
+          "items": [
+            "「The Light We Found招募」が一覧から外れました。",
+            "1件のガチャが変更されました。"
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "source": "ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "generated_at": "2026-12-31T06:55:22Z",
+      "headline": "가챠 1종이 변경되고 \"The Light We Found招募\"가 목록에서 빠졌다.",
+      "highlights": [
+        "가챠 1종의 내용이 변경됐다.",
+        "가챠 목록에서 \"The Light We Found招募\"가 빠졌다."
+      ],
+      "sections": [
+        {
+          "category": "gachas",
+          "title": "가챠",
+          "items": [
+            "가챠 1종이 변경됐다.",
+            "가챠 목록에서 \"The Light We Found招募\"가 빠졌다."
+          ]
+        }
+      ]
+    }
+  }
+}
